@@ -1,0 +1,27 @@
+---
+// CBP's CSMS messages about IEEPA refunds, grouped by month, newest first.
+import Layout from '../../layouts/Layout.astro';
+import Updated from '../../components/Updated.astro';
+import Schedule from '../../components/Schedule.astro';
+import { T, abs } from '../../lib/site.js';
+import { csms } from '../../lib/data.js';
+import { dShort, monthName } from '../../lib/format.js';
+import { csmsUpdated, newestFirst } from '../../lib/families/core.js';
+
+const updated = csmsUpdated();
+const all = newestFirst(csms).sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
+const months = [...new Set(all.map((m) => m.date.slice(0, 7)))];
+const jsonld = [{
+  '@context': 'https://schema.org', '@type': 'ItemList', name: 'CBP CSMS messages on tariff refunds', numberOfItems: all.length,
+  itemListElement: all.map((m, i) => ({ '@type': 'ListItem', position: i + 1, name: `CSMS #${m.number}: ${m.subject}`, url: abs(`/csms/${m.number}/`) })),
+}];
+---
+<Layout title={T('CSMS messages on IEEPA refunds and CAPE, by month')} description={`CBP CSMS messages about IEEPA duty refunds, CAPE and ACH refunds: ${all.length} messages by month, each with number, subject, date and text. Latest: ${dShort(updated)}.`} path="/csms/" updated={updated} crumbs={[{ label: 'CBP messages' }]} jsonld={jsonld}>
+<h1>CBP CSMS messages on tariff refunds</h1>
+<Updated date={updated} />
+<p class="lede">The Cargo Systems Messaging Service is how CBP tells importers and brokers about system and policy changes. These are the messages about IEEPA refunds, CAPE and electronic refunds.</p>
+{months.map((ym) => (
+<section><h2 id={ym}>{monthName(ym)}</h2>
+<ul class="plain">{all.filter((m) => m.date.startsWith(ym)).map((m) => <li><span class="when">{dShort(m.date)}</span><br><a href={`/csms/${m.number}/`}>CSMS #{m.number}: {m.subject}</a></li>)}</ul></section>))}
+<Schedule keys={['csms']} />
+</Layout>

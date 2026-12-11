@@ -1,0 +1,38 @@
+---
+// A–Z company directory and entry point to every company hub.
+import Layout from '../../layouts/Layout.astro';
+import Updated from '../../components/Updated.astro';
+import Schedule from '../../components/Schedule.astro';
+import CompanyTable from '../../components/CompanyTable.astro';
+import Src from '../../components/Src.astro';
+import { T, abs } from '../../lib/site.js';
+import { directoryOnly } from '../../lib/data.js';
+import { dShort } from '../../lib/format.js';
+import { hubs, sorted, companiesUpdated, letters } from '../../lib/families/companies.js';
+
+const all = hubs().filter((h) => h.items.length);
+const updated = companiesUpdated();
+const jsonld = [{
+  '@context': 'https://schema.org', '@type': 'Dataset', name: 'Tariff refund status by company', url: abs('/companies/'),
+  description: `Refund status, own refund suits, consumer class actions and SEC disclosures for ${sorted.length} companies.`,
+  license: 'https://creativecommons.org/licenses/by/4.0/', dateModified: updated, isAccessibleForFree: true,
+  distribution: [{ '@type': 'DataDownload', encodingFormat: 'text/csv', contentUrl: abs('/data/companies.csv') }],
+}];
+---
+<Layout title={T('Companies giving tariff refunds: A–Z status directory')} description={`Tariff refund status for ${sorted.length} companies: who is refunding customers, who cut prices instead, who sued for refunds and who faces class actions. Sourced and dated.`} path="/companies/" updated={updated} wide crumbs={[{ label: 'Companies' }]} jsonld={jsonld}>
+<h1>Tariff refund status by company</h1>
+<Updated date={updated} />
+<p class="lede">One standing page per company: what it has said about passing refunds on, its own refund lawsuit, class actions naming it and its SEC disclosures.</p>
+<p><strong>Lists:</strong> {all.filter((h) => h.kind === 'list').map((h) => <><a href={`/companies/${h.key}/`}>{h.label}</a> ({h.items.length}) · </>)}</p>
+<p><strong>By type:</strong> {all.filter((h) => h.kind === 'category').map((h) => <><a href={`/companies/${h.key}/`}>{h.label}</a> ({h.items.length}) · </>)}</p>
+<p><strong>A–Z:</strong> {letters.map((l) => <><a href={`/companies/${l}/`}>{l.toUpperCase()}</a>{' '}</>)}</p>
+<h2>All companies</h2>
+<CompanyTable items={sorted} />
+{directoryOnly.length > 0 && <>
+<h2>Other companies on record</h2>
+<p class="sub">Companies with a single verified record. They get a page once a second independent record exists.</p>
+<div class="scroll"><table><thead><tr><th>Company</th><th>Record</th><th>Docket</th><th>Date</th><th>Source</th></tr></thead><tbody>
+{directoryOnly.map((r) => <tr><td>{r.name}</td><td>{r.record}</td><td>{r.docketNumber}</td><td class="when">{dShort(r.date)}</td><td><Src href={r.url}>{r.sourceName}</Src></td></tr>)}
+</tbody></table></div></>}
+<Schedule keys={['statements', 'sec', 'suits']} />
+</Layout>

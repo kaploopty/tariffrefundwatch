@@ -1,0 +1,70 @@
+---
+// Home: headline figures, one card per refund track, next dates, company lookup and the latest changes.
+import Layout from '../layouts/Layout.astro';
+import Updated from '../components/Updated.astro';
+import Schedule from '../components/Schedule.astro';
+import Src from '../components/Src.astro';
+import { T, abs, NAME, SITE } from '../lib/site.js';
+import { tracks, changes, companies, latestFigures as f, STATUS_LABEL, STATUS_CHIP, CHANGE_TYPE_LABEL } from '../lib/data.js';
+import { dShort, num, usd } from '../lib/format.js';
+import { sorted } from '../lib/families/companies.js';
+import { homeUpdated, statusUpdated, upcoming } from '../lib/families/core.js';
+
+const updated = homeUpdated();
+const nextDates = tracks.filter((t) => upcoming(t.next)).sort((a, b) => (a.next.date < b.next.date ? -1 : 1));
+// newest company pages first; ties keep reverse name order
+const recent = [...sorted].reverse().sort((a, b) => (a.updated < b.updated ? 1 : a.updated > b.updated ? -1 : 0)).slice(0, 8);
+const latest = [...changes].sort((a, b) => (a.date === b.date ? (a.id < b.id ? -1 : 1) : a.date < b.date ? 1 : -1)).slice(0, 10);
+const description = `Where US tariff refunds stand: ${usd(f.refundedUsd)} refunded through CAPE as of ${dShort(f.asOf)}, court cases, CBP messages and company-by-company refund status, updated from public records.`;
+const org = { '@type': 'Organization', name: NAME, url: SITE + '/' };
+const jsonld = [
+  { '@context': 'https://schema.org', '@type': 'WebSite', name: NAME, url: SITE + '/', description, publisher: org },
+  { '@context': 'https://schema.org', ...org, description: 'Independent status site for US IEEPA tariff refunds, built from public records.' },
+  {
+    '@context': 'https://schema.org', '@type': 'Dataset', name: 'IEEPA tariff refund status', url: abs('/status/'),
+    description: `Status of each IEEPA refund track and the figures CBP reported to the Court of International Trade as of ${dShort(f.asOf)}.`,
+    license: 'https://creativecommons.org/licenses/by/4.0/', dateModified: statusUpdated(), isAccessibleForFree: true, creator: org,
+    distribution: [{ '@type': 'DataDownload', encodingFormat: 'application/json', contentUrl: abs('/data/status.json') }],
+  },
+];
+---
+<Layout title={T('Tariff refund status today: IEEPA refunds, CAPE and court cases')} description={description} path="/" updated={updated} wide jsonld={jsonld}>
+<h1>Tariff refund status</h1>
+<Updated date={updated} />
+<p class="lede">Where refunds of the IEEPA tariffs stand, from the public record: CBP's CAPE process, the court cases, and which companies are passing refunds on. No sign-up, no lead forms.</p>
+<div class="stats">
+<div class="card"><div class="big">{usd(f.refundedUsd)}</div><div class="sub">refunded with interest, sent to Treasury</div></div>
+<div class="card"><div class="big">{num(f.capeDeclarations)}</div><div class="sub">CAPE declarations submitted</div></div>
+<div class="card"><div class="big">{num(f.achHoldCount)}</div><div class="sub">refunds on hold for missing ACH details ({usd(f.achHoldUsd)}) · <a href="/ach-holds/">fix</a></div></div>
+<div class="card"><div class="big">{num(f.phase3Declarations)}</div><div class="sub">Phase 3 declarations accepted</div></div>
+</div>
+<p class="sub">Figures as of {dShort(f.asOf)}, as CBP reported them to the Court of International Trade (<Src href={f.sourceUrl}>source filing</Src>). CBP states them as approximate. <a href="/status/">Full figures and history</a>.</p>
+<h2>Refund tracks</h2>
+<div class="grid">{tracks.map((t) => (
+<div class="card">
+<h3><a href={t.href}>{t.name}</a></h3>
+<p><span class:list={['chip', t.chip]}>{t.status}</span></p>
+<p class="sub">{t.startLabel} {dShort(t.started)}</p>
+{upcoming(t.next) && <p class="sub"><strong>Next date: {dShort(t.next.date)}</strong> · {t.next.text}</p>}
+<p class="sub">Last changed {dShort(t.lastChanged)} · <Src href={t.primaryUrl}>primary source</Src></p>
+</div>))}</div>
+<h2>Which route applies to my entries?</h2>
+<p>The <a href="/route-finder/">route finder</a> takes an entry date and liquidation status and shows which track applies, with an interest estimate. It runs in your browser and stores nothing. Or look up a month: <a href="/entry-month/">refund route by entry month</a>.</p>
+<h2>Next scheduled dates</h2>
+{nextDates.length > 0
+  ? <ul class="plain">{nextDates.map((t) => <li><span class="when">{dShort(t.next.date)}</span> · {t.name}<br>{t.next.text}</li>)}</ul>
+  : <p>No dated deadline is on record for any track at present.</p>}
+<h2>Is a company giving tariff refunds?</h2>
+<form id="cs" action="/companies/" role="search"><label for="cq">Find a company</label><input id="cq" type="search" list="cl" placeholder="Costco, UPS, FedEx…" autocomplete="off"><datalist id="cl">{sorted.map((c) => <option value={c.name} data-slug={c.slug}></option>)}</datalist></form>
+<p class="sub" style="margin-top:8px"><a href="/companies/refunding-customers/">Who is giving refunds</a> · <a href="/companies/sued/">Who sued for refunds</a> · <a href="/companies/class-actions/">Class actions by company</a> · <a href="/companies/">All {companies.length} companies A–Z</a></p>
+<h3>Most recently changed</h3>
+<div class="scroll"><table><tbody>{recent.map((c) => <tr><td><a href={`/company/${c.slug}/`}>Is {c.name} giving tariff refunds?</a></td><td><span class:list={['chip', STATUS_CHIP[c.status]]}>{STATUS_LABEL[c.status]}</span></td><td class="when">{dShort(c.updated)}</td></tr>)}</tbody></table></div>
+<h2>Latest changes</h2>
+<ul class="plain">{latest.map((c) => <li><span class="when">{dShort(c.date)}</span> · <span class="sub">{CHANGE_TYPE_LABEL[c.type] || c.type}</span><br><a href={`/changes/${c.id}/`}>{c.title}</a></li>)}</ul>
+<p><a href="/changes/">Full change log</a> · <a href="/feed.xml">Atom feed</a> · <a href="/feed.json">JSON feed</a></p>
+<Schedule keys={['csms', 'dockets', 'fr', 'sec']} />
+<script is:inline>
+(function(){var f=document.getElementById('cs'),q=document.getElementById('cq');function go(){var v=q.value.trim().toLowerCase();if(!v)return false;var o=[].slice.call(document.querySelectorAll('#cl option')),m=o.filter(function(x){return x.value.toLowerCase()===v})[0]||o.filter(function(x){return x.value.toLowerCase().indexOf(v)===0})[0];if(m){location.href='/company/'+m.getAttribute('data-slug')+'/';return true}return false}
+f.addEventListener('submit',function(e){e.preventDefault();if(!go())location.href='/companies/'});q.addEventListener('change',go)})();
+</script>
+</Layout>

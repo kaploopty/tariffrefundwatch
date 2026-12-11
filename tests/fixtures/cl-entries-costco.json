@@ -1,0 +1,8 @@
+{
+ "next": null, "previous": null,
+ "results": [
+  { "id": 460000012, "date_filed": "2026-11-20", "entry_number": 12, "description": "ORDER (fixture) staying the action pending further order of the court.", "recap_documents": [ { "document_number": "12", "attachment_number": null, "document_type": 1, "is_available": true, "filepath_local": "recap/gov.uscourts.cit.17400/gov.uscourts.cit.17400.12.0.pdf" } ] },
+  { "id": 460000011, "date_filed": "2026-03-02", "entry_number": 11, "description": "Form 13 Corporate Disclosure Statement (fixture).", "recap_documents": [] },
+  { "id": 460000001, "date_filed": "2025-11-28", "entry_number": 1, "description": "Summons and Complaint (fixture).", "recap_documents": [] }
+ ]
+}

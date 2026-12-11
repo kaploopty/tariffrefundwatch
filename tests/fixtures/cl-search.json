@@ -1,0 +1,22 @@
+{
+ "count": 3,
+ "next": null,
+ "previous": null,
+ "results": [
+  {
+   "assignedTo": "Jane R. Fixture", "caseName": "Target Corporation v. United States", "case_name_full": "", "cause": "28:1581 Tariff Act of 1930", "court": "Court of International Trade", "court_citation_string": "Ct. Intl. Trade", "court_id": "cit",
+   "dateFiled": "2026-12-08", "dateTerminated": null, "docketNumber": "1:26-cv-05701", "docket_absolute_url": "/docket/73900001/target-corporation-v-united-states/", "docket_id": 73900001,
+   "party": ["Target Corporation", "United States", "U.S. Customs and Border Protection"], "attorney": [], "firm": [], "more_docs": false, "recap_documents": [], "suitNature": "", "meta": { "score": { "bm25": 31.2 } }
+  },
+  {
+   "assignedTo": null, "caseName": "Apple Rubber Products Inc. v. United States", "court_id": "cit",
+   "dateFiled": "2026-12-07", "docketNumber": "1:26-cv-05688", "docket_absolute_url": "/docket/73900002/apple-rubber-products-inc-v-united-states/", "docket_id": 73900002,
+   "party": ["Apple Rubber Products Inc.", "United States"], "recap_documents": []
+  },
+  {
+   "assignedTo": null, "caseName": "Puma North America, Inc. v. United States", "court_id": "cit",
+   "dateFiled": "2026-12-05", "docketNumber": "1:26-cv-05650", "docket_absolute_url": "/docket/73900003/puma-north-america-inc-v-united-states/", "docket_id": 73900003,
+   "party": ["Puma North America, Inc.", "United States"], "recap_documents": []
+  }
+ ]
+}

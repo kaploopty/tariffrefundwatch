@@ -1,0 +1,22 @@
+{
+ "took": 41, "timed_out": false,
+ "_shards": { "total": 50, "successful": 50, "skipped": 0, "failed": 0 },
+ "hits": {
+  "total": { "value": 5, "relation": "eq" },
+  "max_score": 25.8,
+  "hits": [
+   { "_index": "edgar_file", "_id": "0000027419-26-000091:tgt-ex991.htm", "_score": 25.8,
+     "_source": { "ciks": ["0000027419"], "period_ending": "2026-12-09", "file_num": ["001-06049"], "display_names": ["TARGET CORP  (TGT)  (CIK 0000027419)"], "xsl": null, "sequence": "2", "root_forms": ["8-K"], "file_date": "2026-12-09", "biz_states": ["MN"], "sics": ["5331"], "form": "8-K", "adsh": "0000027419-26-000091", "film_num": ["261630001"], "biz_locations": ["Minneapolis, MN"], "file_type": "EX-99.1", "file_description": "EX-99.1", "inc_states": ["MN"], "items": ["2.02", "9.01"] } },
+   { "_index": "edgar_file", "_id": "0000027419-26-000095:tgt-20261031.htm", "_score": 22.7,
+     "_source": { "ciks": ["0000027419"], "period_ending": "2026-10-31", "display_names": ["TARGET CORP  (TGT)  (CIK 0000027419)"], "sequence": "1", "root_forms": ["10-Q"], "file_date": "2026-12-10", "form": "10-Q", "adsh": "0000027419-26-000095", "file_type": "10-Q", "file_description": "10-Q" } },
+   { "_index": "edgar_file", "_id": "0000027419-26-000095:tgt-ex101.htm", "_score": 12.1,
+     "_source": { "ciks": ["0000027419"], "root_forms": ["10-Q"], "file_date": "2026-12-10", "form": "10-Q", "adsh": "0000027419-26-000095", "file_type": "EX-10.1" } },
+   { "_index": "edgar_file", "_id": "0001104659-26-136291:giii-20261031x10q.htm", "_score": 22.7,
+     "_source": { "ciks": ["0000821002"], "display_names": ["G III APPAREL GROUP LTD /DE/  (GIII)  (CIK 0000821002)"], "root_forms": ["10-Q"], "file_date": "2026-12-10", "form": "10-Q", "adsh": "0001104659-26-136291", "file_type": "10-Q" } },
+   { "_index": "edgar_file", "_id": "0000104169-26-000200:wmt-s8.htm", "_score": 9.1,
+     "_source": { "ciks": ["0000104169"], "display_names": ["Walmart Inc.  (WMT)  (CIK 0000104169)"], "root_forms": ["S-8"], "file_date": "2026-12-10", "form": "S-8", "adsh": "0000104169-26-000200", "file_type": "S-8" } }
+  ]
+ },
+ "aggregations": {},
+ "query": {}
+}

@@ -1,0 +1,30 @@
+{
+ "count": 2,
+ "results": [
+  {
+   "agencies": [ { "raw_name": "DEPARTMENT OF THE TREASURY", "name": "Treasury Department", "id": 497, "parent_id": null, "slug": "treasury-department" } ],
+   "agency_names": ["Treasury Department"],
+   "docket_numbers": [],
+   "document_number": "2026-25390",
+   "excerpts": null,
+   "filed_at": "2026-12-11T08:45:00.000-05:00",
+   "filing_type": "regular",
+   "html_url": "https://www.federalregister.gov/public-inspection/2026-25390/fixture-refunds-of-ieepa-duties-disbursement-procedures",
+   "json_url": "https://www.federalregister.gov/api/v1/public_inspection_documents/2026-25390",
+   "num_pages": 9,
+   "pdf_url": "https://public-inspection.federalregister.gov/2026-25390.pdf",
+   "publication_date": "2026-12-14",
+   "title": "Fixture: Refunds of IEEPA Duties; Disbursement Procedures ",
+   "type": "Notice"
+  },
+  {
+   "agencies": [ { "name": "Federal Aviation Administration", "id": 159, "parent_id": 492, "slug": "federal-aviation-administration" } ],
+   "document_number": "2026-25320",
+   "filed_at": "2026-12-10T11:15:00.000-05:00",
+   "html_url": "https://www.federalregister.gov/public-inspection/2026-25320/airworthiness-directives-airbus-sas-airplanes",
+   "publication_date": "2026-12-14",
+   "title": "Airworthiness Directives: Airbus SAS Airplanes ",
+   "type": "Rule"
+  }
+ ]
+}

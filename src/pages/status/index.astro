@@ -1,0 +1,57 @@
+---
+// Every refund track in detail, with CBP's reported figures and their history.
+import Layout from '../../layouts/Layout.astro';
+import Updated from '../../components/Updated.astro';
+import Schedule from '../../components/Schedule.astro';
+import Src from '../../components/Src.astro';
+import { T, abs, NAME } from '../../lib/site.js';
+import { tracks, figures, latestFigures as f } from '../../lib/data.js';
+import { dShort, num, usd } from '../../lib/format.js';
+import { statusUpdated, upcoming } from '../../lib/families/core.js';
+
+const updated = statusUpdated();
+const rows = [
+  ['Refunded (duties plus interest), certified and sent to Treasury', f.refundedUsd != null && usd(f.refundedUsd)],
+  ['Accepted by CAPE for processing', f.acceptedUsd != null && usd(f.acceptedUsd)],
+  ['CAPE declarations submitted', f.capeDeclarations != null && num(f.capeDeclarations)],
+  ['Declarations that passed file validation', f.declarationsPassedValidation != null && num(f.declarationsPassedValidation)],
+  ['Entries liquidated or reliquidated without IEEPA duties', f.entriesLiquidatedWithoutIeepa != null && num(f.entriesLiquidatedWithoutIeepa)],
+  ['Refunds on hold for missing ACH details', f.achHoldCount != null && `${num(f.achHoldCount)}${f.achHoldUsd != null ? ` (${usd(f.achHoldUsd)})` : ''}`],
+  ['Phase 3 declarations accepted', f.phase3Declarations != null && `${num(f.phase3Declarations)}${f.phase3Entries != null ? ` covering ${num(f.phase3Entries)} entries` : ''}`],
+  ['Entries left for future phases (reconciliation and drawback)', f.futurePhasesEntries != null && `more than ${num(f.futurePhasesEntries)} entries${f.futurePhasesUsd != null ? `, about ${usd(f.futurePhasesUsd)}` : ''}`],
+  ['Total IEEPA duties collected', f.totalCollectedUsd != null && `about ${usd(f.totalCollectedUsd)}`],
+].filter(([, v]) => v);
+const pageLabel = (t) => (t.page.startsWith('/cape/') ? `${t.name} page` : 'case page');
+const description = `IEEPA refund status as of ${dShort(updated)}: each CAPE phase, the class action, the Federal Circuit appeal and refund bills, with dates, eligibility and CBP's reported figures.`;
+const jsonld = [{
+  '@context': 'https://schema.org', '@type': 'Dataset', name: 'IEEPA tariff refund status', url: abs('/status/'), description,
+  license: 'https://creativecommons.org/licenses/by/4.0/', dateModified: updated, isAccessibleForFree: true,
+  creator: { '@type': 'Organization', name: NAME, url: abs('/about/') },
+  variableMeasured: rows.map(([name]) => name),
+  distribution: [{ '@type': 'DataDownload', encodingFormat: 'application/json', contentUrl: abs('/data/status.json') }],
+}];
+---
+<Layout title={T('IEEPA refund status: CAPE phases, class action and appeal, updated')} description={description} path="/status/" updated={updated} crumbs={[{ label: 'Status' }]} jsonld={jsonld}>
+<h1>IEEPA refund status: every track in detail</h1>
+<Updated date={updated} />
+<p class="lede">Status, dates and eligibility for each way IEEPA tariff refunds are being paid or fought over.</p>
+<h2>CBP's reported figures</h2>
+<p class="sub">As of {dShort(f.asOf)}. Source: {f.sourceName} (<Src href={f.sourceUrl}>PDF</Src>). CBP states these as approximate.</p>
+<table><tbody>{rows.map(([label, value]) => <tr><td>{label}</td><td class="num"><strong>{value}</strong></td></tr>)}</tbody></table>
+<h3>Earlier reports</h3>
+<div class="scroll"><table><thead><tr><th>As of</th><th class="num">Declarations</th><th class="num">Refunded</th><th class="num">ACH holds</th><th class="num">Phase 3 accepted</th><th>Source</th></tr></thead>
+<tbody>{figures.reports.map((r) => <tr><td class="when">{dShort(r.asOf)}</td><td class="num">{r.capeDeclarations != null && num(r.capeDeclarations)}</td><td class="num">{usd(r.refundedUsd)}</td><td class="num">{r.achHoldCount != null && num(r.achHoldCount)}</td><td class="num">{r.phase3Declarations != null && num(r.phase3Declarations)}</td><td><Src href={r.sourceUrl}>{r.sourceShort}</Src></td></tr>)}</tbody></table></div>
+{tracks.map((t) => (
+<section id={t.id}>
+<h2>{t.name}</h2>
+<p><span class="chip">{t.status}</span> <span class="sub">last changed {dShort(t.lastChanged)}</span></p>
+<p>{t.summary}</p>
+{upcoming(t.next) && <p><strong>Next date: {dShort(t.next.date)}.</strong> {t.next.text}{t.next.url && <> (<Src href={t.next.url}>source</Src>)</>}</p>}
+{t.covers.length > 0 && <><h3>Who it covers</h3><ul>{t.covers.map((c) => <li>{c}</li>)}</ul></>}
+{t.bills.length > 0 && <><h3>Bills</h3><ul>{t.bills.map((b) => <li>{b}</li>)}</ul></>}
+<h3>Key dates</h3>
+<ul class="plain">{t.keyDates.map((k) => <li><span class="when">{dShort(k.date)}</span> · {k.text}{k.url && <> (<Src href={k.url}>source</Src>)</>}</li>)}</ul>
+<p class="sub">Source: <Src href={t.source.url}>{t.source.label}</Src>{t.page && <> · <a href={t.page}>{pageLabel(t)}</a></>}</p>
+</section>))}
+<Schedule keys={['dockets', 'csms', 'figures', 'congress']} />
+</Layout>

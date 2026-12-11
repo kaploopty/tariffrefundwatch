@@ -1,0 +1,31 @@
+---
+// Company hub pages: one per category, per list (refunding, sued, class actions) and per letter.
+import Layout from '../../layouts/Layout.astro';
+import Updated from '../../components/Updated.astro';
+import Schedule from '../../components/Schedule.astro';
+import CompanyTable from '../../components/CompanyTable.astro';
+import HubLinks from '../../components/HubLinks.astro';
+import { T, abs } from '../../lib/site.js';
+import { hubs, statusBreakdown, sorted } from '../../lib/families/companies.js';
+
+export function getStaticPaths() {
+  return hubs().filter((h) => h.items.length).map((h) => ({ params: { key: h.key }, props: { hub: h } }));
+}
+const { hub } = Astro.props;
+const path = `/companies/${hub.key}/`;
+const priceCuts = sorted.filter((c) => c.status === 'price-cuts');
+const jsonld = [{
+  '@context': 'https://schema.org', '@type': 'ItemList', name: hub.h1, numberOfItems: hub.items.length,
+  itemListElement: hub.items.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, url: abs(`/company/${c.slug}/`) })),
+}];
+---
+<Layout title={T(hub.title)} description={hub.description} path={path} updated={hub.updated} wide crumbs={[{ href: '/companies/', label: 'Companies' }, { label: hub.h1 }]} jsonld={jsonld}>
+<h1>{hub.h1}</h1>
+<Updated date={hub.updated} />
+<p class="lede">{statusBreakdown(hub.items)}</p>
+{hub.key === 'refunding-customers' && <p>These companies say they pay refunds back to customers or run a claim process. "Refunding" reflects the company's own statement on the date shown on its page.</p>}
+<CompanyTable items={hub.items} />
+{hub.key === 'refunding-customers' && priceCuts.length > 0 && <><h2>Lower prices instead of refunds</h2><p>These companies have said they will pass value back through prices rather than direct refunds.</p><CompanyTable items={priceCuts} /></>}
+<HubLinks current={hub.key} />
+<Schedule keys={['statements', 'sec', 'suits']} />
+</Layout>

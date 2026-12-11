@@ -1,0 +1,366 @@
+[
+ {
+  "id": "cape-phase-1",
+  "name": "CAPE Phase 1",
+  "status": "Open",
+  "lastChanged": "2026-12-01",
+  "summary": "CBP's CAPE tool in ACE has accepted declarations since 20 April 2026 for unliquidated entries and entries within 80 days of liquidation. As of 24 November 2026 CBP reported 328,026 CAPE declarations submitted across all phases and about $130.94 billion (duties plus interest) certified and sent to Treasury.",
+  "next": null,
+  "covers": [
+   "Entry exists in ACE and has at least one IEEPA Chapter 99 HTSUS number",
+   "Entry is unliquidated, or not more than 80 days past its liquidation date",
+   "Declaration filed in the ACE Portal CAPE tab by the importer of record or the broker that filed the entry (CSV, up to 9,999 entries per declaration)",
+   "Excluded in Phase 1: entries flagged for reconciliation and type 09 reconciliation entries",
+   "Excluded in Phase 1: entries associated with drawback and type 47 drawback entries",
+   "Excluded in Phase 1: type 08 USMCA duty deferral entries",
+   "Excluded in Phase 1: entries with an open or suspended protest",
+   "Excluded in Phase 1: AD/CVD entries pending liquidation or with Commerce liquidation instructions",
+   "Refunds are paid only electronically by ACH to the importer of record or its CBP Form 4811 designee"
+  ],
+  "keyDates": [
+   {
+    "date": "2026-12-01",
+    "text": "CBP progress report filed with the Court of International Trade (figures as of 24 November)",
+    "url": "https://storage.courtlistener.com/recap/gov.uscourts.cit.19175/gov.uscourts.cit.19175.74.0.pdf"
+   },
+   {
+    "date": "2026-04-20",
+    "text": "CAPE Phase 1 opens in ACE (7:11 a.m. ET per CBP declaration)",
+    "url": "https://storage.courtlistener.com/recap/gov.uscourts.cit.19175/gov.uscourts.cit.19175.74.0.pdf"
+   },
+   {
+    "date": "2026-04-13",
+    "text": "CBP issues CSMS #68340863 with Phase 1 filing guidance",
+    "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/412cc7f"
+   }
+  ],
+  "source": {
+   "label": "CBP CSMS #68340863; Declaration of Brandon Lord (CIT No. 26-01088, ECF No. 74)",
+   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/412cc7f"
+  },
+  "page": "/cape/phase-1/",
+  "chip": "good",
+  "startLabel": "Opened",
+  "started": "2026-04-20",
+  "primaryUrl": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/412cc7f",
+  "href": "/cape/phase-1/",
+  "bills": []
+ },
+ {
+  "id": "cape-phase-2",
+  "name": "CAPE Phase 2",
+  "status": "Open",
+  "lastChanged": "2026-12-01",
+  "summary": "Since 29 June 2026 CAPE also accepts entries flagged for reconciliation where no reconciliation entry has been filed. Flagged entries with a reconciliation entry (type 09) already on file, and drawback entries, are not yet covered; CBP said on 1 December 2026 that the next phases are being scoped.",
+  "next": null,
+  "covers": [
+   "Entry types 01, 02 and 06 flagged for reconciliation, with no type 09 reconciliation entry filed",
+   "Entry is unliquidated, or within 80 days of liquidation",
+   "Not eligible: flagged entries with a reconciliation entry already on file (reserved by CBP for a future phase)",
+   "Once a reconciliation entry is filed, the underlying entries are no longer eligible in this phase"
+  ],
+  "keyDates": [
+   {
+    "date": "2026-06-29",
+    "text": "Functionality for reconciliation-flagged entries deployed (5 a.m. ET per CBP declaration)",
+    "url": "https://storage.courtlistener.com/recap/gov.uscourts.cit.19175/gov.uscourts.cit.19175.74.0.pdf"
+   },
+   {
+    "date": "2026-06-23",
+    "text": "CBP issues CSMS #69035485 on reconciliation-flagged entries",
+    "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/41d65dd"
+   }
+  ],
+  "source": {
+   "label": "CBP CSMS #69035485",
+   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/41d65dd"
+  },
+  "page": "/cape/phase-2/",
+  "chip": "good",
+  "startLabel": "Opened",
+  "started": "2026-06-29",
+  "primaryUrl": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/41d65dd",
+  "href": "/cape/phase-2/",
+  "bills": []
+ },
+ {
+  "id": "cape-phase-3",
+  "name": "CAPE Phase 3",
+  "status": "Open (court-order plaintiffs only)",
+  "lastChanged": "2026-12-01",
+  "summary": "Phase 3 was deployed on 6 October 2026 for finally liquidated entries for which the Court of International Trade has ordered reliquidation. As of 24 November 2026 CBP reported 5,085 Phase 3 declarations accepted, covering 16,094,086 entries, with access given on a rolling basis to plaintiffs that submitted a valid importer-of-record number.",
+  "next": null,
+  "covers": [
+   "Entries liquidated for more than 80 days (finally liquidated)",
+   "Importer is a plaintiff in its own Court of International Trade case and the entries are covered by a court order directing reliquidation",
+   "A valid importer-of-record number was submitted to CBP through counsel; CBP grants CAPE Phase 3 access on a rolling basis",
+   "Per the court's 29 October 2026 order, entries subject to a protest may be filed in Phase 3 without withdrawing the protest",
+   "Importers that have not filed their own case are not eligible for Phase 3 at present"
+  ],
+  "keyDates": [
+   {
+    "date": "2026-10-29",
+    "text": "CIT order: protested entries may be filed in Phase 3",
+    "url": "https://storage.courtlistener.com/recap/gov.uscourts.cit.19175/gov.uscourts.cit.19175.66.0.pdf"
+   },
+   {
+    "date": "2026-10-06",
+    "text": "CAPE Phase 3 deployed (5:10 a.m. ET per CBP declaration)",
+    "url": "https://storage.courtlistener.com/recap/gov.uscourts.cit.19175/gov.uscourts.cit.19175.74.0.pdf"
+   },
+   {
+    "date": "2026-09-15",
+    "text": "CBP declaration states Phase 3 will deploy on 6 October",
+    "url": "https://www.internationaltradeinsights.com/2026/09/cbp-states-cape-phase-3-will-deploy-on-october-6-2026/"
+   },
+   {
+    "date": "2026-07-15",
+    "text": "CIT order directing refunds on a plaintiff's entries liquidated more than 80 days earlier",
+    "url": "https://www.hklaw.com/en/insights/publications/2026/07/file-now-cits-order-confirms-only-importers-that-have-sued"
+   }
+  ],
+  "source": {
+   "label": "Declaration of Brandon Lord, 1 December 2026 (CIT No. 26-01088, ECF No. 74)",
+   "url": "https://storage.courtlistener.com/recap/gov.uscourts.cit.19175/gov.uscourts.cit.19175.74.0.pdf"
+  },
+  "page": "/cape/phase-3/",
+  "chip": "good",
+  "startLabel": "Opened",
+  "started": "2026-10-06",
+  "primaryUrl": "https://storage.courtlistener.com/recap/gov.uscourts.cit.19175/gov.uscourts.cit.19175.74.0.pdf",
+  "href": "/cape/phase-3/",
+  "bills": []
+ },
+ {
+  "id": "class-action-freestyle-world",
+  "name": "Class action: Freestyle World, Inc. v. United States",
+  "status": "Awaiting decision",
+  "lastChanged": "2026-12-10",
+  "summary": "The Court of International Trade certified a class on 8 October 2026; no class-wide refund order has been entered. The plaintiff's motion for a class relief order (10 November) and the government's response (9 December) are pending, and the court has set oral argument for 16 December 2026.",
+  "next": {
+   "date": "2026-12-14",
+   "text": "Parties to propose a mechanism for reporting on the class action's progress",
+   "url": "https://storage.courtlistener.com/recap/gov.uscourts.cit.19175/gov.uscourts.cit.19175.68.0.pdf"
+  },
+  "covers": [
+   "Certified class: all importers of record who paid duties imposed by the Challenged Tariff Orders between 1 February 2025 and 19 February 2026",
+   "Excluded: any entity that has separately filed an action seeking to recover IEEPA duty payments",
+   "Duties under the Brazil and India IEEPA orders are outside the current class definition; the plaintiff has asked to amend the class to cover any duties imposed pursuant to IEEPA, and the government stated it does not object to that expansion",
+   "No refund is available through the class action until the court enters a relief order"
+  ],
+  "keyDates": [
+   {
+    "date": "2026-12-30",
+    "text": "Amended complaint due (or 14 days after ruling on the class relief motion, whichever is later)",
+    "url": "https://storage.courtlistener.com/recap/gov.uscourts.cit.19175/gov.uscourts.cit.19175.76.0.pdf"
+   },
+   {
+    "date": "2026-12-16",
+    "text": "Closed conference (11:00 a.m.) and oral argument (2:00 p.m.) on the class relief motion",
+    "url": "https://storage.courtlistener.com/recap/gov.uscourts.cit.19175/gov.uscourts.cit.19175.79.0.pdf"
+   },
+   {
+    "date": "2026-12-14",
+    "text": "Parties to confer and propose a mechanism for reporting on the class action's progress",
+    "url": "https://storage.courtlistener.com/recap/gov.uscourts.cit.19175/gov.uscourts.cit.19175.68.0.pdf"
+   },
+   {
+    "date": "2026-12-09",
+    "text": "Government's response to the class relief motion filed",
+    "url": "https://storage.courtlistener.com/recap/gov.uscourts.cit.19175/gov.uscourts.cit.19175.77.0.pdf"
+   },
+   {
+    "date": "2026-11-10",
+    "text": "Plaintiff's motion for entry of proposed class relief order",
+    "url": "https://storage.courtlistener.com/recap/gov.uscourts.cit.19175/gov.uscourts.cit.19175.70.0.pdf"
+   },
+   {
+    "date": "2026-11-09",
+    "text": "Scheduling order",
+    "url": "https://storage.courtlistener.com/recap/gov.uscourts.cit.19175/gov.uscourts.cit.19175.68.0.pdf"
+   },
+   {
+    "date": "2026-10-08",
+    "text": "Class certified (Slip Op. 26-123)",
+    "url": "https://storage.courtlistener.com/recap/gov.uscourts.cit.19175/gov.uscourts.cit.19175.61.0.pdf"
+   },
+   {
+    "date": "2026-06-23",
+    "text": "Motion to lift stay and for class certification",
+    "url": "https://storage.courtlistener.com/recap/gov.uscourts.cit.19175/gov.uscourts.cit.19175.12.0.pdf"
+   },
+   {
+    "date": "2026-02-19",
+    "text": "Complaint filed",
+    "url": "https://storage.courtlistener.com/recap/gov.uscourts.cit.19175/gov.uscourts.cit.19175.61.0.pdf"
+   }
+  ],
+  "source": {
+   "label": "U.S. Court of International Trade, No. 26-01088 (docket documents via CourtListener/RECAP)",
+   "url": "https://www.courtlistener.com/docket/72304044/freestyle-world-inc-v-united-states-of-america/"
+  },
+  "page": "/case/freestyle-world-v-united-states/",
+  "chip": "mid",
+  "startLabel": "Started",
+  "started": "2026-02-19",
+  "primaryUrl": "https://www.courtlistener.com/docket/72304044/freestyle-world-inc-v-united-states-of-america/",
+  "href": "/case/freestyle-world-v-united-states/",
+  "bills": []
+ },
+ {
+  "id": "federal-circuit-appeal",
+  "name": "Federal Circuit appeal: V.O.S. Selections, Inc. v. Trump (No. 26-1895)",
+  "status": "Briefed; awaiting argument or decision",
+  "lastChanged": "2026-11-09",
+  "summary": "The government appealed the Court of International Trade's 17 April 2026 refund injunction to the extent it extends to importers that did not sue. The government's opening brief was filed 10 August 2026 and the importers' brief on 5 October 2026; no oral argument date was found in the sources reviewed.",
+  "next": null,
+  "covers": [
+   "Concerns refunds on finally liquidated entries of importers that have not filed their own case",
+   "The government's brief states it does not contest refund orders entered for importers that sued"
+  ],
+  "keyDates": [
+   {
+    "date": "2026-11-09",
+    "text": "Government's reply brief reported filed",
+    "url": "https://attorneywu.com/ieepa-refund-tracker/"
+   },
+   {
+    "date": "2026-10-05",
+    "text": "Appellees' brief filed",
+    "url": "https://www.internationaltradeinsights.com/2026/10/cit-universal-injunction-power-challenged-in-ieepa-refund-appeal/"
+   },
+   {
+    "date": "2026-08-10",
+    "text": "Government's opening brief filed",
+    "url": "https://diaztradelaw.com/doj-seeks-to-vacate-ieepa-refund-injunctions/"
+   },
+   {
+    "date": "2026-06-03",
+    "text": "Appeal docketed (notice of appeal received 2 June 2026); 26-1895 is lead case with 26-1897, 26-1898, 26-1899",
+    "url": "https://www.courtlistener.com/docket/73433096/vos-selections-inc-v-trump/"
+   },
+   {
+    "date": "2026-04-17",
+    "text": "CIT order appealed from (V.O.S. Selections, ECF No. 82)",
+    "url": "https://storage.courtlistener.com/recap/gov.uscourts.cit.17080/gov.uscourts.cit.17080.82.0.pdf"
+   }
+  ],
+  "source": {
+   "label": "CourtListener docket, Fed. Cir. No. 26-1895",
+   "url": "https://www.courtlistener.com/docket/73433096/vos-selections-inc-v-trump/"
+  },
+  "page": "/case/vos-selections-v-trump-federal-circuit/",
+  "chip": "mid",
+  "startLabel": "Started",
+  "started": "2026-06-03",
+  "primaryUrl": "https://www.courtlistener.com/docket/73433096/vos-selections-inc-v-trump/",
+  "href": "/case/vos-selections-v-trump-federal-circuit/",
+  "bills": []
+ },
+ {
+  "id": "section-122-suit",
+  "name": "Section 122 refund class action: FFF Associates, Inc. v. Trump",
+  "status": "Filed; class not certified",
+  "lastChanged": "2026-12-02",
+  "summary": "A proposed class action filed in the Court of International Trade in early December 2026 seeks refunds with interest of the 10% Section 122 surcharge collected from 24 February to 24 July 2026, which the plaintiffs estimate at more than $31 billion. The class has not been certified, and the government's appeal of the 7 May 2026 ruling that the surcharge was unlawful is pending at the Federal Circuit, which granted a stay pending appeal on 11 June 2026.",
+  "next": null,
+  "covers": [
+   "Proposed class: importers of record that paid Section 122 duties and have not received full refunds",
+   "Entries already covered by separate individual lawsuits are excluded from the proposed class",
+   "The 7 May 2026 CIT judgment granted relief only to the State of Washington, Burlap and Barrel, and Basic Fun"
+  ],
+  "keyDates": [
+   {
+    "date": "2026-12-02",
+    "text": "Proposed class action filed (some outlets report 3 December)",
+    "url": "https://lawyer-monthly.com/2026/12/us-tariff-refund-lawsuit/"
+   },
+   {
+    "date": "2026-07-24",
+    "text": "Section 122 surcharge expires",
+    "url": "https://lawyer-monthly.com/2026/12/us-tariff-refund-lawsuit/"
+   },
+   {
+    "date": "2026-06-11",
+    "text": "Federal Circuit grants stay pending appeal (as reported)",
+    "url": "https://lawyer-monthly.com/2026/12/us-tariff-refund-lawsuit/"
+   },
+   {
+    "date": "2026-05-07",
+    "text": "CIT holds the Section 122 surcharge unlawful (Slip Op. 26-47)",
+    "url": "https://www.cit.uscourts.gov/sites/cit/files/26-47.pdf"
+   },
+   {
+    "date": "2026-02-24",
+    "text": "Section 122 surcharge takes effect (Proclamation 11012)",
+    "url": "https://www.cit.uscourts.gov/sites/cit/files/26-47.pdf"
+   }
+  ],
+  "source": {
+   "label": "Lawyer Monthly; Bloomberg News via Transport Topics",
+   "url": "https://lawyer-monthly.com/2026/12/us-tariff-refund-lawsuit/"
+  },
+  "page": "/case/fff-associates-v-trump/",
+  "chip": "mid",
+  "startLabel": "Started",
+  "started": "2026-12-02",
+  "primaryUrl": "https://lawyer-monthly.com/2026/12/us-tariff-refund-lawsuit/",
+  "href": "/case/fff-associates-v-trump/",
+  "bills": []
+ },
+ {
+  "id": "legislation",
+  "name": "Legislation: tariff refund and rebate bills in Congress",
+  "status": "Introduced; none enacted",
+  "lastChanged": "2026-09-18",
+  "summary": "Several refund or rebate bills have been introduced in the 119th Congress and referred to committee; none had received a markup or floor vote as of 26 November 2026, according to Taxpayers for Common Sense. S. 3905 (Tariff Refund Act of 2026) would require refunds of IEEPA duties to importers; the other bills listed would pay rebates or tax benefits to individuals.",
+  "next": null,
+  "covers": [],
+  "keyDates": [
+   {
+    "date": "2026-09-17",
+    "text": "H.R. 10494 introduced",
+    "url": "https://taxpayers.net/guides/tariff-rebate-checks"
+   },
+   {
+    "date": "2026-07-16",
+    "text": "H.R. 9768 introduced",
+    "url": "https://taxpayers.net/guides/tariff-rebate-checks"
+   },
+   {
+    "date": "2026-03-12",
+    "text": "S. 4093 introduced",
+    "url": "https://taxpayers.net/guides/tariff-rebate-checks"
+   },
+   {
+    "date": "2026-03-09",
+    "text": "H.R. 7865 introduced and referred to Ways and Means",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/7865/text?s=3&r=1&hl=Tariff+Refunds+for+Working+Families+Act"
+   },
+   {
+    "date": "2026-02-24",
+    "text": "S. 3905 introduced and referred to Senate Finance",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3905/all-info"
+   }
+  ],
+  "source": {
+   "label": "Taxpayers for Common Sense bill tracker (as of 26 Nov 2026); Congress.gov",
+   "url": "https://taxpayers.net/guides/tariff-rebate-checks"
+  },
+  "page": "",
+  "chip": "mid",
+  "startLabel": "Started",
+  "started": "2026-02-24",
+  "primaryUrl": "https://taxpayers.net/guides/tariff-rebate-checks",
+  "href": "/individuals/#bills",
+  "bills": [
+   "S. 3905, Tariff Refund Act of 2026 (introduced 24 Feb 2026; Senate Finance): refunds of IEEPA duties to importers of record",
+   "S. 4093, Tariff Refunds for Working Families Act (introduced 12 Mar 2026; Senate Finance): per-person payments to individuals",
+   "H.R. 7865, American Consumer Tariff Rebate Act of 2026 (introduced 9 Mar 2026; Ways and Means): one-time payments to taxpayers",
+   "H.R. 9768, Tariff Refund Act of 2026 (introduced 16 Jul 2026; Ways and Means): fixed amounts treated as tax overpayments",
+   "H.R. 10494, American Tariff Rebate Act (introduced 17 Sep 2026): per-person payments to individuals",
+   "H.R. 7646, Payback Act (introduced 23 Feb 2026) and H.R. 7636 (introduced 20 Feb 2026): refunds or credits to consumers",
+   "No bill has been enacted, so no eligibility applies"
+  ]
+ }
+]

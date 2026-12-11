@@ -1,0 +1,52 @@
+# Cache and CORS headers (Cloudflare Pages format).
+# Headers from every matching rule are combined, so Cache-Control is set only on the specific paths below.
+# HTML pages keep the host's default (always revalidated), which means a data refresh shows up at once.
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
+# Open Graph images and badges change only when the data does.
+/og/*
+  Cache-Control: public, max-age=14400
+
+/badge/*
+  Cache-Control: public, max-age=14400
+  Access-Control-Allow-Origin: *
+
+# Data files and feeds: readable from any site.
+/data/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=900
+
+/feed.xml
+  Content-Type: application/atom+xml; charset=utf-8
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=900
+
+/feed.json
+  Content-Type: application/feed+json; charset=utf-8
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=900
+
+/company/*/feed.xml
+  Content-Type: application/atom+xml; charset=utf-8
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=900
+
+/case/*/feed.xml
+  Content-Type: application/atom+xml; charset=utf-8
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=900
+
+/llms.txt
+  Content-Type: text/plain; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/llms-full.txt
+  Content-Type: text/plain; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+# The widget is meant to be framed by other sites.
+/widget/
+  Content-Security-Policy: frame-ancestors *

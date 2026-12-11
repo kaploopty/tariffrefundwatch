@@ -1,0 +1,31 @@
+{
+ "description": "Documents matching '\"Quarterly IRS Interest Rates\"' from U.S. Customs and Border Protection",
+ "count": 2,
+ "total_pages": 1,
+ "results": [
+  {
+   "title": "Quarterly IRS Interest Rates Used in Calculating Interest on Overdue Accounts and Refunds of Customs Duties",
+   "type": "Notice",
+   "abstract": "This notice advises the public that the quarterly Internal Revenue Service interest rates used to calculate interest on overdue accounts (underpayments) and refunds (overpayments) of customs duties will increase from the previous quarter. For the calendar quarter beginning January 1, 2027, the interest rates for underpayments will be 8 percent for both corporations and non-corporations. The interest rate for overpayments will be 8 percent for non-corporations and 7 percent for corporations. This notice is published for the convenience of the importing public and U.S. Customs and Border Protection personnel.",
+   "document_number": "2026-25200",
+   "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25200/quarterly-irs-interest-rates-used-in-calculating-interest-on-overdue-accounts-and-refunds-of-customs",
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25200.pdf",
+   "publication_date": "2026-12-11",
+   "agencies": [
+    { "name": "Homeland Security Department", "id": 227, "parent_id": null, "slug": "homeland-security-department" },
+    { "name": "U.S. Customs and Border Protection", "id": 501, "parent_id": 227, "slug": "u-s-customs-and-border-protection" }
+   ],
+   "excerpts": ""
+  },
+  {
+   "title": "Quarterly IRS Interest Rates Used in Calculating Interest on Overdue Accounts and Refunds of Customs Duties",
+   "type": "Notice",
+   "abstract": "This notice advises the public that the quarterly Internal Revenue Service interest rates used to calculate interest on overdue accounts (underpayments) and refunds (overpayments) of customs duties will remain the same from the previous quarter. For the calendar quarter beginning October 1, 2026, the interest rates for underpayments will be 7 percent for both corporations and non-corporations. The interest rate for overpayments will be 7 percent for non-corporations and 6 percent for corporations. This notice is published for the convenience of the importing public and U.S. Customs and Border Protection personnel.",
+   "document_number": "2026-19292",
+   "html_url": "https://www.federalregister.gov/documents/2026/09/22/2026-19292/quarterly-irs-interest-rates-used-in-calculating-interest-on-overdue-accounts-and-refunds-of-customs",
+   "publication_date": "2026-09-22",
+   "agencies": [ { "name": "U.S. Customs and Border Protection", "id": 501, "parent_id": 227, "slug": "u-s-customs-and-border-protection" } ],
+   "excerpts": ""
+  }
+ ]
+}

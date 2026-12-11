@@ -1,0 +1,382 @@
+[
+ {
+  "number": "67270895",
+  "subject": "Electronic Refunds Interim Final Rule Effective February 6, 2026",
+  "date": "2026-01-02",
+  "sent": "01/02/2026 10:02 AM EST",
+  "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/40278ef",
+  "topics": [
+   {
+    "href": "/ach-holds/",
+    "label": "ACH refunds"
+   }
+  ],
+  "body": "From February 6, 2026 CBP issues all refunds electronically via ACH (limited exceptions), per the Electronic Refunds interim final rule published in the Federal Register on January 2, 2026 (FR Doc. 2025-24171).\n\nCBP added an automated ACH Refund Authorization tool in the ACE Secure Data Portal and automated the ACE Portal importer account application needed to reach it.\n\nImporters and other parties that may receive refunds after February 5, 2026 should review the Electronic Refund Enrollment Reference Sheet and get ready. The IFR covers refunds to authorized 4811 notify parties.",
+  "bodyIsSummary": true
+ },
+ {
+  "number": "67513690",
+  "subject": "REMINDER: Electronic Refunds Interim Final Rule Effective February 6 – New FAQs Now Available",
+  "date": "2026-01-27",
+  "sent": "01/27/2026 09:06 AM EST",
+  "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4062d5a",
+  "topics": [
+   {
+    "href": "/ach-holds/",
+    "label": "ACH refunds"
+   }
+  ],
+  "body": "Reminder that from February 6, 2026 CBP pays all refunds by ACH (limited exceptions) under the Electronic Refunds IFR published January 2, 2026 (FR Doc. 2025-24171).\n\nLinks CBP resources: new ACE Portal and ACH Refunds FAQs, ACH refund enrollment overview sheet, January/February support-call schedule, information notices (electronic refund enrollment, automated importer account application, add notify parties) and training guides.\n\nRelated CSMS: 67305746, 67270895.",
+  "bodyIsSummary": true
+ },
+ {
+  "number": "67644085",
+  "subject": "Electronic Refunds IFR Effective Today – Updated FAQs Now Available",
+  "date": "2026-02-06",
+  "sent": "02/06/2026 04:27 PM EST",
+  "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4082ab5",
+  "topics": [
+   {
+    "href": "/ach-holds/",
+    "label": "ACH refunds"
+   }
+  ],
+  "body": "As of February 6, 2026 CBP issues all refunds electronically via ACH (limited exceptions) under the Electronic Refunds IFR published January 2, 2026. The ACE Portal and ACH Refunds FAQ has been expanded and updated.\n\nLists resources under 'CBP Resources: ACE Portal Access and ACH Refund Enrollment': updated FAQ, enrollment overview sheet, support-call schedule, three information notices and two training guides.",
+  "bodyIsSummary": true
+ },
+ {
+  "number": "67648307",
+  "subject": "Updated Procedures to Add Notify Parties (CBP Form 4811)",
+  "date": "2026-02-06",
+  "sent": "02/06/2026 05:39 PM EST",
+  "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4083b33",
+  "topics": [
+   {
+    "href": "/ach-holds/",
+    "label": "ACH refunds"
+   },
+   {
+    "href": "/status/",
+    "label": "Status"
+   }
+  ],
+  "body": "Updates CSMS 62234804. With electronic refunds from February 6, 2026 (EO 14247; Electronic Refunds IFR, 91 FR 21), CBP revised CBP Form 4811, Special Address Notification (12/25). Older versions are no longer accepted.\n\nRefunds to a notify party are deposited electronically into that party's bank account. To add or change a notify party: email Form 4811 to the assigned Center of Excellence and Expertise, or use the 'Add Notify Party' feature on the Notify Parties tab of the Importer sub-account in the ACE Portal. Revocations go through the Center.\n\nA refund goes to a notify party only if (1) the notify party is on file in the importer's ACE profile and (2) its IR number is in box 28 ('Reference Number') of CBP Form 7501.\n\nContacts: otentrysummary@cbp.dhs.gov; ACE.Support@cbp.dhs.gov.",
+  "bodyIsSummary": true
+ },
+ {
+  "number": "67834313",
+  "subject": "Ending Collection of International Emergency Economic Powers Act Duties",
+  "date": "2026-02-22",
+  "sent": "02/22/2026 09:57 PM EST",
+  "url": "https://content.govdelivery.com/bulletins/gd/USDHSCBP-40b11c9",
+  "topics": [
+   {
+    "href": "/status/",
+    "label": "Status"
+   }
+  ],
+  "body": "Guidance on the February 20, 2026 executive order 'Ending Certain Tariff Actions'. IEEPA duties under Executive Orders 14193, 14194, 14195, 14245, 14257, 14323 and 14329 (as amended) are no longer in effect and will not be collected on goods entered for consumption, or withdrawn from warehouse for consumption, on or after 12:00 a.m. Eastern on February 24, 2026.\n\nAll HTSUS numbers associated with IEEPA duties are made inactive in ACE as of February 24, 2026.\n\nThe order affects IEEPA duties only; Section 232 and Section 301 duties are unaffected.\n\nMore guidance will follow by CSMS. Filing errors: CBP client representative or ACE Help Desk. Questions: traderelations@cbp.dhs.gov.",
+  "bodyIsSummary": true
+ },
+ {
+  "number": "67844987",
+  "subject": "Imposing Temporary Section 122 Duties",
+  "date": "2026-02-23",
+  "sent": "02/23/2026 07:32 PM EST",
+  "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/40b3b7b",
+  "topics": [
+   {
+    "href": "/tariff/section-122/",
+    "label": "Section 122"
+   }
+  ],
+  "body": "Guidance on the February 20, 2026 proclamation 'Imposing a Temporary Import Surcharge to Address Fundamental International Payments Problems' under Section 122 of the Trade Act of 1974: an additional 10% ad valorem duty on imports from every country for 150 days unless exempt.\n\nApplies (HTS 9903.03.01) to goods entered or withdrawn from warehouse for consumption on or after 12:01 a.m. EST February 24, 2026 through 12:01 a.m. EDT July 24, 2026.\n\nExemption headings 9903.03.02 to 9903.03.11 (in-transit goods loaded before February 24 and entered before February 28, 2026; listed agricultural and other goods; civil aircraft; Section 232 articles; USMCA goods of Canada and Mexico; CAFTA-DR textiles; donations; informational materials). Chapter 98 treatment, privileged foreign status for FTZ admissions, and HTS reporting order are described. Drawback is available on Section 122 duties.\n\nThis message is about collecting Section 122 duties; it says nothing about refunds.",
+  "bodyIsSummary": true
+ },
+ {
+  "number": "68179006",
+  "subject": "REMINDER: ACE Portal Access and ACH Set-Up Required to Receive CBP Refunds",
+  "date": "2026-03-27",
+  "sent": "03/27/2026 02:14 PM EDT",
+  "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/410543e",
+  "topics": [
+   {
+    "href": "/ach-holds/",
+    "label": "ACH refunds"
+   }
+  ],
+  "body": "Since February 6, 2026 CBP pays refunds only electronically (IFR of January 2, 2026; 31 U.S.C. 3332; 2025 executive order on modernizing payments).\n\nMore than 12,300 certified refunds have been rejected because recipients had not given CBP valid U.S. bank account details through the ACE Secure Data Portal.\n\nImporters and other parties whose entry summaries liquidated on or after February 6, 2026 and who have not supplied banking information should follow the listed resources (ACH Refund Enrollment overview, FAQs, information notices, training guides and video, ACE Refund Report guide, Replacement Refund Instructions for rejected ACH refunds).\n\nContacts: ace.support@cbp.dhs.gov; traderelations@cbp.dhs.gov. Related CSMS: 67270895, 67305746, 67513690.",
+  "bodyIsSummary": true
+ },
+ {
+  "number": "68315804",
+  "subject": "Introduction - Consolidated Administration and Processing of Entries (CAPE) for IEEPA Refunds, April 20, 2026 Deployment",
+  "date": "2026-04-10",
+  "sent": "04/10/2026 02:49 PM EDT",
+  "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4126a9c",
+  "topics": [
+   {
+    "href": "/cape/",
+    "label": "CAPE"
+   },
+   {
+    "href": "/cape/phase-1/",
+    "label": "CAPE Phase 1"
+   },
+   {
+    "href": "/ach-holds/",
+    "label": "ACH refunds"
+   },
+   {
+    "href": "/interest/",
+    "label": "Interest"
+   },
+   {
+    "href": "/glossary/#liquidation",
+    "label": "Liquidation"
+   }
+  ],
+  "body": "On April 20, 2026 CBP launches the first phase of CAPE in the ACE Secure Data Portal: an electronic pathway for valid IEEPA duty refund claims made pursuant to court order and statutory authority. Refunds, including interest, are consolidated rather than processed entry by entry. Phase 1 is limited to certain unliquidated entries and certain entries within 80 days of liquidation; later phases add more complex cases.\n\nThree steps: importers of record and authorized brokers have an ACE Portal account; refund recipients provide bank account information for refunds through it; IORs and brokers submit CAPE Declarations in the portal.\n\nAfter acceptance CBP removes the IEEPA HTS number, recalculates duties without IEEPA (new entry version), reviews, then liquidates or reliquidates. Refunds are grouped by IOR (or CBP Form 4811 party) and liquidation date.\n\nResources: ACH Refund Enrollment overview, FAQs, training video and guides, Replacement Refund Instructions, CAPE Information Notice, CAPE Refund Quick Reference Guide.\n\nContacts: IEEPARefunds@cbp.dhs.gov (technical); traderelations@cbp.dhs.gov (general).",
+  "bodyIsSummary": true
+ },
+ {
+  "number": "68340863",
+  "subject": "UPDATE - Consolidated Administration and Processing of Entries (CAPE) for IEEPA Refunds, April 20, 2026, Deployment",
+  "date": "2026-04-13",
+  "sent": "04/13/2026 05:48 PM EDT",
+  "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/412cc7f",
+  "topics": [
+   {
+    "href": "/cape/",
+    "label": "CAPE"
+   },
+   {
+    "href": "/cape/phase-1/",
+    "label": "CAPE Phase 1"
+   },
+   {
+    "href": "/ach-holds/",
+    "label": "ACH refunds"
+   },
+   {
+    "href": "/interest/",
+    "label": "Interest"
+   },
+   {
+    "href": "/glossary/#liquidation",
+    "label": "Liquidation"
+   },
+   {
+    "href": "/glossary/#protest",
+    "label": "Protest"
+   }
+  ],
+  "body": "Background: Federal Circuit mandate March 2, 2026; CIT order of March 4, 2026 to liquidate unliquidated IEEPA entries without IEEPA duties and reliquidate entries whose liquidation is not final; immediacy suspended March 6 so CBP could build an automated tool; related April 7 order (Euro-Notions), immediacy also suspended.\n\nCAPE Phase 1 deploys 8 a.m. EDT April 20, 2026. Filing: CAPE tab in the ACE Portal; the IOR or the broker that filed the entry summaries uploads a CSV of up to 9,999 entry numbers per declaration. File-level then entry-level validation; rejected entries drop out and can be resubmitted; accepted declarations get a claim number. File CAPE before any drawback claim; do not file entries where a surety paid the IEEPA duties.\n\nEntry-level rejections: no IEEPA Chapter 99 HTS; flagged for reconciliation or type 09; tied to drawback or type 47; type 08; open or suspended protest; ineligible liquidation status (for example TIB); AD/CVD entries pending liquidation or instructions; more than 80 days past liquidation; goods value reported on the IEEPA line.\n\nProcessing: IEEPA Chapter 99 lines are removed (new minor version), duties recalculated as if IEEPA never applied; interest accrues under 19 CFR 24.36. Unliquidated entries are set to liquidate 45 days after acceptance (suspended, extended or under-review entries keep their status); liquidated entries reliquidate the next business day.\n\nRefunds: consolidated per IOR or 4811 party and liquidation date, paid as a lump sum, net of unpaid CBP debts; generally 60 to 90 days after acceptance (including 45 days of CBP review). REV-615 report tracks them.\n\nProtests: a protest filed solely for an IEEPA refund may be withdrawn (entry within 80 days of liquidation) and the entry added to a CAPE Declaration; suspended protests need the suspension lifted first. PSCs cannot be used to request an IEEPA refund; file PSCs for other issues before CAPE.\n\nACH: all refunds are electronic (EO 14247; IFR of January 2, 2026); the IOR or 4811 party must be enrolled.\n\nContacts: IEEPARefunds@cbp.dhs.gov; traderelations@cbp.dhs.gov.",
+  "bodyIsSummary": true
+ },
+ {
+  "number": "68396594",
+  "subject": "AVAILABLE NOW – Consolidated Administration and Processing of Entries (CAPE) for IEEPA Refunds",
+  "date": "2026-04-20",
+  "sent": "04/20/2026 07:18 AM EDT",
+  "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/413a632",
+  "topics": [
+   {
+    "href": "/cape/",
+    "label": "CAPE"
+   },
+   {
+    "href": "/cape/phase-1/",
+    "label": "CAPE Phase 1"
+   },
+   {
+    "href": "/interest/",
+    "label": "Interest"
+   }
+  ],
+  "body": "CBP has activated the first phase of CAPE in the ACE Secure Data Portal; importers and authorized customs brokers can now file CAPE Declarations. CAPE consolidates refunds of IEEPA duties including interest. Phase 1 is limited to certain unliquidated entries and certain entries within 80 days of liquidation.\n\nTwo identical webinars: April 21 and April 28 at 1:00 p.m. ET.\n\nLinks to CAPE guidance, ACH refund enrollment and replacement refund instructions. Contacts: IEEPARefunds@cbp.dhs.gov; traderelations@cbp.dhs.gov; ACE Account Service Desk 866-530-4172.",
+  "bodyIsSummary": true
+ },
+ {
+  "number": "68397097",
+  "subject": "Updated ACE Entry Summary Error Dictionary Now Available on CBP.gov",
+  "date": "2026-04-20",
+  "sent": "04/20/2026 09:39 AM EDT",
+  "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/413a829",
+  "topics": [
+   {
+    "href": "/cape/",
+    "label": "CAPE"
+   }
+  ],
+  "body": "Updated ACE Entry Summary Error Dictionary adds a validation that fires when a filer submits a post-summary correction on an entry that already has a CAPE Declaration: condition code 864, 'PSC NOT ALLOWED – REFUND REQUESTED' (PSC not allowed because a CAPE refund is in process).\n\nContacts: assigned Client Representative; esar@cbp.dhs.gov.",
+  "bodyIsSummary": true
+ },
+ {
+  "number": "68401616",
+  "subject": "Updated ACE Entry Summary Error Dictionary Now Available on CBP.gov",
+  "date": "2026-04-20",
+  "sent": "04/20/2026 10:31 AM EDT",
+  "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/413b9d0",
+  "topics": [
+   {
+    "href": "/cape/",
+    "label": "CAPE"
+   }
+  ],
+  "body": "Re-issue, about an hour later, of CSMS 68397097 with the same subject and substance: new error 864 'PSC NOT ALLOWED – REFUND REQUESTED' when a PSC is filed on an entry with a CAPE Declaration. Contacts: Client Representative; esar@cbp.dhs.gov.",
+  "bodyIsSummary": true
+ },
+ {
+  "number": "68536553",
+  "subject": "CBP Offers Multiple ACE Reports for Monitoring CAPE Refund Claims",
+  "date": "2026-05-04",
+  "sent": "05/04/2026 03:52 PM EDT",
+  "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/415c8e9",
+  "topics": [
+   {
+    "href": "/cape/",
+    "label": "CAPE"
+   },
+   {
+    "href": "/ach-holds/",
+    "label": "ACH refunds"
+   },
+   {
+    "href": "/interest/",
+    "label": "Interest"
+   }
+  ],
+  "body": "After CBP review, Treasury issues IEEPA refunds via ACH; ACH transactions begin as early as May 12, 2026.\n\nACE Reports: ES-022 CAPE Entry Summary Report (links declaration, entry and refund numbers; shows principal and interest separately); REV-603 Trade Refund Report (statuses: Sent to Treasury, Treasury Issued, Funds Diverted, Check/ACH Returned); REV-613 ACH Rejected Refunds Report; REV-615 CAPE Details Refunds Report.\n\nTips: schedule recurring reports; add 'CF 4811 Notify Party Name/Number' data elements. Contacts: ACE.Reports@cbp.dhs.gov; IEEPARefunds@cbp.dhs.gov.",
+  "bodyIsSummary": true
+ },
+ {
+  "number": "68569567",
+  "subject": "Best Practices for Protecting Your Information Regarding IEEPA Refunds",
+  "date": "2026-05-07",
+  "sent": "05/07/2026 01:52 PM EDT",
+  "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/41649df",
+  "topics": [
+   {
+    "href": "/cape/",
+    "label": "CAPE"
+   },
+   {
+    "href": "/status/",
+    "label": "Status"
+   }
+  ],
+  "body": "CBP expects scammers to target importers over IEEPA refunds. Filing a CAPE Declaration through verified ACE Secure Data Portal accounts is the only legitimate way to request an IEEPA refund; do not enter information on any other site claiming to process them.\n\nCBP generally will not ask for Social Security numbers, bank details or passwords by email or text; genuine messages come from @cbp.dhs.gov. Scheduled ACE reports arrive from bobjadm@cbp.dhs.gov. Keep ACE account owner details current.\n\nReport suspicious messages to IEEPAFraud@cbp.dhs.gov or the DHS OIG Hotline.",
+  "bodyIsSummary": true
+ },
+ {
+  "number": "69035485",
+  "subject": "UPDATE – Consolidated Administration and Processing of Entries (CAPE) for IEEPA Refunds - Entries Flagged for Reconciliation",
+  "date": "2026-06-23",
+  "sent": "06/23/2026 05:06 PM EDT",
+  "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/41d65dd",
+  "topics": [
+   {
+    "href": "/cape/",
+    "label": "CAPE"
+   },
+   {
+    "href": "/cape/phase-2/",
+    "label": "CAPE Phase 2"
+   },
+   {
+    "href": "/glossary/#liquidation",
+    "label": "Liquidation"
+   }
+  ],
+  "body": "From June 29, 2026 CAPE accepts entries of types 01, 02 and 06 that are flagged for reconciliation where no type 09 reconciliation entry is on file, still limited to unliquidated entries and entries within 80 days of liquidation. All Phase 1 rules continue to apply.\n\nOnce flagged entries are accepted on a CAPE Declaration the filer may file the reconciliation entry; CAPE removes the IEEPA duties first so the refund is kept apart from the reconciliation.\n\nEntries that already have a reconciliation entry on file are not in this deployment and will be handled in a later phase; if a reconciliation deadline is close (about 30 days) file the reconciliation.\n\nContact: IEEPAREFUNDS@cbp.dhs.gov. Related CSMS: 68315804, 68340863, 68396594.",
+  "bodyIsSummary": true
+ },
+ {
+  "number": "69066837",
+  "subject": "DEPLOYED – Consolidated Administration and Processing of Entries (CAPE) for IEEPA Refunds - Entries Flagged for Reconciliation",
+  "date": "2026-06-29",
+  "sent": "06/29/2026 05:31 AM EDT",
+  "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/41de055",
+  "topics": [
+   {
+    "href": "/cape/",
+    "label": "CAPE"
+   },
+   {
+    "href": "/cape/phase-2/",
+    "label": "CAPE Phase 2"
+   },
+   {
+    "href": "/glossary/#liquidation",
+    "label": "Liquidation"
+   }
+  ],
+  "body": "CAPE enhancements are deployed in the ACE Portal: CAPE Declarations may now include entries flagged for reconciliation (types 01, 02, 06) with no type 09 reconciliation entry filed, limited to unliquidated entries and entries liquidated within 80 days of the declaration filing date.\n\nPhase 1 requirements remain in effect (see CSMS 68340863 and 69035485). Contact: IEEPAREFUNDS@cbp.dhs.gov.",
+  "bodyIsSummary": true
+ },
+ {
+  "number": "69127837",
+  "subject": "UPDATE – Consolidated Administration and Processing of Entries (CAPE) for IEEPA Refunds – Warehouse Entries",
+  "date": "2026-07-02",
+  "sent": "07/02/2026 04:26 PM EDT",
+  "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/41ece9d",
+  "topics": [
+   {
+    "href": "/cape/",
+    "label": "CAPE"
+   },
+   {
+    "href": "/glossary/#liquidation",
+    "label": "Liquidation"
+   }
+  ],
+  "body": "From July 7, 2026 warehouse entries (types 21 and 22) are no longer accepted on a CAPE Declaration and are rejected with 'ENTRY TYPE NOT ALLOWED'.\n\nWarehouse withdrawals (types 31, 32, 34, 38) remain accepted because the IEEPA duties were paid at withdrawal; refunds on them are issued when the associated warehouse entry is reliquidated in the normal course, after all withdrawals are complete.\n\nWarehouse entries accepted between April 20 and July 6, 2026 without their withdrawals will not be reliquidated with an IEEPA refund; file separate CAPE Declarations for the withdrawals.\n\nContact: traderelations@cbp.dhs.gov. Related CSMS: 68340863.",
+  "bodyIsSummary": true
+ },
+ {
+  "number": "69570464",
+  "subject": "IMPORTANT: Review ACE Reports for Rejected Refunds Due to Lack of ACH Enrollment",
+  "date": "2026-08-18",
+  "sent": "08/18/2026 02:49 PM EDT",
+  "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4258fa0",
+  "topics": [
+   {
+    "href": "/ach-holds/",
+    "label": "ACH refunds"
+   }
+  ],
+  "body": "CBP asks brokers (and importers) to run the ACH Rejected Refunds Report (REV-613) in ACE Reports to find refunds rejected because the importer was not enrolled for ACH refunds.\n\nAffected importers: (1) authorize ACH refunds in the ACE Secure Data Portal, (2) email frn-achrefundsupport@cbp.dhs.gov to report the new enrollment. Unenrolled importers may keep seeing delayed or rejected refunds.",
+  "bodyIsSummary": true
+ },
+ {
+  "number": "69635410",
+  "subject": "Update to ACE CATAIR Error Dictionary: New Error F883 PSC NOT ALLOWED TO MODIFY IEEPA HTS",
+  "date": "2026-08-24",
+  "sent": "08/24/2026 03:28 PM EDT",
+  "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4268d52",
+  "topics": [
+   {
+    "href": "/status/",
+    "label": "Status"
+   }
+  ],
+  "body": "ACE CATAIR Error Dictionary V52 adds a validation: a post-summary correction on a Foreign Trade Zone entry (type 06) may not change the IEEPA HTS number in any way. New error F883 'PSC NOT ALLOWED TO MODIFY IEEPA HTS'. Deployed to CERT and PROD on August 21, 2026.\n\nContacts: Client Representative; esar@cbp.dhs.gov.",
+  "bodyIsSummary": true
+ },
+ {
+  "number": "70162211",
+  "subject": "ACE Portal: Addition of Verification Step for ACH Refund Changes – Coming October 10",
+  "date": "2026-10-09",
+  "sent": "10/09/2026 12:18 PM EDT",
+  "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/42e9723",
+  "topics": [
+   {
+    "href": "/ach-holds/",
+    "label": "ACH refunds"
+   }
+  ],
+  "body": "From October 10, 2026 adding or editing ACH refund information in an importer sub-account of the ACE Portal requires a security token sent by email (SMS copy optional). Other authorized users on the sub-account can opt in to email or text alerts after any ACH refund change.\n\nFollows the September addition of SMS login authentication. Guide 'ACE Portal: ACH Bank Information for Electronic Refunds' will be updated. Contact: ACE.Support@cbp.dhs.gov.",
+  "bodyIsSummary": true
+ }
+]

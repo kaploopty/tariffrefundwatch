@@ -1,0 +1,20 @@
+// Glossary terms. Fixed explanatory wording; ids are link targets (/glossary/#liquidation) used by other pages.
+export const TERMS = [
+  { id: 'ieepa', term: 'IEEPA', more: '/tariff/', text: 'The International Emergency Economic Powers Act. The Supreme Court held on 20 February 2026 that it does not authorize tariffs, which is why duties charged under it are being refunded.' },
+  { id: 'cape', term: 'CAPE', more: '/cape/', text: "Consolidated Administration and Processing of Entries: the tool in CBP's ACE Portal where importers and brokers file declarations to get IEEPA duties refunded." },
+  { id: 'ace', term: 'ACE', more: '/portal/', text: "Automated Commercial Environment, CBP's system for import entries. The ACE Secure Data Portal is where CAPE declarations and ACH refund enrollment are filed." },
+  { id: 'importer-of-record', term: 'Importer of record', more: '/individuals/', text: 'The party legally responsible for an import entry and for paying its duties. IEEPA refunds go to the importer of record or the party it designates.' },
+  { id: 'liquidation', term: 'Liquidation', more: '/entry-month/', text: 'CBP\'s final computation of the duties owed on an entry, usually about 314 days after entry. Until then an entry is "unliquidated".' },
+  { id: 'reliquidation', term: 'Reliquidation', more: '/cape/', text: 'CBP re-doing a liquidation. CAPE refunds on liquidated entries are made by reliquidating them without the IEEPA duties.' },
+  { id: 'finally-liquidated', term: 'Finally liquidated', more: '/cape/phase-3/', text: 'Used here for entries liquidated more than 80 days ago, which CAPE Phases 1 and 2 do not accept. They need a court order (Phase 3) or relief through the class action.' },
+  { id: 'protest', term: 'Protest', more: '/cape/phase-1/', text: "An importer's formal challenge to a liquidation, filed with CBP within 180 days of liquidation." },
+  { id: 'reconciliation', term: 'Reconciliation', more: '/cape/phase-2/', text: 'A process that lets importers file entries with some details unresolved and settle them later in a type 09 reconciliation entry. Flagged entries are handled in CAPE Phase 2.' },
+  { id: 'ach', term: 'ACH refund enrollment', more: '/ach-holds/', text: 'CBP pays refunds only by electronic ACH transfer. The importer or its designee must enroll bank details in the ACE Portal, or the refund is held.' },
+  { id: 'form-4811', term: 'CBP Form 4811', more: '/ach-holds/', text: 'The form an importer uses to name another party, such as a broker, to receive its refunds and notices.' },
+  { id: 'csms', term: 'CSMS', more: '/csms/', text: "Cargo Systems Messaging Service, CBP's bulletin channel for the trade. Each message has an eight-digit number." },
+  { id: 'cit', term: 'Court of International Trade', more: '/cases/', text: 'The federal court in New York that hears customs and trade cases, including the IEEPA refund suits. Appeals go to the Federal Circuit.' },
+  { id: 'class-action', term: 'Class action', more: '/case/freestyle-world-v-united-states/', text: 'A suit brought on behalf of a group. Freestyle World v. United States is a certified class of importers that paid IEEPA duties and did not sue on their own.' },
+  { id: 'section-122', term: 'Section 122', more: '/tariff/section-122/', text: 'A Trade Act of 1974 provision used for a temporary import surcharge from 24 February to 24 July 2026. Refunds are disputed in court.' },
+  { id: 'section-232', term: 'Section 232', more: '/tariff/section-232/', text: 'A Trade Expansion Act of 1962 provision behind the steel, aluminum, auto, copper and lumber tariffs. Not part of the IEEPA refund process.' },
+  { id: 'section-301', term: 'Section 301', more: '/tariff/section-301/', text: 'A Trade Act of 1974 provision behind tariffs on Chinese goods since 2018. Not part of the IEEPA refund process.' },
+];

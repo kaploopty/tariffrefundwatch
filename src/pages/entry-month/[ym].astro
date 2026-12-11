@@ -1,0 +1,55 @@
+---
+// One page per entry month: IEEPA orders in force, which refund route applies, usual liquidation timing and accrued interest.
+import Layout from '../../layouts/Layout.astro';
+import Updated from '../../components/Updated.astro';
+import Schedule from '../../components/Schedule.astro';
+import { T } from '../../lib/site.js';
+import { TODAY, trackById } from '../../lib/data.js';
+import { dShort, dLong, monthName, usd2 } from '../../lib/format.js';
+import { addDays } from '../../lib/interest.js';
+import { entryMonths, monthFacts, entryMonthUpdated, POSITION_LONG, LIQUIDATION_DAYS, CAPE_WINDOW_DAYS, IEEPA_FROM, IEEPA_TO } from '../../lib/families/core.js';
+
+export function getStaticPaths() {
+  return entryMonths.map((ym, i) => ({ params: { ym }, props: { ym, prev: entryMonths[i - 1] || null, next: entryMonths[i + 1] || null } }));
+}
+const { ym, prev, next } = Astro.props;
+const m = monthFacts(ym);
+const updated = entryMonthUpdated(ym);
+const n = m.orders.length;
+const monthOnly = (iso) => dLong(iso).split(' ')[1];
+// the first and last months were only partly covered
+const startsLate = IEEPA_FROM.startsWith(ym) && IEEPA_FROM.slice(8) !== '01';
+const endsEarly = IEEPA_TO.startsWith(ym);
+const page = (id) => trackById[id].page;
+---
+<Layout title={T(`IEEPA refund for ${m.name} entries: route, liquidation and interest`)} description={`Entries from ${m.name}: ${n} IEEPA order${n === 1 ? '' : 's'} in force, typical liquidation ${dShort(m.liqFrom)} to ${dShort(m.liqTo)}, which refund route applies and interest accrued per $1,000.`}
+  path={`/entry-month/${ym}/`} updated={updated} crumbs={[{ href: '/entry-month/', label: 'By entry month' }, { label: m.name }]}>
+<h1>IEEPA refund for {m.name} entries</h1>
+<Updated date={updated} />
+{startsLate && <p class="note">IEEPA duties began on {dLong(IEEPA_FROM)}, so entries from 1 to {+addDays(IEEPA_FROM, -1).slice(8)} {monthOnly(IEEPA_FROM)} carried none.</p>}
+{endsEarly && <p class="note">IEEPA duties ended for goods entered on or after {dLong(addDays(IEEPA_TO, 1))}.</p>}
+<h2>IEEPA orders in force in {m.name}</h2>
+<table><thead><tr><th>Tariff</th><th>In force from</th><th>Order</th></tr></thead><tbody>
+{m.orders.map((t) => <tr><td><a href={`/tariff/${t.slug}/`}>{t.name}</a></td><td class="when">{dShort(t.from)}</td><td>{t.orderShort}</td></tr>)}
+</tbody></table>
+<h2>Which refund route applies</h2>
+<table><thead><tr><th>If the entry is…</th><th>Route today</th></tr></thead><tbody>
+<tr><td>Unliquidated, or liquidated within the last {CAPE_WINDOW_DAYS} days</td><td><a href={page('cape-phase-1')}>CAPE Phase 1</a> (<a href={page('cape-phase-2')}>Phase 2</a> if flagged for reconciliation)</td></tr>
+<tr><td>Liquidated more than {CAPE_WINDOW_DAYS} days ago, and you have your own Court of International Trade order</td><td><a href={page('cape-phase-3')}>CAPE Phase 3</a></td></tr>
+<tr><td>Liquidated more than {CAPE_WINDOW_DAYS} days ago, no suit of your own</td><td><a href={page('class-action-freestyle-world')}>Class action</a> (no refund order yet)</td></tr>
+</tbody></table>
+<h3>Typical timing for {m.name} entries</h3>
+<table><tbody>
+<tr><td>Usual liquidation (about {LIQUIDATION_DAYS} days after entry)</td><td>{dShort(m.liqFrom)} to {dShort(m.liqTo)}</td></tr>
+<tr><td>End of the {CAPE_WINDOW_DAYS}-day window CAPE Phases 1 and 2 accept</td><td>{dShort(m.winFrom)} to {dShort(m.winTo)}</td></tr>
+<tr><td>Position on {dShort(TODAY)}</td><td>{POSITION_LONG[m.position]}</td></tr>
+</tbody></table>
+<p class="sub">These dates assume the usual {LIQUIDATION_DAYS}-day cycle. Many entries liquidated earlier or later, or were extended or suspended. The entry's actual liquidation date in ACE controls.</p>
+<h2>Interest accrued so far</h2>
+<table><thead><tr><th>Per $1,000 of duty deposited on {dShort(m.mid)}</th><th class="num">Corporation</th><th class="num">Non-corporate</th></tr></thead><tbody>
+<tr><td>Estimated interest to {dShort(TODAY)} ({m.days} days)</td><td class="num">{usd2(m.corp)}</td><td class="num">{usd2(m.nonCorp)}</td></tr>
+</tbody></table>
+<p class="sub">Estimate only, using the quarterly overpayment rates CBP publishes and daily compounding. CBP computes interest to the date of liquidation or reliquidation, so the paid amount can differ. <a href="/interest/">Rates and method</a> · <a href={`/route-finder/?entry=${m.mid}`}>Estimate for your own amount</a></p>
+<p>{prev && <a href={`/entry-month/${prev}/`}>← {monthName(prev)}</a>} · <a href="/entry-month/">All entry months</a> · {next && <a href={`/entry-month/${next}/`}>{monthName(next)} →</a>}</p>
+<Schedule keys={['fr', 'csms']} />
+</Layout>

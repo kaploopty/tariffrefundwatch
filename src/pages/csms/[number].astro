@@ -1,0 +1,39 @@
+---
+// One page per CBP message: number, date, link to the original, text or summary, and related messages.
+import Layout from '../../layouts/Layout.astro';
+import Updated from '../../components/Updated.astro';
+import Schedule from '../../components/Schedule.astro';
+import Src from '../../components/Src.astro';
+import { T, abs, NAME } from '../../lib/site.js';
+import { csms } from '../../lib/data.js';
+import { dShort } from '../../lib/format.js';
+import { csmsTitle, csmsDescription, relatedMessages } from '../../lib/families/core.js';
+
+export function getStaticPaths() {
+  return csms.map((m, i) => ({ params: { number: m.number }, props: { m, earlier: csms[i - 1] || null, later: csms[i + 1] || null } }));
+}
+const { m, earlier, later } = Astro.props;
+const path = `/csms/${m.number}/`;
+const related = relatedMessages(m);
+const jsonld = [{
+  '@context': 'https://schema.org', '@type': 'Article', headline: `CSMS #${m.number}: ${m.subject}`.slice(0, 110), url: abs(path), description: csmsDescription(m),
+  datePublished: m.date, dateModified: m.date,
+  author: { '@type': 'Organization', name: NAME, url: abs('/about/') },
+  isBasedOn: m.url,
+}];
+---
+<Layout title={T(csmsTitle(m))} description={csmsDescription(m)} path={path} updated={m.date} ogType="article" crumbs={[{ href: '/csms/', label: 'CBP messages' }, { label: `CSMS #${m.number}` }]} jsonld={jsonld}>
+<h1>CSMS #{m.number}: {m.subject}</h1>
+<Updated date={m.date} />
+<table><tbody>
+<tr><td>Message number</td><td>{m.number}</td></tr>
+<tr><td>Sent by CBP</td><td>{m.sent || dShort(m.date)}</td></tr>
+<tr><td>Original</td><td><Src href={m.url}>CBP bulletin on GovDelivery</Src></td></tr>
+{m.topics.length > 0 && <tr><td>Topics</td><td>{m.topics.map((t) => <><a href={t.href}>{t.label}</a> · </>)}</td></tr>}
+</tbody></table>
+<h2>{m.bodyIsSummary ? 'Summary' : 'Message text'}</h2><div class="pre">{m.body}</div>
+{m.bodyIsSummary && <p class="note">This is a summary written from the bulletin, not CBP's wording. CBP's full text replaces it when the message is next read from CBP's feed; until then, read the <Src href={m.url}>original</Src>.</p>}
+{related.length > 0 && <><h2>Related messages</h2><ul class="plain">{related.map((r) => <li><span class="when">{dShort(r.date)}</span><br><a href={`/csms/${r.number}/`}>CSMS #{r.number}: {r.subject}</a></li>)}</ul></>}
+<p>{earlier && <a href={`/csms/${earlier.number}/`}>← Earlier message</a>} · <a href="/csms/">All messages</a> · {later && <a href={`/csms/${later.number}/`}>Later message →</a>}</p>
+<Schedule keys={['csms']} />
+</Layout>

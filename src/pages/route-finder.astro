@@ -1,0 +1,61 @@
+---
+// Route finder: a small form that says which refund track applies to an entry and estimates interest.
+// The rules table below the form is static and gives the same answers without JavaScript.
+import Layout from '../layouts/Layout.astro';
+import Updated from '../components/Updated.astro';
+import Schedule from '../components/Schedule.astro';
+import { T, abs } from '../lib/site.js';
+import { trackById, csmsByNumber } from '../lib/data.js';
+import { dShort } from '../lib/format.js';
+import { IEEPA_FROM, IEEPA_TO } from '../lib/route.js';
+import { routeFinderUpdated } from '../lib/families/site.js';
+import { routeFinderScript } from '../lib/routefinder.js';
+
+const updated = routeFinderUpdated();
+const t = (id) => trackById[id];
+// rows of the rules table that point at a live track: [entry, track id, link text]
+const trackRows = [
+  ['Unliquidated, or liquidated within the last 80 days', 'cape-phase-1', 'CAPE Phase 1'],
+  ['Same, but flagged for reconciliation with no type 09 entry filed', 'cape-phase-2', 'CAPE Phase 2'],
+  ['Liquidated more than 80 days ago, with your own court order', 'cape-phase-3', 'CAPE Phase 3'],
+  ['Liquidated more than 80 days ago, no suit of your own', 'class-action-freestyle-world', 'Class action'],
+];
+const guidance = ['68340863', '69035485'].filter((n) => csmsByNumber[n]); // the CAPE Phase 1 and Phase 2 messages
+const description = 'Find which IEEPA refund route applies to an entry (CAPE Phase 1, 2 or 3, or the class action) from its entry date and liquidation status, with an interest estimate. Runs in your browser; nothing is stored.';
+const jsonld = [{
+  '@context': 'https://schema.org', '@type': 'WebApplication', name: 'IEEPA refund route finder', url: abs('/route-finder/'), description,
+  applicationCategory: 'BusinessApplication', operatingSystem: 'Any', isAccessibleForFree: true,
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+}];
+---
+<Layout title={T('IEEPA refund route finder and interest estimator')} description={description} path="/route-finder/" updated={updated} ogImage="/og/route-finder.png" crumbs={[{ label: 'Route finder' }]} jsonld={jsonld}>
+<h1>IEEPA refund route finder</h1>
+{updated && <Updated date={updated} />}
+<p class="lede">Which refund track applies to an entry, and roughly how much interest has accrued. An estimate for orientation, not legal advice. Nothing you enter leaves your browser.</p>
+<form id="rf">
+<fieldset><legend>Your entry</legend>
+<label for="entry">Entry date</label><input type="date" id="entry" name="entry" min="2025-01-01" max="2026-12-31" required>
+<label for="liq">Liquidation status</label><select id="liq" name="liq"><option value="unknown">I don't know</option><option value="unliquidated">Not liquidated yet</option><option value="liquidated">Liquidated</option></select>
+<div id="liqdate-row" hidden><label for="liqdate">Liquidation date</label><input type="date" id="liqdate" name="liqdate"></div>
+<label for="suit">Do you have your own Court of International Trade refund case with a reliquidation order?</label><select id="suit" name="suit"><option value="0">No</option><option value="1">Yes</option></select>
+<label for="recon">Flagged for reconciliation?</label><select id="recon" name="recon"><option value="no">No</option><option value="flagged">Yes, no type 09 reconciliation entry filed</option><option value="flagged-filed">Yes, and a type 09 reconciliation entry is filed</option></select>
+<label for="draw">Associated with a drawback claim?</label><select id="draw" name="draw"><option value="0">No</option><option value="1">Yes</option></select>
+</fieldset>
+<fieldset><legend>Interest estimate (optional)</legend>
+<label for="duty">IEEPA duty paid on the entry, in dollars</label><input type="number" id="duty" name="duty" min="0" step="0.01" inputmode="decimal" placeholder="10000">
+<label for="corp">Importer type</label><select id="corp" name="corp"><option value="1">Corporation</option><option value="0">Not a corporation</option></select>
+</fieldset>
+<button type="submit">Show my route</button>
+</form>
+<div id="result" class="card" hidden style="margin-top:16px" aria-live="polite"></div>
+<noscript><p class="note">The form needs JavaScript. The table below gives the same answers.</p></noscript>
+<h2>The rules, in one table</h2>
+<div class="scroll"><table><thead><tr><th>Entry</th><th>Route</th><th>Status</th></tr></thead><tbody>
+<tr><td>Entered before {dShort(IEEPA_FROM)} or after {dShort(IEEPA_TO)}</td><td>No IEEPA duties were charged</td><td>Not covered</td></tr>
+{trackRows.map(([entry, id, label]) => <tr><td>{entry}</td><td>{t(id)?.href ? <a href={t(id).href}>{label}</a> : label}</td><td>{t(id)?.status}</td></tr>)}
+<tr><td>Type 09 reconciliation entry filed, or drawback</td><td>Future CAPE phase</td><td>Not yet open</td></tr>
+</tbody></table></div>
+<p class="sub">Rules follow CBP's CAPE messages{guidance.length > 0 && <> ({guidance.map((n, i) => <>{i > 0 && ', '}<a href={`/csms/${n}/`}>CSMS #{n}</a></>)})</>}, CBP's reports to the court and the class certification opinion. Interest uses the <a href="/interest/">published quarterly rates</a>. Statuses above are as of {dShort(updated)}.</p>
+<Schedule keys={['fr', 'csms', 'dockets']} />
+<script is:inline set:html={routeFinderScript()}></script>
+</Layout>

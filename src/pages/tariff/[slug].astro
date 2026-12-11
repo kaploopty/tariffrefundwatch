@@ -1,0 +1,38 @@
+---
+// One page per tariff type: is it refundable, legal basis, dates in force, orders and the entry months it covers.
+import Layout from '../../layouts/Layout.astro';
+import Updated from '../../components/Updated.astro';
+import Schedule from '../../components/Schedule.astro';
+import Src from '../../components/Src.astro';
+import { T } from '../../lib/site.js';
+import { tariffs, caseBySlug } from '../../lib/data.js';
+import { monthName } from '../../lib/format.js';
+import { tariffDescription } from '../../lib/families/core.js';
+
+export function getStaticPaths() {
+  return tariffs.map((t) => ({ params: { slug: t.slug }, props: { t } }));
+}
+const { t } = Astro.props;
+const related = t.relatedCase ? caseBySlug[t.relatedCase] : null;
+const others = tariffs.filter((x) => x.slug !== t.slug);
+---
+<Layout title={T(t.title)} description={tariffDescription(t)} path={`/tariff/${t.slug}/`} updated={t.updated} crumbs={[{ href: '/tariff/', label: 'Tariff types' }, { label: t.name }]}>
+<h1>{t.h1}</h1>
+<Updated date={t.updated} />
+<div class="card"><p><span class:list={['chip', t.chip.cls]}>{t.chip.label}</span></p><p>{t.summary}</p>{t.sourceUrl && <p class="sub"><Src href={t.sourceUrl}>Source</Src></p>}</div>
+<h2>Facts</h2>
+<table><tbody>
+<tr><td>Legal basis</td><td>{t.legalBasis}</td></tr>
+<tr><td>In force</td><td>{t.inForce}</td></tr>
+{related && <tr><td>Related case</td><td><a href={`/case/${related.slug}/`}>{related.crumb}</a></td></tr>}
+</tbody></table>
+<h2>Orders</h2>
+{t.orders.length > 0
+  ? <ul class="plain">{t.orders.map((o) => <li set:html={o} />)}</ul>
+  : <p>The orders behind this tariff are not listed here yet.</p>}
+{t.months.length > 0 && <><h2>Entry months covered</h2><p>{t.months.map((ym) => <><a href={`/entry-month/${ym}/`}>{monthName(ym)}</a> · </>)}</p></>}
+<h2>Other tariff types</h2>
+<ul class="cols">{others.map((o) => <li><a href={`/tariff/${o.slug}/`}>{o.name}</a></li>)}</ul>
+<p><a href="/route-finder/">Which refund route applies to my entries?</a></p>
+<Schedule keys={['fr', 'dockets']} />
+</Layout>

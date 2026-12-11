@@ -1,0 +1,49 @@
+---
+// Refunds for individuals: the three questions people ask, the carriers that pass refunds through, and the bills in Congress.
+import Layout from '../layouts/Layout.astro';
+import Updated from '../components/Updated.astro';
+import Schedule from '../components/Schedule.astro';
+import Src from '../components/Src.astro';
+import { T, abs } from '../lib/site.js';
+import { bills, trackById, STATUS_LABEL, STATUS_CHIP } from '../lib/data.js';
+import { dShort, host } from '../lib/format.js';
+import { individualsUpdated, refunders, withPortal } from '../lib/families/site.js';
+
+const updated = individualsUpdated();
+const carriers = withPortal();
+const paying = refunders();
+const law = trackById.legislation;
+// Fixed questions and answers; the tables below carry the dated facts.
+const faq = [
+  ['Is the government sending tariff refund checks to individuals?', 'No. Refunds of IEEPA duties go to the importer of record, the business or person that paid the duty to U.S. Customs and Border Protection. No law providing tariff refund or rebate payments to individuals has been enacted.'],
+  ['Can I get a tariff refund on a package I paid duties on?', 'If a carrier such as UPS, FedEx or DHL acted as importer of record and billed you the duty, the carrier claims the refund from CBP and passes it on. Each carrier has its own process.'],
+  ['Will stores refund the tariffs I paid through higher prices?', 'That is up to each company. Some carriers pass refunds through; several large retailers have said they will lower prices instead. Company-by-company status is listed on this site.'],
+];
+const jsonld = [{
+  '@context': 'https://schema.org', '@type': 'FAQPage', url: abs('/individuals/'),
+  mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+}];
+---
+<Layout title={T('Tariff refund check for individuals: is the government sending refunds?')} description="Tariff refund check for individuals: no government payment has been enacted. Refunds go to importers of record; carriers pass them through. Carrier portals and the status of refund bills in Congress." path="/individuals/" updated={updated} crumbs={[{ label: 'Individuals' }]} jsonld={jsonld}>
+<h1>Tariff refund check for individuals: is the government sending refunds?</h1>
+{updated && <Updated date={updated} />}
+{faq.map(([q, a]) => <><h2>{q}</h2><p>{a}</p></>)}
+{carriers.length > 0 && <>
+<h2>Carriers: where to claim</h2>
+<div class="scroll"><table><thead><tr><th>Carrier</th><th>Status</th><th>Official page</th></tr></thead><tbody>
+{carriers.map((c) => <tr><td><a href={`/company/${c.slug}/`}>{c.name} tariff refund</a></td><td><span class:list={['chip', STATUS_CHIP[c.status]]}>{STATUS_LABEL[c.status]}</span></td><td><Src href={c.portalUrl}>{host(c.portalUrl)}</Src></td></tr>)}
+</tbody></table></div>
+</>}
+<h2>Companies that say they refund customers</h2>
+{paying.length > 0
+  ? <ul>{paying.map((c) => <li><a href={`/company/${c.slug}/`}>{c.name}</a></li>)}</ul>
+  : <p>None found in the sources checked.</p>}
+<p><a href="/companies/refunding-customers/">Who is giving tariff refunds?</a> · <a href="/companies/">All companies</a></p>
+<h2 id="bills">Refund and rebate bills in Congress</h2>
+{law && <p><span class:list={['chip', law.chip]}>{law.status}</span> {law.summary}</p>}
+<div class="scroll"><table><thead><tr><th>Bill</th><th>What it would do</th><th>Introduced</th><th>Latest action</th></tr></thead><tbody>
+{bills.map((b) => <tr><td><Src href={b.url}>{b.number}</Src><br>{b.title}</td><td>{b.what}</td><td class="when">{dShort(b.introduced)}</td><td>{b.latestAction}{b.latestActionDate && <><br><span class="when">{dShort(b.latestActionDate)}</span></>}</td></tr>)}
+</tbody></table></div>
+<p class="sub">{law?.source && <>Source: <Src href={law.source.url}>{law.source.label}</Src>. </>}A bill being introduced does not mean payments are coming; none has had a floor vote.</p>
+<Schedule keys={['congress', 'statements']} />
+</Layout>

@@ -1,0 +1,54 @@
+{
+ "notes": "All main figures are as of 12 p.m. ET on 24 November 2026 (Phase 3 figures as of 3 p.m. ET the same day) and are stated by CBP as approximate ('approximately $130.94 billion', 'approximately $646.51 million'). refundedUsd is refunds (duties plus interest) completed in the CAPE Refund component, i.e. certified by CBP and sent to Treasury for disbursement. capeDeclarations is declarations submitted; 231,897 passed file validations. phase3Declarations is declarations accepted for processing. liquidatedNotSuedUsd is null: no source read gives an estimate limited to finally liquidated entries of importers that have not sued. Related figures: Slip Op. 26-123 says about $30 billion would remain on deposit if CAPE ceased to function (as of 2 Oct 2026); Holland & Knight (15 Jun 2026) reports a government estimate of 'potentially more than $30 billion' for the contested finally liquidated category; a $11.4 billion (6.9%) figure for all finally liquidated entries circulates in trade press without a primary source located. CBP's 1 December declaration says future phases (reconciliation entries with a type 09 filed, and drawback entries) cover over 380,000 entries and about $5 billion.",
+ "reports": [
+  {
+   "asOf": "2026-11-24",
+   "filed": "2026-12-01",
+   "sourceName": "Declaration of Brandon Lord (CBP), filed 1 December 2026, Freestyle World, Inc. v. U.S. Customs and Border Protection, CIT No. 26-01088, ECF No. 74",
+   "sourceShort": "CBP declaration, ECF No. 74",
+   "sourceUrl": "https://storage.courtlistener.com/recap/gov.uscourts.cit.19175/gov.uscourts.cit.19175.74.0.pdf",
+   "refundedUsd": 130940000000,
+   "acceptedUsd": 138730000000,
+   "capeDeclarations": 328026,
+   "declarationsPassedValidation": 231897,
+   "entriesLiquidatedWithoutIeepa": 36770000,
+   "achHoldCount": 17619,
+   "achHoldUsd": 646510000,
+   "phase3Declarations": 5085,
+   "phase3Entries": 16094086,
+   "futurePhasesEntries": 380000,
+   "futurePhasesUsd": 5000000000,
+   "totalCollectedUsd": 166000000000,
+   "totalCollectedSourceUrl": "https://public-inspection.federalregister.gov/2026-13771.pdf",
+   "refundedIncludesInterest": true,
+   "liquidatedNotSuedUsd": null,
+   "entriesCoveredByPassedDeclarations": 44640000,
+   "entriesFailedEntryValidation": 6990000,
+   "phase3AsOf": "2026-11-24T15:00-05:00"
+  },
+  {
+   "asOf": "2026-11-05",
+   "capeDeclarations": 321021,
+   "acceptedUsd": 138300000000,
+   "refundedUsd": 128400000000,
+   "achHoldCount": 18072,
+   "achHoldUsd": 737000000,
+   "phase3Declarations": 4579,
+   "phase3Entries": 16011353,
+   "sourceUrl": "https://storage.courtlistener.com/recap/gov.uscourts.cit.19175/gov.uscourts.cit.19175.69.0.pdf",
+   "sourceShort": "CBP declaration, ECF No. 69"
+  },
+  {
+   "asOf": "2026-10-23",
+   "capeDeclarations": 315069,
+   "acceptedUsd": 137900000000,
+   "refundedUsd": 127700000000,
+   "achHoldCount": 19797,
+   "achHoldUsd": 990000000,
+   "phase3Declarations": 3960,
+   "phase3Entries": 15834190,
+   "sourceUrl": "https://storage.courtlistener.com/recap/gov.uscourts.cit.19175/gov.uscourts.cit.19175.65.0.pdf",
+   "sourceShort": "CBP declaration, ECF No. 65"
+  }
+ ]
+}

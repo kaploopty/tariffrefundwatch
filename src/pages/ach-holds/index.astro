@@ -1,0 +1,37 @@
+---
+// Refunds held because the importer has no ACH enrollment: CBP's count over time and its messages on fixing it.
+import Layout from '../../layouts/Layout.astro';
+import Updated from '../../components/Updated.astro';
+import Schedule from '../../components/Schedule.astro';
+import Src from '../../components/Src.astro';
+import { T, abs } from '../../lib/site.js';
+import { dShort, num, usd } from '../../lib/format.js';
+import { achReports, achUpdated, messagesFor } from '../../lib/families/core.js';
+
+const updated = achUpdated();
+const reports = achReports();
+const f = reports[0];
+const messages = messagesFor('/ach-holds/');
+const description = `${num(f.achHoldCount)} tariff refunds worth ${usd(f.achHoldUsd)} were on hold for missing ACH bank details as of ${dShort(f.asOf)}. The count over time and CBP's messages on fixing it.`;
+const jsonld = [{
+  '@context': 'https://schema.org', '@type': 'Dataset', name: 'IEEPA refunds on hold for missing ACH details', url: abs('/ach-holds/'), description,
+  license: 'https://creativecommons.org/licenses/by/4.0/', dateModified: updated, isAccessibleForFree: true,
+  temporalCoverage: `${reports[reports.length - 1].asOf}/${f.asOf}`,
+  variableMeasured: ['Refunds on hold', 'Amount held (USD)'],
+}];
+---
+<Layout title={T(`Tariff refund on hold? ${num(f.achHoldCount)} refunds held for missing ACH details`)} description={description} path="/ach-holds/" updated={updated} crumbs={[{ label: 'ACH holds' }]} jsonld={jsonld}>
+<h1>Tariff refunds on hold for missing ACH details</h1>
+<Updated date={updated} />
+<div class="stats"><div class="card"><div class="big">{num(f.achHoldCount)}</div><div class="sub">refunds on hold</div></div><div class="card"><div class="big">{usd(f.achHoldUsd)}</div><div class="sub">held</div></div></div>
+<p class="sub">As of {dShort(f.asOf)}, per CBP's report to the Court of International Trade (<Src href={f.sourceUrl}>source</Src>).</p>
+<p>CBP pays refunds only electronically by ACH. A refund is held when the importer of record, or the party it designated on CBP Form 4811, has no ACH refund enrollment in the ACE Portal.</p>
+<h2>Holds over time</h2>
+<table><thead><tr><th>As of</th><th class="num">Refunds on hold</th><th class="num">Amount</th><th>Source</th></tr></thead><tbody>
+{reports.map((r) => <tr><td class="when">{dShort(r.asOf)}</td><td class="num">{num(r.achHoldCount)}</td><td class="num">{usd(r.achHoldUsd)}</td><td><Src href={r.sourceUrl}>{r.sourceShort}</Src></td></tr>)}
+</tbody></table>
+<h2>CBP's messages on ACH refunds</h2>
+<ul class="plain">{messages.map((m) => <li><span class="when">{dShort(m.date)}</span><br><a href={`/csms/${m.number}/`}>CSMS #{m.number}: {m.subject}</a></li>)}</ul>
+<p><a href="/portal/">Portal links</a> · <a href="/glossary/#ach">What ACH enrollment means</a> · <a href="/status/">All refund figures</a></p>
+<Schedule keys={['figures', 'csms']} />
+</Layout>

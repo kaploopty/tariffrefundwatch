@@ -1,0 +1,37 @@
+---
+// Data and API: the static files anyone can fetch, how to cite them and where the audit trail lives.
+import Layout from '../../layouts/Layout.astro';
+import Updated from '../../components/Updated.astro';
+import { T, abs, NAME, SITE, config } from '../../lib/site.js';
+import { dLong } from '../../lib/format.js';
+import { dataFiles } from '../../lib/datafiles.js';
+import { dataUpdated } from '../../lib/families/site.js';
+
+const updated = dataUpdated();
+const files = dataFiles();
+const description = 'Free tariff refund data: JSON and CSV downloads of refund status, the change log and company statuses, plus feeds. CC BY 4.0, no key needed.';
+const jsonld = [{
+  '@context': 'https://schema.org', '@type': 'Dataset', name: `${NAME}: tariff refund status data`, url: abs('/data/'), description,
+  license: 'https://creativecommons.org/licenses/by/4.0/', isAccessibleForFree: true,
+  ...(updated ? { dateModified: updated } : {}),
+  creator: { '@type': 'Organization', name: NAME, url: SITE + '/' },
+  keywords: ['tariff refunds', 'IEEPA', 'CAPE', 'U.S. Customs and Border Protection', 'Court of International Trade'],
+  distribution: files.map((f) => ({ '@type': 'DataDownload', encodingFormat: f.type, contentUrl: abs(f.path), description: f.what })),
+}];
+---
+<Layout title={T('Tariff refund data: free JSON, CSV and feeds')} description={description} path="/data/" updated={updated} crumbs={[{ label: 'Data and API' }]} jsonld={jsonld}>
+<h1>Tariff refund data and API</h1>
+{updated && <Updated date={updated} />}
+<p class="lede">Everything on this site is available as static files. No key, no rate limit, free to reuse with credit.</p>
+<div class="scroll"><table><thead><tr><th>File</th><th>What it holds</th></tr></thead><tbody>
+{files.map((f) => <tr><td><a href={f.path}>{f.path}</a><br><span class="sub">{f.type}</span></td><td>{f.what}</td></tr>)}
+</tbody></table></div>
+<p>Per-company and per-case feeds: <code>/company/[name]/feed.xml</code> and <code>/case/[name]/feed.xml</code>, linked from each page.</p>
+<h2>Cite this data</h2>
+<pre class="code">{`${NAME}. "Tariff refund status." ${SITE}/ (data as of ${dLong(updated)}). Licensed CC BY 4.0.`}</pre>
+<p>License: <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">Creative Commons Attribution 4.0</a>. Link to the page you used. Court docket data comes from CourtListener and RECAP (Free Law Project); please credit them as well when reusing docket records.</p>
+<h2>Audit trail</h2>
+{config.repoUrl
+  ? <p>The data files and every automated change to them are public in the site's <a href={config.repoUrl} rel="noopener">code repository</a>. How it is collected: <a href="/about/">About and method</a>.</p>
+  : <p>The data files and every automated change to them are public in the site's code repository; the repository link will be added here. How it is collected: <a href="/about/">About and method</a>.</p>}
+</Layout>

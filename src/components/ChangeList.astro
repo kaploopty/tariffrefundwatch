@@ -1,0 +1,9 @@
+---
+// List of change-log records: date · type, then the title linked to its permalink.
+import { dShort } from '../lib/format.js';
+import { typeLabel, changePath } from '../lib/changes.js';
+const { items } = Astro.props;
+---
+{items.length > 0
+  ? <ul class="plain">{items.map((c) => <li><span class="when">{dShort(c.date)}</span> · <span class="sub">{typeLabel(c)}</span><br><a href={changePath(c)}>{c.title}</a></li>)}</ul>
+  : <p class="sub">No changes recorded yet.</p>}

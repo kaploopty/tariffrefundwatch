@@ -1,0 +1,93 @@
+---
+// One standing page per company: "Is <company> giving tariff refunds?"
+// Shown only for companies with at least two independent records (see scripts/lib and README: the two-data-block rule).
+import Layout from '../../layouts/Layout.astro';
+import Updated from '../../components/Updated.astro';
+import Schedule from '../../components/Schedule.astro';
+import Src from '../../components/Src.astro';
+import { T, abs } from '../../lib/site.js';
+import { companies, STATUS_LABEL, STATUS_CHIP, categoryBySlug } from '../../lib/data.js';
+import { dShort } from '../../lib/format.js';
+import { companyTitle, companyDescription, companyBadge, isCarrier, sorted } from '../../lib/families/companies.js';
+import { dataUri } from '../../lib/badge.js';
+
+export function getStaticPaths() {
+  return companies.map((c) => ({ params: { slug: c.slug }, props: { c } }));
+}
+const { c } = Astro.props;
+const cat = categoryBySlug[c.category];
+const path = `/company/${c.slug}/`;
+const label = STATUS_LABEL[c.status];
+const peers = sorted.filter((x) => x.category === c.category && x.slug !== c.slug).slice(0, 8);
+const sched = ['statements', 'sec', ...(c.ownSuit ? ['suits'] : [])];
+const portalText = c.portalUrl.replace(/^https?:\/\//, '');
+const jsonld = [{
+  '@context': 'https://schema.org', '@type': 'Article', headline: `Is ${c.name} giving tariff refunds?`, url: abs(path),
+  dateModified: c.updated, datePublished: c.timeline.length ? c.timeline[c.timeline.length - 1].date : c.updated,
+  about: { '@type': 'Organization', name: c.legalName || c.name },
+  author: { '@type': 'Organization', name: 'Tariff Refund Watch', url: abs('/about/') },
+  image: abs(`/og/company-${c.slug}.png`),
+}];
+---
+<Layout title={T(companyTitle(c))} description={companyDescription(c)} path={path} updated={c.updated} ogImage={`/og/company-${c.slug}.png`} ogType="article"
+  crumbs={[{ href: '/companies/', label: 'Companies' }, { href: `/companies/${cat.slug}/`, label: cat.name }, { label: c.name }]} jsonld={jsonld}>
+<h1>Is {c.name} giving tariff refunds?</h1>
+<Updated date={c.updated} />
+<div class="card">
+<p><span class:list={['chip', STATUS_CHIP[c.status]]}>{label}</span> <span class="sub">as of {dShort(c.statusAsOf)}</span></p>
+{c.statusNote && <p>{c.statusNote}</p>}
+{c.status === 'none' && <p class="sub">"No statement found" means no public statement about passing refunds to customers turned up in the sources checked on that date. It is not a finding that the company declined.</p>}
+<p class="sub">{c.legalName} · <a href={`/companies/${cat.slug}/`}>{cat.name}</a>{c.ownSuit && <> · <a href="/companies/sued/">sued for a refund</a></>}{c.classActions.length > 0 && <> · <a href="/companies/class-actions/">named in a class action</a></>}</p>
+</div>
+{c.statements.length > 0 && <>
+<h2>What {c.name} has said</h2>
+{c.statements.map((s) => <blockquote>"{s.quote}"<footer>{s.attribution}{s.url && <> · <Src href={s.url}>{s.sourceName}</Src></>}</footer></blockquote>)}
+</>}
+{c.portalUrl && <>
+<h2>{c.name} tariff refund portal</h2>
+<p>Official page: <Src href={c.portalUrl}>{portalText}</Src></p>
+{c.howToClaim.length > 0 && <><h3>How to claim, from {c.name}'s own instructions</h3><ol>{c.howToClaim.map((s) => <li>{s}</li>)}</ol></>}
+<p class="sub">See all carrier and government portals on the <a href="/portal/">tariff refund portal page</a>.</p>
+</>}
+<h2>{c.name}'s own refund lawsuit</h2>
+{c.ownSuit ? <>
+<table><tbody>
+<tr><td>Case</td><td>{c.ownSuit.caseName}</td></tr>
+<tr><td>Court</td><td>{c.ownSuit.court}</td></tr>
+<tr><td>Docket number</td><td>{c.ownSuit.docketNumber}</td></tr>
+<tr><td>Filed</td><td>{c.ownSuit.filed ? dShort(c.ownSuit.filed) : 'date not found'}</td></tr>
+{c.ownSuit.judge && <tr><td>Judge</td><td>{c.ownSuit.judge}</td></tr>}
+{c.ownSuit.lastActivity && <tr><td>Last activity</td><td>{dShort(c.ownSuit.lastActivity)}</td></tr>}
+<tr><td>Docket</td><td><Src href={c.ownSuit.url}>{c.ownSuit.urlLabel}</Src></td></tr>
+</tbody></table>
+{c.ownSuit.entries?.length > 0 && <><h3>Latest docket entries</h3><ul class="plain">{c.ownSuit.entries.slice(0, 8).map((e) => <li><span class="when">{dShort(e.date)}</span>{e.number != null && <> · entry {e.number}</>}<br>{e.text}{e.url && <> <span class="sub">(<Src href={e.url}>document</Src>)</span></>}</li>)}</ul></>}
+<p class="sub">Importers with their own court order can use <a href="/cape/phase-3/">CAPE Phase 3</a> for finally liquidated entries.</p>
+</> : <p>No refund suit by {c.name} in the Court of International Trade was found in the sources checked.</p>}
+<h2>Consumer class actions naming {c.name}</h2>
+{c.classActions.length === 0 && <p>No class action naming {c.name} was found in the sources checked.</p>}
+{c.classActions.length > 0 && <>
+<div class="scroll"><table><thead><tr><th>Case</th><th>Court</th><th>Docket</th><th>Filed</th><th>Source</th></tr></thead><tbody>
+{c.classActions.map((a) => <tr><td>{a.caseName}</td><td>{a.court || 'not found'}</td><td>{a.docketNumber || 'not found'}</td><td class="when">{a.filed ? dShort(a.filed) : 'not found'}</td><td><Src href={a.url}>{a.sourceName}</Src></td></tr>)}
+</tbody></table></div><p class="sub">A filed class action is an allegation, not a finding. Case details are as listed by the linked source.</p>
+</>}
+<h2>SEC filings that mention IEEPA refunds</h2>
+{c.secFilings.length === 0 && <p>No SEC filing by {c.name} mentioning IEEPA refunds was found{c.cik ? ' in the sources checked' : ' (no SEC registrant number on file for this company)'}.</p>}
+{c.secFilings.length > 0 && <>
+<div class="scroll"><table><thead><tr><th>Date</th><th>Form</th><th>What it says</th></tr></thead><tbody>
+{c.secFilings.map((f) => <tr><td class="when">{dShort(f.date)}</td><td><Src href={f.url}>{f.form}</Src></td><td>{f.note}</td></tr>)}
+</tbody></table></div>
+</>}
+{c.timeline.length > 0 && <>
+<h2>Timeline</h2>
+<ul class="plain">{c.timeline.map((e) => <li><span class="when">{dShort(e.date)}</span><br>{e.text}{e.url && <> <span class="sub">(<Src href={e.url}>{e.sourceName}</Src>)</span></>}</li>)}</ul>
+</>}
+<h2>Embed and follow</h2>
+<p><img src={dataUri(companyBadge(c))} alt={`${c.name} tariff refund status: ${label}`} width="340" height="28" loading="lazy" style="max-width:100%;height:auto"></p>
+<p class="sub"><a href={`/company/${c.slug}/feed.xml`}>Feed for {c.name}</a> · <a href="/embed/">Embed this badge</a> · <a href="/data/companies.csv">All companies (CSV)</a></p>
+{peers.length > 0 && <>
+<h2>Other {cat.name.toLowerCase()}</h2>
+<ul class="cols">{peers.map((p) => <li><a href={`/company/${p.slug}/`}>{p.name}</a> <span class="sub">· {STATUS_LABEL[p.status]}</span></li>)}</ul>
+</>}
+<p class="sub">Related: <a href="/individuals/">Tariff refunds for individuals</a> · <a href="/companies/refunding-customers/">Who is giving tariff refunds?</a> · <a href="/status/">IEEPA refund status</a></p>
+<Schedule keys={sched} />
+</Layout>

@@ -1,0 +1,1898 @@
+{
+ "categories": [
+  {
+   "slug": "carriers",
+   "name": "Carriers",
+   "title": "Carriers: which are giving tariff refunds?",
+   "h1": "Carriers: tariff refund status by company"
+  },
+  {
+   "slug": "retailers",
+   "name": "Retailers",
+   "title": "Retailers: which are giving tariff refunds?",
+   "h1": "Retailers: tariff refund status by company"
+  },
+  {
+   "slug": "apparel",
+   "name": "Apparel and footwear",
+   "title": "Apparel and footwear: which are giving tariff refunds?",
+   "h1": "Apparel and footwear: tariff refund status by company"
+  },
+  {
+   "slug": "automotive",
+   "name": "Automotive",
+   "title": "Automotive: which are giving tariff refunds?",
+   "h1": "Automotive: tariff refund status by company"
+  },
+  {
+   "slug": "food",
+   "name": "Food",
+   "title": "Food: which are giving tariff refunds?",
+   "h1": "Food: tariff refund status by company"
+  },
+  {
+   "slug": "consumer-goods",
+   "name": "Consumer goods",
+   "title": "Consumer goods: which are giving tariff refunds?",
+   "h1": "Consumer goods: tariff refund status by company"
+  },
+  {
+   "slug": "electronics",
+   "name": "Electronics",
+   "title": "Electronics: which are giving tariff refunds?",
+   "h1": "Electronics: tariff refund status by company"
+  },
+  {
+   "slug": "industrial",
+   "name": "Industrial",
+   "title": "Industrial: which are giving tariff refunds?",
+   "h1": "Industrial: tariff refund status by company"
+  }
+ ],
+ "companies": [
+  {
+   "slug": "amazon",
+   "name": "Amazon",
+   "legalName": "Amazon.com, Inc.",
+   "category": "retailers",
+   "status": "other",
+   "statusAsOf": "2026-07-30",
+   "statusNote": "Amazon's CFO said refunds will be issued automatically only in a limited set of cases where it can trace specific import charges passed to customers; otherwise refunds go toward low prices.",
+   "updated": "2026-10-02",
+   "page": true,
+   "statements": [
+    {
+     "quote": "we will proactively contact affected customers and automatically issue refunds to them",
+     "attribution": "Amazon CFO Brian Olsavsky on investor call, 30 Jul 2026",
+     "sourceName": "Boston Globe (AP)",
+     "url": "https://www.bostonglobe.com/2026/08/13/business/tariff-refunds-shippers/"
+    }
+   ],
+   "portalUrl": "",
+   "howToClaim": [],
+   "ownSuit": null,
+   "classActions": [
+    {
+     "caseName": "Rittenhouse v. Amazon.com, Inc.",
+     "court": "U.S. District Court, E.D.N.Y.",
+     "docketNumber": "2:26-cv-03392",
+     "filed": "2026-06-05",
+     "sourceName": "openclassactions.com",
+     "url": "https://openclassactions.com/tariff-class-actions.php"
+    },
+    {
+     "caseName": "In re Amazon Tariff Litigation (MDL No. 3197)",
+     "court": "U.S. District Court, W.D. Wash.",
+     "docketNumber": "",
+     "filed": null,
+     "sourceName": "tradelawcounsel.com",
+     "url": "https://www.tradelawcounsel.com/insights-news/2026/11/15/consumer-class-actions-over-ieepa-tariff-refunds-pass-100-filings-motions-to-dismiss-remain-pending-and-no-consumer-class-has-been-certified"
+    }
+   ],
+   "secFilings": [
+    {
+     "date": "2026-07-31",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000026/amzn-20260630.htm",
+     "note": "Says Amazon received approximately $640 million of IEEPA tariff refunds, the significant majority of refunds expected."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-10-02",
+     "text": "The Judicial Panel on Multidistrict Litigation centralized suits against Amazon as In re Amazon Tariff Litigation, MDL No. 3197, in the Western District of Washington.",
+     "url": "https://www.tradelawcounsel.com/insights-news/2026/11/15/consumer-class-actions-over-ieepa-tariff-refunds-pass-100-filings-motions-to-dismiss-remain-pending-and-no-consumer-class-has-been-certified",
+     "sourceName": "tradelawcounsel.com"
+    },
+    {
+     "date": "2026-07-31",
+     "text": "Amazon's 10-Q reported approximately $640 million of IEEPA tariff refunds received in the second quarter.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000026/amzn-20260630.htm",
+     "sourceName": "sec.gov"
+    },
+    {
+     "date": "2026-07-30",
+     "text": "Amazon's CFO said on an earnings call that Amazon would contact and automatically refund customers where it can trace specific import charges passed on to them.",
+     "url": "https://fortune.com/2026/12/04/tariff-refunds-companies-price-cuts-bonuses",
+     "sourceName": "fortune.com"
+    },
+    {
+     "date": "2026-06-05",
+     "text": "Rittenhouse v. Amazon.com, Inc. was filed in the Eastern District of New York, according to a class-action tracker.",
+     "url": "https://openclassactions.com/tariff-class-actions.php",
+     "sourceName": "openclassactions.com"
+    }
+   ],
+   "cik": "1018724"
+  },
+  {
+   "slug": "apple",
+   "name": "Apple",
+   "legalName": "Apple Inc.",
+   "category": "electronics",
+   "status": "other",
+   "statusAsOf": "2026-12-04",
+   "statusNote": "Fortune reported that Apple planned to reinvest its refund in the United States, and that Apple responded to a senators' inquiry without committing to directly reimburse consumers.",
+   "updated": "2026-12-04",
+   "page": true,
+   "statements": [],
+   "portalUrl": "",
+   "howToClaim": [],
+   "ownSuit": null,
+   "classActions": [
+    {
+     "caseName": "Mirabelli v. Apple Inc.",
+     "court": "U.S. District Court, W.D.N.Y.",
+     "docketNumber": "1:26-cv-02421",
+     "filed": "2026-10-23",
+     "sourceName": "openclassactions.com",
+     "url": "https://openclassactions.com/tariff-class-actions.php"
+    }
+   ],
+   "secFilings": [
+    {
+     "date": "2026-07-31",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm",
+     "note": "Says Apple applied for a refund of tariffs paid; refunds received reduce product cost of sales."
+    },
+    {
+     "date": "2026-11-03",
+     "form": "10-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+     "note": "Risk factors state the company may not be able to successfully claim and collect tariff refunds."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-04",
+     "text": "Fortune reported that NPR estimated Apple's refund at about $2.2 billion and that Apple planned to reinvest in the United States.",
+     "url": "https://fortune.com/2026/12/04/tariff-refunds-companies-price-cuts-bonuses",
+     "sourceName": "fortune.com"
+    },
+    {
+     "date": "2026-11-27",
+     "text": "Fortune reported that Apple responded to a senators' inquiry and did not commit to directly reimbursing consumers.",
+     "url": "https://fortune.com/2026/11/27/tariff-refunds-target-best-buy-kohls-shoppers/",
+     "sourceName": "fortune.com"
+    },
+    {
+     "date": "2026-10-23",
+     "text": "Mirabelli v. Apple Inc. was filed in the Western District of New York, according to a class-action tracker.",
+     "url": "https://openclassactions.com/tariff-class-actions.php",
+     "sourceName": "openclassactions.com"
+    },
+    {
+     "date": "2026-07-31",
+     "text": "Apple's 10-Q said it had applied for a refund of tariffs paid and that tariff refunds contributed to higher products gross margin.",
+     "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm",
+     "sourceName": "sec.gov"
+    }
+   ],
+   "cik": "320193"
+  },
+  {
+   "slug": "best-buy",
+   "name": "Best Buy",
+   "legalName": "Best Buy Co., Inc.",
+   "category": "electronics",
+   "status": "other",
+   "statusAsOf": "2026-12-04",
+   "statusNote": "The Associated Press reported that Best Buy's CEO said in May 2026 the company would use any refund to deliver value back to customers; Fortune reported on 4 Dec 2026 that refunds helped fund appliance availability and delivery improvements.",
+   "updated": "2026-12-04",
+   "page": true,
+   "statements": [
+    {
+     "quote": "deliver value back to our customers",
+     "attribution": "Best Buy CEO, as quoted by the Associated Press, May 2026",
+     "sourceName": "Boston Globe (AP)",
+     "url": "https://www.bostonglobe.com/2026/08/13/business/tariff-refunds-shippers/"
+    }
+   ],
+   "portalUrl": "",
+   "howToClaim": [],
+   "ownSuit": null,
+   "classActions": [],
+   "secFilings": [
+    {
+     "date": "2026-12-02",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/764478/000076447826000049/bby-20261031.htm",
+     "note": "Says $41 million in the quarter and $75 million in nine months were refunded, substantially all refunds requested."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-04",
+     "text": "Fortune reported that Best Buy said refunds helped fund appliance availability and delivery improvements.",
+     "url": "https://fortune.com/2026/12/04/tariff-refunds-companies-price-cuts-bonuses",
+     "sourceName": "fortune.com"
+    },
+    {
+     "date": "2026-12-02",
+     "text": "Best Buy's 10-Q reported $75 million of IEEPA tariff refunds in the first nine months of its fiscal year.",
+     "url": "https://www.sec.gov/Archives/edgar/data/764478/000076447826000049/bby-20261031.htm",
+     "sourceName": "sec.gov"
+    },
+    {
+     "date": "2026-08-13",
+     "text": "The Associated Press reported that Best Buy's CEO said in May the retailer is importer of record for about 2% to 3% of what it sells.",
+     "url": "https://www.bostonglobe.com/2026/08/13/business/tariff-refunds-shippers/",
+     "sourceName": "bostonglobe.com"
+    }
+   ],
+   "cik": "764478"
+  },
+  {
+   "slug": "burlington",
+   "name": "Burlington",
+   "legalName": "Burlington Stores, Inc.",
+   "category": "retailers",
+   "status": "price-cuts",
+   "statusAsOf": "2026-12-04",
+   "statusNote": "Fortune reported on 4 Dec 2026 that Burlington plans to reinvest its entire $55 million of second-quarter refunds in better deals for customers.",
+   "updated": "2026-12-04",
+   "page": true,
+   "statements": [
+    {
+     "quote": "to use the tariff refunds to give our customers a break",
+     "attribution": "Burlington CEO Michael O'Sullivan, as quoted by Fortune",
+     "sourceName": "Fortune",
+     "url": "https://fortune.com/2026/12/04/tariff-refunds-companies-price-cuts-bonuses"
+    }
+   ],
+   "portalUrl": "",
+   "howToClaim": [],
+   "ownSuit": null,
+   "classActions": [],
+   "secFilings": [
+    {
+     "date": "2026-11-24",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/1579298/000119312526475713/burl-20261031.htm",
+     "note": "Reports a $55.5 million reduction to cost of sales from refunds; cites reinvestment of tariff-related refunds."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-04",
+     "text": "Fortune reported that Burlington plans to reinvest the full amount in deals for customers, about 40% in the third quarter and 60% in the fourth.",
+     "url": "https://fortune.com/2026/12/04/tariff-refunds-companies-price-cuts-bonuses",
+     "sourceName": "fortune.com"
+    },
+    {
+     "date": "2026-11-24",
+     "text": "Burlington's 10-Q reported a $55.5 million reduction to cost of sales from IEEPA tariff refunds received in the quarter ended August 1, 2026.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1579298/000119312526475713/burl-20261031.htm",
+     "sourceName": "sec.gov"
+    }
+   ],
+   "cik": "1579298"
+  },
+  {
+   "slug": "columbia-sportswear",
+   "name": "Columbia Sportswear",
+   "legalName": "Columbia Sportswear Company",
+   "category": "apparel",
+   "status": "none",
+   "statusAsOf": "2026-12-11",
+   "statusNote": "",
+   "updated": "2026-11-05",
+   "page": true,
+   "statements": [],
+   "portalUrl": "",
+   "howToClaim": [],
+   "ownSuit": null,
+   "classActions": [
+    {
+     "caseName": "Tan v. Columbia Sportswear Company",
+     "court": "U.S. District Court, D. Or.",
+     "docketNumber": "3:26-cv-01170",
+     "filed": "2026-06-09",
+     "sourceName": "openclassactions.com",
+     "url": "https://openclassactions.com/tariff-class-actions.php"
+    }
+   ],
+   "secFilings": [
+    {
+     "date": "2026-11-05",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/1050797/000105079726000162/colm-20260930.htm",
+     "note": "Says it received refunds of approximately $79 million for IEEPA tariffs previously paid, including interest."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-11-05",
+     "text": "Columbia Sportswear's 10-Q reported refunds of approximately $79 million for IEEPA tariffs, including interest.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1050797/000105079726000162/colm-20260930.htm",
+     "sourceName": "sec.gov"
+    },
+    {
+     "date": "2026-06-09",
+     "text": "Tan v. Columbia Sportswear Company was filed in the District of Oregon, according to a class-action tracker.",
+     "url": "https://openclassactions.com/tariff-class-actions.php",
+     "sourceName": "openclassactions.com"
+    }
+   ],
+   "cik": "1050797"
+  },
+  {
+   "slug": "costco",
+   "name": "Costco",
+   "legalName": "Costco Wholesale Corporation",
+   "category": "retailers",
+   "status": "price-cuts",
+   "statusAsOf": "2026-12-04",
+   "statusNote": "Fortune reported on 4 Dec 2026 that Costco used some refunds to lower prices on certain products and plans to invest most of the refunds in member value.",
+   "updated": "2026-12-04",
+   "page": true,
+   "statements": [
+    {
+     "quote": "our commitment will be to find the best way to return this value to our members through lower prices and better values.",
+     "attribution": "Costco CEO Ron Vachris, March 2026 earnings call, as quoted by Money, Mar 2026",
+     "sourceName": "Money",
+     "url": "https://money.com/companies-giving-tariff-refunds/"
+    }
+   ],
+   "portalUrl": "",
+   "howToClaim": [],
+   "ownSuit": {
+    "caseName": "Costco Wholesale Corporation v. United States",
+    "court": "U.S. Court of International Trade",
+    "docketNumber": "1:25-cv-00316",
+    "filed": "2025-11-28",
+    "judge": "",
+    "url": "https://www.courtlistener.com/docket/71973233/costco-wholesale-corporation-v-united-states/",
+    "urlLabel": "CourtListener / RECAP",
+    "entries": []
+   },
+   "classActions": [
+    {
+     "caseName": "Stockov v. Costco Wholesale Corp.",
+     "court": "U.S. District Court, N.D. Ill.",
+     "docketNumber": "1:26-cv-02734",
+     "filed": "2026-03-11",
+     "sourceName": "openclassactions.com",
+     "url": "https://openclassactions.com/tariff-class-actions.php"
+    },
+    {
+     "caseName": "Briggs v. Costco Wholesale Corporation",
+     "court": "U.S. District Court, W.D. Wash.",
+     "docketNumber": "2:26-cv-01064",
+     "filed": "2026-03-27",
+     "sourceName": "settlementinsight.com",
+     "url": "https://settlementinsight.com/tariff-refund-lawsuit"
+    },
+    {
+     "caseName": "Ortiz v. Costco Wholesale Corporation",
+     "court": "U.S. District Court, D.P.R.",
+     "docketNumber": "3:26-cv-01164",
+     "filed": null,
+     "sourceName": "settlementinsight.com",
+     "url": "https://settlementinsight.com/tariff-refund-lawsuit"
+    }
+   ],
+   "secFilings": [
+    {
+     "date": "2026-06-03",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000051/cost-20260510.htm",
+     "note": "Discloses four class actions seeking refunds of IEEPA tariffs; motions to dismiss filed in two."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-04",
+     "text": "Fortune reported that Costco had received $339 million of refunds by its October annual report and lowered prices on some items.",
+     "url": "https://fortune.com/2026/12/04/tariff-refunds-companies-price-cuts-bonuses",
+     "sourceName": "fortune.com"
+    },
+    {
+     "date": "2026-08-27",
+     "text": "Marketplace reported that Costco's attorneys wrote in an August court filing that it had started to return recovered value to members through lower prices on certain products.",
+     "url": "https://www.marketplace.org/story/2026/08/27/heres-what-companies-like-walmart-and-amazon-say-theyre-doing-with-their-tariff-refunds",
+     "sourceName": "marketplace.org"
+    },
+    {
+     "date": "2026-06-03",
+     "text": "Costco's 10-Q disclosed four class actions over IEEPA tariffs and motions to dismiss in two of them.",
+     "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000051/cost-20260510.htm",
+     "sourceName": "sec.gov"
+    },
+    {
+     "date": "2026-03-11",
+     "text": "Stockov v. Costco Wholesale Corp. was filed in the Northern District of Illinois.",
+     "url": "https://openclassactions.com/tariff-class-actions.php",
+     "sourceName": "openclassactions.com"
+    },
+    {
+     "date": "2025-11-28",
+     "text": "Costco filed a refund suit in the Court of International Trade.",
+     "url": "https://clearinghouse.net/case/47416",
+     "sourceName": "clearinghouse.net"
+    }
+   ],
+   "cik": "909832"
+  },
+  {
+   "slug": "dhl",
+   "name": "DHL",
+   "legalName": "DHL Express",
+   "category": "carriers",
+   "status": "refunding",
+   "statusAsOf": "2026-08-13",
+   "statusNote": "The Associated Press reported on 13 Aug 2026 that DHL said it is returning the refunds it has received for shipments where it was importer of record.",
+   "updated": "2026-08-13",
+   "page": true,
+   "statements": [
+    {
+     "quote": "The volume and pace of refunds continue to depend on CBP's processing of claims.",
+     "attribution": "DHL statement to the Associated Press, 13 Aug 2026",
+     "sourceName": "Boston Globe (AP)",
+     "url": "https://www.bostonglobe.com/2026/08/13/business/tariff-refunds-shippers/"
+    }
+   ],
+   "portalUrl": "https://www.dhl.com/discover/en-us/global-logistics-advice/logistics-insights/navigating-us-trade-uncertainty/IEEPA-Trump-Tariff-Refunds",
+   "howToClaim": [
+    "Where DHL Express was importer of record, DHL says it files the claim and returns the refund to the party that paid the duties.",
+    "Where you were importer of record and DHL was your broker, submit DHL's request-to-file form with the eligible air waybills or entry numbers (an import paperwork fee applies).",
+    "To confirm DHL should not file for you, submit the not-to-file authorization form.",
+    "If filing yourself, set up an ACE account and an ACH refund account with CBP, then submit the claim.",
+    "DHL estimates 30 to 90 days after it receives a refund to reconcile and pay customers on DHL-importer shipments."
+   ],
+   "ownSuit": null,
+   "classActions": [],
+   "secFilings": [],
+   "timeline": [
+    {
+     "date": "2026-08-13",
+     "text": "The Associated Press reported that DHL said it had filed claims for almost all eligible shipments where it was importer of record and was returning refunds received.",
+     "url": "https://www.bostonglobe.com/2026/08/13/business/tariff-refunds-shippers/",
+     "sourceName": "bostonglobe.com"
+    },
+    {
+     "date": "2026-06-10",
+     "text": "DHL's IEEPA refund page, dated June 10, 2026, describes its filing process and request forms.",
+     "url": "https://www.dhl.com/discover/en-us/global-logistics-advice/logistics-insights/navigating-us-trade-uncertainty/IEEPA-Trump-Tariff-Refunds",
+     "sourceName": "dhl.com"
+    },
+    {
+     "date": "2026-04-22",
+     "text": "Money quoted a DHL spokesperson saying DHL would automatically file refund claims for eligible Phase 1 entries.",
+     "url": "https://money.com/companies-giving-tariff-refunds/",
+     "sourceName": "money.com"
+    }
+   ],
+   "cik": ""
+  },
+  {
+   "slug": "dollar-tree",
+   "name": "Dollar Tree",
+   "legalName": "Dollar Tree, Inc.",
+   "category": "retailers",
+   "status": "other",
+   "statusAsOf": "2026-12-04",
+   "statusNote": "Fortune reported on 4 Dec 2026 that Dollar Tree's third-quarter reinvestment expenses were $103 million, spread across pricing, marketing, store operations and a $40 million charitable donation.",
+   "updated": "2026-12-04",
+   "page": true,
+   "statements": [],
+   "portalUrl": "",
+   "howToClaim": [],
+   "ownSuit": null,
+   "classActions": [
+    {
+     "caseName": "Fennessy v. Dollar Tree, Inc.",
+     "court": "U.S. District Court, E.D. Va.",
+     "docketNumber": "2:26-cv-00932",
+     "filed": "2026-09-03",
+     "sourceName": "openclassactions.com",
+     "url": "https://openclassactions.com/tariff-class-actions.php"
+    }
+   ],
+   "secFilings": [
+    {
+     "date": "2026-11-24",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/935703/000093570326000137/dltr-20261031.htm",
+     "note": "Says it claimed $379.0 million in April 2026 and received $372.4 million plus $14.4 million interest."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-04",
+     "text": "Fortune reported Dollar Tree's third-quarter reinvestment expenses of $103 million, including a $40 million charitable donation.",
+     "url": "https://fortune.com/2026/12/04/tariff-refunds-companies-price-cuts-bonuses",
+     "sourceName": "fortune.com"
+    },
+    {
+     "date": "2026-11-24",
+     "text": "Dollar Tree's 10-Q reported IEEPA tariff refunds received of $372.4 million plus $14.4 million of interest.",
+     "url": "https://www.sec.gov/Archives/edgar/data/935703/000093570326000137/dltr-20261031.htm",
+     "sourceName": "sec.gov"
+    },
+    {
+     "date": "2026-09-03",
+     "text": "Fennessy v. Dollar Tree, Inc. was filed in the Eastern District of Virginia, according to a class-action tracker.",
+     "url": "https://openclassactions.com/tariff-class-actions.php",
+     "sourceName": "openclassactions.com"
+    }
+   ],
+   "cik": "935703"
+  },
+  {
+   "slug": "essilorluxottica",
+   "name": "EssilorLuxottica (Ray-Ban, Oakley)",
+   "legalName": "EssilorLuxottica S.A.",
+   "category": "consumer-goods",
+   "status": "none",
+   "statusAsOf": "2026-12-11",
+   "statusNote": "",
+   "updated": "2026-02-26",
+   "page": true,
+   "statements": [],
+   "portalUrl": "",
+   "howToClaim": [],
+   "ownSuit": {
+    "caseName": "EssilorLuxottica et al. v. U.S. Customs and Border Protection et al.",
+    "court": "U.S. Court of International Trade",
+    "docketNumber": "1:25-cv-00310",
+    "filed": null,
+    "judge": "",
+    "url": "https://storage.courtlistener.com/recap/gov.uscourts.cit.17331/gov.uscourts.cit.17331.7.0.pdf",
+    "urlLabel": "storage.courtlistener.com",
+    "entries": []
+   },
+   "classActions": [
+    {
+     "caseName": "Burgh v. EssilorLuxottica S.A.",
+     "court": "U.S. District Court, E.D.N.Y.",
+     "docketNumber": "1:26-cv-01133",
+     "filed": "2026-02-26",
+     "sourceName": "openclassactions.com",
+     "url": "https://openclassactions.com/tariff-class-actions.php"
+    }
+   ],
+   "secFilings": [],
+   "timeline": [
+    {
+     "date": "2026-02-26",
+     "text": "Burgh v. EssilorLuxottica S.A. was filed in the Eastern District of New York, according to a class-action tracker.",
+     "url": "https://openclassactions.com/tariff-class-actions.php",
+     "sourceName": "openclassactions.com"
+    },
+    {
+     "date": "2025-12-01",
+     "text": "A consolidation motion filed in Costco's Court of International Trade case listed EssilorLuxottica's case, No. 1:25-cv-00310, among the IEEPA cases.",
+     "url": "https://storage.courtlistener.com/recap/gov.uscourts.cit.17331/gov.uscourts.cit.17331.7.0.pdf",
+     "sourceName": "storage.courtlistener.com"
+    }
+   ],
+   "cik": ""
+  },
+  {
+   "slug": "fedex",
+   "name": "FedEx",
+   "legalName": "FedEx Corporation",
+   "category": "carriers",
+   "status": "refunding",
+   "statusAsOf": "2026-08-13",
+   "statusNote": "The Associated Press reported on 13 Aug 2026 that FedEx had begun issuing $800 million in refunds to the customers who paid the tariffs.",
+   "updated": "2026-10-28",
+   "page": true,
+   "statements": [
+    {
+     "quote": "will issue refunds for IEEPA tariffs paid to shippers and consumers who originally bore those charges",
+     "attribution": "FedEx FAQ, as quoted by Money, 22 Apr 2026",
+     "sourceName": "Money",
+     "url": "https://money.com/companies-giving-tariff-refunds/"
+    }
+   ],
+   "portalUrl": "https://ieepa-refunds.fedex.com/",
+   "howToClaim": [
+    "Go to the FedEx IEEPA Tariff Refund Portal and enter contact information on the landing page.",
+    "Search by tracking numbers or entry numbers.",
+    "If you are the importer of record, give consent to share limited refund information.",
+    "View and download the refund summary for the requested shipments."
+   ],
+   "ownSuit": {
+    "caseName": "Federal Express Corporation v. United States",
+    "court": "U.S. Court of International Trade",
+    "docketNumber": "1:26-cv-01150",
+    "filed": "2026-02-23",
+    "judge": "",
+    "url": "https://www.courtlistener.com/docket/72314557/federal-express-corporation-v-united-states/",
+    "urlLabel": "CourtListener / RECAP",
+    "entries": []
+   },
+   "classActions": [
+    {
+     "caseName": "In re FedEx Tariff Litigation",
+     "court": "U.S. District Court, W.D. Tenn.",
+     "docketNumber": "2:26-cv-02181-TLP",
+     "filed": "2026-02-20",
+     "sourceName": "openclassactions.com",
+     "url": "https://openclassactions.com/tariff-class-actions.php"
+    }
+   ],
+   "secFilings": [
+    {
+     "date": "2026-10-28",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/1048911/000104891126000131/fdx-20260930.htm",
+     "note": "Reports $4.6 billion of claims submitted, about $3.3 billion received, and $2.7 billion recorded as customer refund obligations."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-10-28",
+     "text": "FedEx's 10-Q reported cash refunds received of about $3.3 billion as of September 30, 2026.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1048911/000104891126000131/fdx-20260930.htm",
+     "sourceName": "sec.gov"
+    },
+    {
+     "date": "2026-08-13",
+     "text": "The Associated Press reported that FedEx had begun issuing $800 million in tariff refunds to customers and that customers can check tracking numbers on a FedEx portal.",
+     "url": "https://www.bostonglobe.com/2026/08/13/business/tariff-refunds-shippers/",
+     "sourceName": "bostonglobe.com"
+    },
+    {
+     "date": "2026-06-01",
+     "text": "Thirteen consumer suits against FedEx were consolidated as In re FedEx Tariff Litigation in the Western District of Tennessee, according to a class-action tracker.",
+     "url": "https://openclassactions.com/tariff-class-actions.php",
+     "sourceName": "openclassactions.com"
+    },
+    {
+     "date": "2026-04-22",
+     "text": "Money quoted a FedEx FAQ saying FedEx would issue refunds to shippers and consumers who bore the charges once CBP refunds arrive.",
+     "url": "https://money.com/companies-giving-tariff-refunds/",
+     "sourceName": "money.com"
+    },
+    {
+     "date": "2026-02-23",
+     "text": "Federal Express Corporation and FedEx Logistics, Inc. filed a refund suit in the Court of International Trade.",
+     "url": "https://clearinghouse.net/case/47853",
+     "sourceName": "clearinghouse.net"
+    }
+   ],
+   "cik": "1048911"
+  },
+  {
+   "slug": "five-below",
+   "name": "Five Below",
+   "legalName": "Five Below, Inc.",
+   "category": "retailers",
+   "status": "none",
+   "statusAsOf": "2026-12-11",
+   "statusNote": "",
+   "updated": "2026-12-03",
+   "page": true,
+   "statements": [],
+   "portalUrl": "",
+   "howToClaim": [],
+   "ownSuit": null,
+   "classActions": [
+    {
+     "caseName": "Johns v. Five Below, Inc.",
+     "court": "U.S. District Court, E.D. Pa.",
+     "docketNumber": "2:26-cv-04954-MMB",
+     "filed": "2026-07-16",
+     "sourceName": "openclassactions.com",
+     "url": "https://openclassactions.com/tariff-class-actions.php"
+    }
+   ],
+   "secFilings": [
+    {
+     "date": "2026-12-03",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/1177609/000117760926000086/five-20261031.htm",
+     "note": "Recognized a $169.5 million pre-tax benefit from IEEPA refunds; discloses two putative class actions in E.D. Pa."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-03",
+     "text": "Five Below's 10-Q reported a $169.5 million pre-tax benefit related to IEEPA tariff refunds for the thirty-nine weeks ended October 31, 2026.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1177609/000117760926000086/five-20261031.htm",
+     "sourceName": "sec.gov"
+    },
+    {
+     "date": "2026-11-02",
+     "text": "A consolidated complaint was filed; Five Below moved to dismiss on November 16, 2026, per the 10-Q.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1177609/000117760926000086/five-20261031.htm",
+     "sourceName": "sec.gov"
+    },
+    {
+     "date": "2026-07-16",
+     "text": "A second putative class action was filed in the same court, per the 10-Q.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1177609/000117760926000086/five-20261031.htm",
+     "sourceName": "sec.gov"
+    },
+    {
+     "date": "2026-06-23",
+     "text": "A putative consumer class action over IEEPA-based tariffs was filed against Five Below in the Eastern District of Pennsylvania, per its 10-Q.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1177609/000117760926000086/five-20261031.htm",
+     "sourceName": "sec.gov"
+    }
+   ],
+   "cik": "1177609"
+  },
+  {
+   "slug": "ford",
+   "name": "Ford",
+   "legalName": "Ford Motor Company",
+   "category": "automotive",
+   "status": "none",
+   "statusAsOf": "2026-12-11",
+   "statusNote": "",
+   "updated": "2026-10-29",
+   "page": true,
+   "statements": [],
+   "portalUrl": "",
+   "howToClaim": [],
+   "ownSuit": null,
+   "classActions": [
+    {
+     "caseName": "Bullock v. Ford Motor Company",
+     "court": "U.S. District Court, E.D. Mich.",
+     "docketNumber": "",
+     "filed": "2026-07-09",
+     "sourceName": "openclassactions.com",
+     "url": "https://openclassactions.com/tariff-class-actions.php"
+    }
+   ],
+   "secFilings": [
+    {
+     "date": "2026-10-29",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000191/f-20260930.htm",
+     "note": "Says Ford expects about $2.2 billion in tariff reimbursements; about $500 million federal reimbursements received in third quarter."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-10-29",
+     "text": "Ford's 10-Q said it had started receiving federal reimbursements, including about $500 million in the third quarter of 2026.",
+     "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000191/f-20260930.htm",
+     "sourceName": "sec.gov"
+    },
+    {
+     "date": "2026-08-19",
+     "text": "Fortune reported that Ford recorded a $1.3 billion one-time tariff benefit for tariffs paid between March 2025 and February 2026.",
+     "url": "https://fortune.com/article/fortune-500-companies-billions-tariff-refunds-customers-08-19-2026/",
+     "sourceName": "fortune.com"
+    },
+    {
+     "date": "2026-07-09",
+     "text": "Bullock v. Ford Motor Company, a proposed class action over a Mustang Mach-E purchase, was filed.",
+     "url": "https://qz.com/trump-ieepa-tariffs-to-100-billion-in-refunds-sent",
+     "sourceName": "qz.com"
+    }
+   ],
+   "cik": "37996"
+  },
+  {
+   "slug": "gopro",
+   "name": "GoPro",
+   "legalName": "GoPro, Inc.",
+   "category": "electronics",
+   "status": "none",
+   "statusAsOf": "2026-12-11",
+   "statusNote": "",
+   "updated": "2026-11-16",
+   "page": true,
+   "statements": [],
+   "portalUrl": "",
+   "howToClaim": [],
+   "ownSuit": null,
+   "classActions": [
+    {
+     "caseName": "Hogrell v. GoPro, Inc.",
+     "court": "U.S. District Court, N.D. Cal.",
+     "docketNumber": "3:26-cv-11719",
+     "filed": "2026-10-09",
+     "sourceName": "openclassactions.com",
+     "url": "https://openclassactions.com/tariff-class-actions.php"
+    }
+   ],
+   "secFilings": [
+    {
+     "date": "2026-11-16",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/1500435/000150043526000076/gpro-20260930.htm",
+     "note": "Says it paid $20.2 million in IEEPA tariffs, received $19.9 million; claim proceeds go to its lender."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-11-16",
+     "text": "GoPro's 10-Q reported $19.9 million of refunds received from CBP as of September 30, 2026, including interest.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1500435/000150043526000076/gpro-20260930.htm",
+     "sourceName": "sec.gov"
+    },
+    {
+     "date": "2026-10-09",
+     "text": "Hogrell v. GoPro, Inc. was filed in the Northern District of California, according to a class-action tracker.",
+     "url": "https://openclassactions.com/tariff-class-actions.php",
+     "sourceName": "openclassactions.com"
+    }
+   ],
+   "cik": "1500435"
+  },
+  {
+   "slug": "home-depot",
+   "name": "Home Depot",
+   "legalName": "The Home Depot, Inc.",
+   "category": "retailers",
+   "status": "other",
+   "statusAsOf": "2026-12-04",
+   "statusNote": "Fortune reported on 4 Dec 2026 that Home Depot said in August that rising materials, fuel and energy costs would largely offset the refund benefit over the fiscal year.",
+   "updated": "2026-12-04",
+   "page": true,
+   "statements": [
+    {
+     "quote": "work closely with our suppliers to be our customers' advocate for value",
+     "attribution": "Home Depot spokesperson Sarah McDonald, by email to Money, 22 Apr 2026",
+     "sourceName": "Money",
+     "url": "https://money.com/companies-giving-tariff-refunds/"
+    }
+   ],
+   "portalUrl": "",
+   "howToClaim": [],
+   "ownSuit": null,
+   "classActions": [],
+   "secFilings": [
+    {
+     "date": "2026-11-20",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/354950/000162828026075287/hd-20261101.htm",
+     "note": "Says about $740 million in IEEPA refunds received as of Nov. 1, the vast majority of expected refunds."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-11-20",
+     "text": "Home Depot's 10-Q said it had received approximately $740 million in IEEPA tariff refunds as of November 1, 2026.",
+     "url": "https://www.sec.gov/Archives/edgar/data/354950/000162828026075287/hd-20261101.htm",
+     "sourceName": "sec.gov"
+    },
+    {
+     "date": "2026-08-27",
+     "text": "Marketplace reported that Home Depot received $730 million, of which $685 million offset cost of goods.",
+     "url": "https://www.marketplace.org/story/2026/08/27/heres-what-companies-like-walmart-and-amazon-say-theyre-doing-with-their-tariff-refunds",
+     "sourceName": "marketplace.org"
+    },
+    {
+     "date": "2026-04-22",
+     "text": "Money published a Home Depot spokesperson's emailed response to its question about refunds for customers.",
+     "url": "https://money.com/companies-giving-tariff-refunds/",
+     "sourceName": "money.com"
+    }
+   ],
+   "cik": "354950"
+  },
+  {
+   "slug": "jm-smucker",
+   "name": "J.M. Smucker",
+   "legalName": "The J. M. Smucker Company",
+   "category": "food",
+   "status": "none",
+   "statusAsOf": "2026-12-11",
+   "statusNote": "",
+   "updated": "2026-11-24",
+   "page": true,
+   "statements": [],
+   "portalUrl": "",
+   "howToClaim": [],
+   "ownSuit": null,
+   "classActions": [
+    {
+     "caseName": "Mulconrey v. The J.M. Smucker Company",
+     "court": "U.S. District Court, N.D. Ill.",
+     "docketNumber": "1:26-cv-08832",
+     "filed": "2026-05-21",
+     "sourceName": "openclassactions.com",
+     "url": "https://openclassactions.com/tariff-class-actions.php"
+    }
+   ],
+   "secFilings": [
+    {
+     "date": "2026-11-24",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/91419/000009141926000111/sjm-20261031.htm",
+     "note": "Reports IEEPA tariff refunds of $146.8 million for six months; substantially all anticipated refunds received."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-11-24",
+     "text": "J.M. Smucker's 10-Q reported IEEPA tariff refunds of $146.8 million for the six months ended October 31, 2026.",
+     "url": "https://www.sec.gov/Archives/edgar/data/91419/000009141926000111/sjm-20261031.htm",
+     "sourceName": "sec.gov"
+    },
+    {
+     "date": "2026-05-21",
+     "text": "Mulconrey v. The J.M. Smucker Company was filed; a class-action tracker says it was removed to federal court on July 24, 2026.",
+     "url": "https://openclassactions.com/tariff-class-actions.php",
+     "sourceName": "openclassactions.com"
+    }
+   ],
+   "cik": "91419"
+  },
+  {
+   "slug": "levi-strauss",
+   "name": "Levi Strauss",
+   "legalName": "Levi Strauss & Co.",
+   "category": "apparel",
+   "status": "none",
+   "statusAsOf": "2026-12-11",
+   "statusNote": "",
+   "updated": "2026-10-07",
+   "page": true,
+   "statements": [],
+   "portalUrl": "",
+   "howToClaim": [],
+   "ownSuit": null,
+   "classActions": [
+    {
+     "caseName": "Iglesias v. Levi Strauss & Co.",
+     "court": "U.S. District Court, N.D. Cal.",
+     "docketNumber": "3:26-cv-06100",
+     "filed": "2026-06-18",
+     "sourceName": "openclassactions.com",
+     "url": "https://openclassactions.com/tariff-class-actions.php"
+    },
+    {
+     "caseName": "Brucker v. Levi Strauss & Co.",
+     "court": "U.S. District Court, N.D. Cal.",
+     "docketNumber": "3:26-cv-12214",
+     "filed": null,
+     "sourceName": "openclassactions.com",
+     "url": "https://openclassactions.com/tariff-class-actions.php"
+    }
+   ],
+   "secFilings": [
+    {
+     "date": "2026-10-07",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/94845/000009484526000047/lvis-20260830.htm",
+     "note": "Recorded about $78.6 million of IEEPA tariff refunds as a reduction of cost of goods sold; $57.1 million received."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-10-07",
+     "text": "Levi Strauss's 10-Q reported approximately $78.6 million of IEEPA tariff refunds recorded, of which about $57.1 million was received by August 30, 2026.",
+     "url": "https://www.sec.gov/Archives/edgar/data/94845/000009484526000047/lvis-20260830.htm",
+     "sourceName": "sec.gov"
+    },
+    {
+     "date": "2026-06-18",
+     "text": "Iglesias v. Levi Strauss & Co. was filed in the Northern District of California, according to a class-action tracker.",
+     "url": "https://openclassactions.com/tariff-class-actions.php",
+     "sourceName": "openclassactions.com"
+    },
+    {
+     "date": "2026-04-22",
+     "text": "Money reported that Levi Strauss did not respond to its question about refunds for customers.",
+     "url": "https://money.com/companies-giving-tariff-refunds/",
+     "sourceName": "money.com"
+    }
+   ],
+   "cik": "94845"
+  },
+  {
+   "slug": "logitech",
+   "name": "Logitech",
+   "legalName": "Logitech International S.A.",
+   "category": "electronics",
+   "status": "none",
+   "statusAsOf": "2026-12-11",
+   "statusNote": "",
+   "updated": "2026-10-28",
+   "page": true,
+   "statements": [],
+   "portalUrl": "",
+   "howToClaim": [],
+   "ownSuit": null,
+   "classActions": [
+    {
+     "caseName": "SJK Development, Inc. et al. v. Logitech Inc.",
+     "court": "U.S. District Court, N.D. Cal.",
+     "docketNumber": "5:26-cv-08570",
+     "filed": "2026-08-18",
+     "sourceName": "openclassactions.com",
+     "url": "https://openclassactions.com/tariff-class-actions.php"
+    }
+   ],
+   "secFilings": [
+    {
+     "date": "2026-10-28",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/1032975/000103297526000063/logi-20260930.htm",
+     "note": "Says it received a $61 million refund, substantially all of the refunds requested for IEEPA tariffs."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-10-28",
+     "text": "Logitech's 10-Q reported a $61 million refund of IEEPA tariffs, recorded as a reduction of cost of goods sold.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1032975/000103297526000063/logi-20260930.htm",
+     "sourceName": "sec.gov"
+    },
+    {
+     "date": "2026-08-18",
+     "text": "SJK Development, Inc. et al. v. Logitech Inc. was filed in the Northern District of California, according to a class-action tracker.",
+     "url": "https://openclassactions.com/tariff-class-actions.php",
+     "sourceName": "openclassactions.com"
+    }
+   ],
+   "cik": "1032975"
+  },
+  {
+   "slug": "lowes",
+   "name": "Lowe's",
+   "legalName": "Lowe's Companies, Inc.",
+   "category": "retailers",
+   "status": "other",
+   "statusAsOf": "2026-12-04",
+   "statusNote": "Fortune reported on 4 Dec 2026 that Lowe's said about a third of its third-quarter refund benefit was reinvested in customer value, without specifying direct price cuts.",
+   "updated": "2026-12-04",
+   "page": true,
+   "statements": [],
+   "portalUrl": "",
+   "howToClaim": [],
+   "ownSuit": null,
+   "classActions": [
+    {
+     "caseName": "McCoy v. Lowe's Companies, Inc.",
+     "court": "U.S. District Court, N.D. Ohio",
+     "docketNumber": "5:26-cv-02156",
+     "filed": "2026-09-03",
+     "sourceName": "openclassactions.com",
+     "url": "https://openclassactions.com/tariff-class-actions.php"
+    }
+   ],
+   "secFilings": [
+    {
+     "date": "2026-11-25",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000130/low-20261030.htm",
+     "note": "Recognized $251 million in the quarter and $331 million in nine months of IEEPA refunds, inclusive of interest."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-11-25",
+     "text": "Lowe's 10-Q reported $331 million of IEEPA tariff refunds, inclusive of interest, for the nine months ended October 30, 2026.",
+     "url": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000130/low-20261030.htm",
+     "sourceName": "sec.gov"
+    },
+    {
+     "date": "2026-09-03",
+     "text": "McCoy v. Lowe's Companies, Inc. was filed in the Northern District of Ohio, according to a class-action tracker.",
+     "url": "https://openclassactions.com/tariff-class-actions.php",
+     "sourceName": "openclassactions.com"
+    },
+    {
+     "date": "2026-08-27",
+     "text": "Marketplace reported that Lowe's CFO said refunds largely offset fuel and transportation costs.",
+     "url": "https://www.marketplace.org/story/2026/08/27/heres-what-companies-like-walmart-and-amazon-say-theyre-doing-with-their-tariff-refunds",
+     "sourceName": "marketplace.org"
+    }
+   ],
+   "cik": "60667"
+  },
+  {
+   "slug": "lululemon",
+   "name": "Lululemon",
+   "legalName": "lululemon athletica inc.",
+   "category": "apparel",
+   "status": "none",
+   "statusAsOf": "2026-12-11",
+   "statusNote": "",
+   "updated": "2026-12-08",
+   "page": true,
+   "statements": [],
+   "portalUrl": "",
+   "howToClaim": [],
+   "ownSuit": null,
+   "classActions": [
+    {
+     "caseName": "Neuman v. Lululemon USA Inc.",
+     "court": "",
+     "docketNumber": "",
+     "filed": "2026-03-27",
+     "sourceName": "sec.gov",
+     "url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000150/lulu-20261101.htm"
+    },
+    {
+     "caseName": "Alsaady v. Lululemon USA, Inc.",
+     "court": "U.S. District Court, W.D. Wash.",
+     "docketNumber": "3:26-cv-05708",
+     "filed": "2026-06-30",
+     "sourceName": "openclassactions.com",
+     "url": "https://openclassactions.com/tariff-class-actions.php"
+    }
+   ],
+   "secFilings": [
+    {
+     "date": "2026-12-08",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000150/lulu-20261101.htm",
+     "note": "Says it paid $230 million of IEEPA tariffs and received $219.9 million of refunds; describes two consumer class actions."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-08",
+     "text": "Lululemon's 10-Q reported $219.9 million of IEEPA tariff refunds received during the first three quarters of 2026.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000150/lulu-20261101.htm",
+     "sourceName": "sec.gov"
+    },
+    {
+     "date": "2026-10-15",
+     "text": "Lululemon moved to dismiss the Neuman case and, alternatively, to stay it, per the 10-Q.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000150/lulu-20261101.htm",
+     "sourceName": "sec.gov"
+    },
+    {
+     "date": "2026-06-30",
+     "text": "Alsaady v. Lululemon USA Inc. was filed, per the 10-Q.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000150/lulu-20261101.htm",
+     "sourceName": "sec.gov"
+    },
+    {
+     "date": "2026-03-27",
+     "text": "Neuman v. Lululemon USA Inc., a consumer class action over tariff-related pricing, was filed, per the company's 10-Q.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000150/lulu-20261101.htm",
+     "sourceName": "sec.gov"
+    }
+   ],
+   "cik": "1397187"
+  },
+  {
+   "slug": "macys",
+   "name": "Macy's",
+   "legalName": "Macy's, Inc.",
+   "category": "retailers",
+   "status": "other",
+   "statusAsOf": "2026-12-04",
+   "statusNote": "Fortune reported on 4 Dec 2026 that Macy's plans to reinvest $96 million of its refunds in customer offerings, its turnaround and long-term growth, including price cuts on some furniture and fine jewelry.",
+   "updated": "2026-12-04",
+   "page": true,
+   "statements": [
+    {
+     "quote": "The Company is taking a balanced approach to deploying benefits",
+     "attribution": "Macy's Form 10-Q, 2 Dec 2026",
+     "sourceName": "SEC EDGAR",
+     "url": "https://www.sec.gov/Archives/edgar/data/794367/000162828026076721/m-20261031.htm"
+    }
+   ],
+   "portalUrl": "",
+   "howToClaim": [],
+   "ownSuit": null,
+   "classActions": [],
+   "secFilings": [
+    {
+     "date": "2026-12-02",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/794367/000162828026076721/m-20261031.htm",
+     "note": "Says Macy's has received all expected IEEPA tariff refunds, totaling $117 million."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-04",
+     "text": "Fortune reported that Macy's plans to reinvest $96 million of refunds, including price cuts on some furniture and fine jewelry.",
+     "url": "https://fortune.com/2026/12/04/tariff-refunds-companies-price-cuts-bonuses",
+     "sourceName": "fortune.com"
+    },
+    {
+     "date": "2026-12-02",
+     "text": "Macy's 10-Q said it had received all expected IEEPA tariff refunds, totaling $117 million.",
+     "url": "https://www.sec.gov/Archives/edgar/data/794367/000162828026076721/m-20261031.htm",
+     "sourceName": "sec.gov"
+    }
+   ],
+   "cik": "794367"
+  },
+  {
+   "slug": "newell-brands",
+   "name": "Newell Brands (Graco)",
+   "legalName": "Newell Brands Inc.",
+   "category": "consumer-goods",
+   "status": "none",
+   "statusAsOf": "2026-12-11",
+   "statusNote": "",
+   "updated": "2026-10-30",
+   "page": true,
+   "statements": [],
+   "portalUrl": "",
+   "howToClaim": [],
+   "ownSuit": null,
+   "classActions": [
+    {
+     "caseName": "Perica v. Graco Children's Products, Inc.",
+     "court": "U.S. District Court, N.D. Ga.",
+     "docketNumber": "1:26-cv-03758-SDG",
+     "filed": "2026-07-06",
+     "sourceName": "openclassactions.com",
+     "url": "https://openclassactions.com/tariff-class-actions.php"
+    }
+   ],
+   "secFilings": [
+    {
+     "date": "2026-10-30",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/814453/000081445326000038/nwl-20260930.htm",
+     "note": "Says it received about $107 million in refund payments; discloses two consolidated putative class actions in N.D. Ga."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-10-30",
+     "text": "Newell Brands' 10-Q reported approximately $107 million of IEEPA tariff refund payments received in the quarter ended September 30, 2026.",
+     "url": "https://www.sec.gov/Archives/edgar/data/814453/000081445326000038/nwl-20260930.htm",
+     "sourceName": "sec.gov"
+    },
+    {
+     "date": "2026-07-06",
+     "text": "Perica v. Graco Children's Products, Inc. was filed in the Northern District of Georgia, according to a class-action tracker.",
+     "url": "https://openclassactions.com/tariff-class-actions.php",
+     "sourceName": "openclassactions.com"
+    },
+    {
+     "date": "2026-05-22",
+     "text": "The first of two putative class actions over tariff-related price increases was filed against Newell Brands, per its 10-Q.",
+     "url": "https://www.sec.gov/Archives/edgar/data/814453/000081445326000038/nwl-20260930.htm",
+     "sourceName": "sec.gov"
+    }
+   ],
+   "cik": "814453"
+  },
+  {
+   "slug": "nike",
+   "name": "Nike",
+   "legalName": "NIKE, Inc.",
+   "category": "apparel",
+   "status": "other",
+   "statusAsOf": "2026-11-27",
+   "statusNote": "Fortune reported on 27 Nov 2026 that Nike was among companies that responded to a senators' inquiry and did not commit to directly reimbursing consumers.",
+   "updated": "2026-11-27",
+   "page": true,
+   "statements": [],
+   "portalUrl": "",
+   "howToClaim": [],
+   "ownSuit": null,
+   "classActions": [
+    {
+     "caseName": "Caldwell et al. v. Nike, Inc.",
+     "court": "U.S. District Court, D. Or.",
+     "docketNumber": "3:26-cv-00923",
+     "filed": "2026-05-08",
+     "sourceName": "openclassactions.com",
+     "url": "https://openclassactions.com/tariff-class-actions.php"
+    }
+   ],
+   "secFilings": [
+    {
+     "date": "2026-07-15",
+     "form": "10-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/nke-20260531.htm",
+     "note": "Recognized a $986 million benefit in cost of sales; $302 million received and $684 million receivable at May 31."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-11-27",
+     "text": "Fortune reported that Nike responded to a senators' inquiry and did not commit to directly reimbursing consumers.",
+     "url": "https://fortune.com/2026/11/27/tariff-refunds-target-best-buy-kohls-shoppers/",
+     "sourceName": "fortune.com"
+    },
+    {
+     "date": "2026-08-19",
+     "text": "Fortune reported that Nike had not said whether consumers would see any refunds.",
+     "url": "https://fortune.com/article/fortune-500-companies-billions-tariff-refunds-customers-08-19-2026/",
+     "sourceName": "fortune.com"
+    },
+    {
+     "date": "2026-07-15",
+     "text": "Nike's 10-K reported a $986 million benefit in cost of sales related to IEEPA tariffs, with $302 million received as of May 31, 2026.",
+     "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/nke-20260531.htm",
+     "sourceName": "sec.gov"
+    },
+    {
+     "date": "2026-05-08",
+     "text": "Caldwell et al. v. Nike, Inc. was filed in the District of Oregon.",
+     "url": "https://openclassactions.com/tariff-class-actions.php",
+     "sourceName": "openclassactions.com"
+    }
+   ],
+   "cik": "320187"
+  },
+  {
+   "slug": "nintendo",
+   "name": "Nintendo",
+   "legalName": "Nintendo of America Inc.",
+   "category": "electronics",
+   "status": "none",
+   "statusAsOf": "2026-12-11",
+   "statusNote": "",
+   "updated": "2026-07-20",
+   "page": true,
+   "statements": [],
+   "portalUrl": "",
+   "howToClaim": [],
+   "ownSuit": {
+    "caseName": "Nintendo of America Inc. v. U.S. Department of the Treasury et al.",
+    "court": "U.S. Court of International Trade",
+    "docketNumber": "1:26-cv-1540",
+    "filed": "2026-03-06",
+    "judge": "",
+    "url": "https://www.scribd.com/doc/1008639172",
+    "urlLabel": "scribd.com",
+    "entries": []
+   },
+   "classActions": [
+    {
+     "caseName": "Hoffert v. Nintendo of America, Inc.",
+     "court": "U.S. District Court, W.D. Wash.",
+     "docketNumber": "2:26-cv-01360",
+     "filed": "2026-04-21",
+     "sourceName": "openclassactions.com",
+     "url": "https://openclassactions.com/tariff-class-actions.php"
+    }
+   ],
+   "secFilings": [],
+   "timeline": [
+    {
+     "date": "2026-07-20",
+     "text": "Nintendo moved to dismiss the Hoffert case, according to a law-firm summary.",
+     "url": "https://www.tradelawcounsel.com/insights-news/2026/11/15/consumer-class-actions-over-ieepa-tariff-refunds-pass-100-filings-motions-to-dismiss-remain-pending-and-no-consumer-class-has-been-certified",
+     "sourceName": "tradelawcounsel.com"
+    },
+    {
+     "date": "2026-04-21",
+     "text": "Hoffert v. Nintendo of America, Inc. was filed in the Western District of Washington.",
+     "url": "https://qz.com/trump-ieepa-tariffs-to-100-billion-in-refunds-sent",
+     "sourceName": "qz.com"
+    },
+    {
+     "date": "2026-03-06",
+     "text": "Nintendo of America filed a refund suit in the Court of International Trade.",
+     "url": "https://www.pymnts.com/legal/2026/nintendo-sues-us-in-hopes-of-scoring-tariff-refund/",
+     "sourceName": "pymnts.com"
+    }
+   ],
+   "cik": ""
+  },
+  {
+   "slug": "peloton",
+   "name": "Peloton",
+   "legalName": "Peloton Interactive, Inc.",
+   "category": "consumer-goods",
+   "status": "none",
+   "statusAsOf": "2026-12-11",
+   "statusNote": "",
+   "updated": "2026-11-05",
+   "page": true,
+   "statements": [],
+   "portalUrl": "",
+   "howToClaim": [],
+   "ownSuit": null,
+   "classActions": [
+    {
+     "caseName": "Gorchov v. Peloton Interactive, Inc.",
+     "court": "U.S. District Court, S.D.N.Y.",
+     "docketNumber": "1:26-cv-07525",
+     "filed": "2026-09-02",
+     "sourceName": "openclassactions.com",
+     "url": "https://openclassactions.com/tariff-class-actions.php"
+    }
+   ],
+   "secFilings": [
+    {
+     "date": "2026-11-05",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/1639825/000163982526000048/pton-20260930.htm",
+     "note": "Says it submitted claims in June and October 2026 and received refunds for substantially all IEEPA tariffs paid."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-11-05",
+     "text": "Peloton's 10-Q said it had received refund payments for substantially all of the IEEPA tariffs it previously paid.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1639825/000163982526000048/pton-20260930.htm",
+     "sourceName": "sec.gov"
+    },
+    {
+     "date": "2026-09-02",
+     "text": "Gorchov v. Peloton Interactive, Inc. was filed in the Southern District of New York, according to a class-action tracker.",
+     "url": "https://openclassactions.com/tariff-class-actions.php",
+     "sourceName": "openclassactions.com"
+    }
+   ],
+   "cik": "1639825"
+  },
+  {
+   "slug": "ralph-lauren",
+   "name": "Ralph Lauren",
+   "legalName": "Ralph Lauren Corporation",
+   "category": "apparel",
+   "status": "other",
+   "statusAsOf": "2026-11-05",
+   "statusNote": "Ralph Lauren's 10-Q says it used part of its IEEPA tariff refunds for charitable donations, recording a related $33.2 million expense.",
+   "updated": "2026-11-05",
+   "page": true,
+   "statements": [],
+   "portalUrl": "",
+   "howToClaim": [],
+   "ownSuit": null,
+   "classActions": [
+    {
+     "caseName": "Rippman v. Ralph Lauren Corporation",
+     "court": "U.S. District Court, S.D.N.Y.",
+     "docketNumber": "1:26-cv-04619",
+     "filed": "2026-06-01",
+     "sourceName": "openclassactions.com",
+     "url": "https://openclassactions.com/tariff-class-actions.php"
+    }
+   ],
+   "secFilings": [
+    {
+     "date": "2026-11-05",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/1037038/000162828026070697/rl-20260926.htm",
+     "note": "Recognized an $82.3 million benefit from IEEPA refunds and a $33.2 million expense for related charitable donations."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-11-05",
+     "text": "Ralph Lauren's 10-Q reported an $82.3 million benefit from IEEPA tariff refunds and a $33.2 million expense for charitable donations of refunds.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1037038/000162828026070697/rl-20260926.htm",
+     "sourceName": "sec.gov"
+    },
+    {
+     "date": "2026-06-01",
+     "text": "Rippman v. Ralph Lauren Corporation was filed in the Southern District of New York, according to a class-action tracker.",
+     "url": "https://openclassactions.com/tariff-class-actions.php",
+     "sourceName": "openclassactions.com"
+    }
+   ],
+   "cik": "1037038"
+  },
+  {
+   "slug": "stanley-black-decker",
+   "name": "Stanley Black & Decker",
+   "legalName": "Stanley Black & Decker, Inc.",
+   "category": "industrial",
+   "status": "none",
+   "statusAsOf": "2026-12-11",
+   "statusNote": "",
+   "updated": "2026-11-04",
+   "page": true,
+   "statements": [],
+   "portalUrl": "",
+   "howToClaim": [],
+   "ownSuit": null,
+   "classActions": [
+    {
+     "caseName": "Skelton v. Stanley Black & Decker, Inc.",
+     "court": "U.S. District Court, D. Conn.",
+     "docketNumber": "3:26-cv-01268-SRU",
+     "filed": "2026-08-07",
+     "sourceName": "openclassactions.com",
+     "url": "https://openclassactions.com/tariff-class-actions.php"
+    }
+   ],
+   "secFilings": [
+    {
+     "date": "2026-11-04",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/93556/000009355626000039/swk-20261003.htm",
+     "note": "Recognized pre-tax gains of $180.7 million in the quarter and $298.7 million in nine months from IEEPA refund claims."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-11-04",
+     "text": "Stanley Black & Decker's 10-Q reported a pre-tax gain of $298.7 million for the nine months ended October 3, 2026 related to IEEPA tariff refunds.",
+     "url": "https://www.sec.gov/Archives/edgar/data/93556/000009355626000039/swk-20261003.htm",
+     "sourceName": "sec.gov"
+    },
+    {
+     "date": "2026-08-07",
+     "text": "Skelton v. Stanley Black & Decker, Inc. was filed in the District of Connecticut, according to a class-action tracker.",
+     "url": "https://openclassactions.com/tariff-class-actions.php",
+     "sourceName": "openclassactions.com"
+    }
+   ],
+   "cik": "93556"
+  },
+  {
+   "slug": "target",
+   "name": "Target",
+   "legalName": "Target Corporation",
+   "category": "retailers",
+   "status": "price-cuts",
+   "statusAsOf": "2026-08-19",
+   "statusNote": "Fortune reported that Target's CFO said in August 2026 the company would not issue refunds and would put the money toward lower prices.",
+   "updated": "2026-11-27",
+   "page": true,
+   "statements": [
+    {
+     "quote": "invest in price to ensure our guests are getting tremendous value",
+     "attribution": "Target CFO Jim Lee, as quoted by Fortune, 19 Aug 2026",
+     "sourceName": "Fortune",
+     "url": "https://fortune.com/article/fortune-500-companies-billions-tariff-refunds-customers-08-19-2026/"
+    }
+   ],
+   "portalUrl": "",
+   "howToClaim": [],
+   "ownSuit": null,
+   "classActions": [
+    {
+     "caseName": "Cavallaro v. Target Corporation",
+     "court": "U.S. District Court, S.D.N.Y.",
+     "docketNumber": "7:26-cv-06165",
+     "filed": "2026-07-21",
+     "sourceName": "openclassactions.com",
+     "url": "https://openclassactions.com/tariff-class-actions.php"
+    }
+   ],
+   "secFilings": [
+    {
+     "date": "2026-11-25",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000053/tgt-20261031.htm",
+     "note": "Recognized IEEPA refunds of $301 million in the quarter and $1.3 billion in nine months."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-11-27",
+     "text": "Fortune reported that Target lowered prices on nearly 2,000 products in its third quarter.",
+     "url": "https://fortune.com/2026/11/27/tariff-refunds-target-best-buy-kohls-shoppers/",
+     "sourceName": "fortune.com"
+    },
+    {
+     "date": "2026-11-25",
+     "text": "Target's 10-Q reported $1.3 billion of IEEPA tariff refunds recognized in the nine months ended October 31, 2026.",
+     "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000053/tgt-20261031.htm",
+     "sourceName": "sec.gov"
+    },
+    {
+     "date": "2026-08-19",
+     "text": "Fortune reported that Target received $994 million in refunds in its fiscal second quarter and that its CFO said the money would go toward lower prices.",
+     "url": "https://fortune.com/article/fortune-500-companies-billions-tariff-refunds-customers-08-19-2026/",
+     "sourceName": "fortune.com"
+    },
+    {
+     "date": "2026-07-21",
+     "text": "Cavallaro v. Target Corporation was filed in the Southern District of New York, according to a class-action tracker.",
+     "url": "https://openclassactions.com/tariff-class-actions.php",
+     "sourceName": "openclassactions.com"
+    }
+   ],
+   "cik": "27419"
+  },
+  {
+   "slug": "tjx",
+   "name": "TJX (T.J. Maxx, Marshalls)",
+   "legalName": "The TJX Companies, Inc.",
+   "category": "retailers",
+   "status": "other",
+   "statusAsOf": "2026-12-01",
+   "statusNote": "TJX's 10-Q says it accrued $167 million of incremental expenses in the first nine months in connection with $463 million of refunds, leaving a net benefit of $296 million.",
+   "updated": "2026-12-04",
+   "page": true,
+   "statements": [
+    {
+     "quote": "The remaining amount will be used to support our future growth",
+     "attribution": "TJX spokesperson, statement to Marketplace, 27 Aug 2026",
+     "sourceName": "Marketplace",
+     "url": "https://www.marketplace.org/story/2026/08/27/heres-what-companies-like-walmart-and-amazon-say-theyre-doing-with-their-tariff-refunds"
+    }
+   ],
+   "portalUrl": "",
+   "howToClaim": [],
+   "ownSuit": null,
+   "classActions": [],
+   "secFilings": [
+    {
+     "date": "2026-12-01",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000062/tjx-20261031.htm",
+     "note": "Reports $463 million of refunds in nine months, $167 million of incremental accrued expenses, net benefit $296 million."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-04",
+     "text": "Fortune reported that TJX recorded $167 million in added incentive compensation and discretionary bonuses.",
+     "url": "https://fortune.com/2026/12/04/tariff-refunds-companies-price-cuts-bonuses",
+     "sourceName": "fortune.com"
+    },
+    {
+     "date": "2026-12-01",
+     "text": "TJX's 10-Q reported $463 million of IEEPA tariff refunds received in the first nine months of its fiscal year.",
+     "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000062/tjx-20261031.htm",
+     "sourceName": "sec.gov"
+    },
+    {
+     "date": "2026-08-27",
+     "text": "Marketplace reported that TJX received $331 million in its second quarter and that $112 million would go to incentives and bonuses for associates.",
+     "url": "https://www.marketplace.org/story/2026/08/27/heres-what-companies-like-walmart-and-amazon-say-theyre-doing-with-their-tariff-refunds",
+     "sourceName": "marketplace.org"
+    }
+   ],
+   "cik": "109198"
+  },
+  {
+   "slug": "ups",
+   "name": "UPS",
+   "legalName": "United Parcel Service, Inc.",
+   "category": "carriers",
+   "status": "refunding",
+   "statusAsOf": "2026-11-26",
+   "statusNote": "UPS's website says refunds, plus any applicable interest, are issued on a rolling basis after it receives the funds from CBP, for shipments where UPS was importer of record.",
+   "updated": "2026-11-26",
+   "page": true,
+   "statements": [
+    {
+     "quote": "We will work to request and retrieve IEEPA tariff refunds from CBP on our customers' behalf.",
+     "attribution": "UPS statement, as quoted by Money, 22 Apr 2026",
+     "sourceName": "Money",
+     "url": "https://money.com/companies-giving-tariff-refunds/"
+    }
+   ],
+   "portalUrl": "https://www.ups.com/us/en/shipping/international-shipping/tariffs/tariff-refunds",
+   "howToClaim": [
+    "Open the UPS IEEPA Tariff Refund Lookup Tool on the UPS tariff refunds page.",
+    "Log in to see eligible shipments on your account, or search by tracking number or delivery address.",
+    "Check each shipment's eligibility, refund phase, status and amount; no further action is required where UPS was importer of record.",
+    "UPS applies a refund first to past-due invoices, then returns the balance to the original payment method, by check or ACH.",
+    "For Phase Two entries (flagged for reconciliation), request the refund directly from CBP; UPS says it is not importer of record for those."
+   ],
+   "ownSuit": null,
+   "classActions": [
+    {
+     "caseName": "Anastopoulo v. United Parcel Service Inc.",
+     "court": "U.S. District Court, N.D. Ga.",
+     "docketNumber": "1:26-cv-01005",
+     "filed": "2026-02-20",
+     "sourceName": "classaction.org",
+     "url": "https://www.classaction.org/news/class-action-lawsuit-claims-ups-collected-illegal-tariffs-from-importers-consumers"
+    }
+   ],
+   "secFilings": [
+    {
+     "date": "2026-11-04",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/1090727/000162828026070246/ups-20260930.htm",
+     "note": "Says UPS received about $500 million in Phase 1; about $270 million not yet passed to customers."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-11-04",
+     "text": "UPS's 10-Q said about $270 million of refunds had not yet been passed through to customers as of September 30, 2026.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1090727/000162828026070246/ups-20260930.htm",
+     "sourceName": "sec.gov"
+    },
+    {
+     "date": "2026-08-13",
+     "text": "The Associated Press reported that UPS had applied for $500 million in first-phase refunds and that customers should receive refunds one to three months after UPS is reimbursed.",
+     "url": "https://www.bostonglobe.com/2026/08/13/business/tariff-refunds-shippers/",
+     "sourceName": "bostonglobe.com"
+    },
+    {
+     "date": "2026-04-22",
+     "text": "Money published a UPS statement saying it would request and retrieve IEEPA refunds from CBP on customers' behalf.",
+     "url": "https://money.com/companies-giving-tariff-refunds/",
+     "sourceName": "money.com"
+    },
+    {
+     "date": "2026-02-20",
+     "text": "A proposed class action, Anastopoulo v. United Parcel Service Inc., was filed in Georgia federal court.",
+     "url": "https://www.classaction.org/news/class-action-lawsuit-claims-ups-collected-illegal-tariffs-from-importers-consumers",
+     "sourceName": "classaction.org"
+    }
+   ],
+   "cik": "1090727"
+  },
+  {
+   "slug": "walmart",
+   "name": "Walmart",
+   "legalName": "Walmart Inc.",
+   "category": "retailers",
+   "status": "price-cuts",
+   "statusAsOf": "2026-11-30",
+   "statusNote": "Walmart's 10-Q for the quarter ended 31 Oct 2026 says a significant portion of its tariff refunds were invested into customer-focused initiatives.",
+   "updated": "2026-12-04",
+   "page": true,
+   "statements": [
+    {
+     "quote": "We've taken a disciplined approach to investing these funds back into customer experience and price leadership",
+     "attribution": "Walmart CFO John David Rainey on earnings call, Aug 2026",
+     "sourceName": "Marketplace",
+     "url": "https://www.marketplace.org/story/2026/08/27/heres-what-companies-like-walmart-and-amazon-say-theyre-doing-with-their-tariff-refunds"
+    }
+   ],
+   "portalUrl": "",
+   "howToClaim": [],
+   "ownSuit": null,
+   "classActions": [
+    {
+     "caseName": "Glase v. Walmart Inc.",
+     "court": "U.S. District Court, N.D. Ohio",
+     "docketNumber": "1:26-cv-00988-DAR",
+     "filed": "2026-04-27",
+     "sourceName": "openclassactions.com",
+     "url": "https://openclassactions.com/tariff-class-actions.php"
+    }
+   ],
+   "secFilings": [
+    {
+     "date": "2026-11-30",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/wmt-20261031.htm",
+     "note": "Reports tariff refunds of about $3.0 billion in nine months; a significant portion invested into customer-focused initiatives."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-04",
+     "text": "Fortune reported that Walmart had temporarily lowered prices on more than 11,000 items.",
+     "url": "https://fortune.com/2026/12/04/tariff-refunds-companies-price-cuts-bonuses",
+     "sourceName": "fortune.com"
+    },
+    {
+     "date": "2026-11-30",
+     "text": "Walmart's 10-Q reported tariff refunds of approximately $3.0 billion for the nine months ended October 31, 2026.",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/wmt-20261031.htm",
+     "sourceName": "sec.gov"
+    },
+    {
+     "date": "2026-08-27",
+     "text": "Marketplace reported that Walmart received substantially all of its eligible $2.9 billion and was reinvesting in price.",
+     "url": "https://www.marketplace.org/story/2026/08/27/heres-what-companies-like-walmart-and-amazon-say-theyre-doing-with-their-tariff-refunds",
+     "sourceName": "marketplace.org"
+    },
+    {
+     "date": "2026-04-27",
+     "text": "Glase v. Walmart Inc. was filed in the Northern District of Ohio.",
+     "url": "https://openclassactions.com/tariff-class-actions.php",
+     "sourceName": "openclassactions.com"
+    }
+   ],
+   "cik": "104169"
+  },
+  {
+   "slug": "williams-sonoma",
+   "name": "Williams-Sonoma",
+   "legalName": "Williams-Sonoma, Inc.",
+   "category": "retailers",
+   "status": "other",
+   "statusAsOf": "2026-11-24",
+   "statusNote": "Williams-Sonoma's 10-Q says it reimbursed vendors $47.4 million and recorded a one-time employee recognition cost of $9.6 million in connection with its refund.",
+   "updated": "2026-12-04",
+   "page": true,
+   "statements": [
+    {
+     "quote": "We're so appreciative to have the money back and to be able to reward our employees with part of it.",
+     "attribution": "Williams-Sonoma CEO Laura Alber, as quoted by Fortune, Aug 2026",
+     "sourceName": "Fortune",
+     "url": "https://fortune.com/2026/12/04/tariff-refunds-companies-price-cuts-bonuses"
+    }
+   ],
+   "portalUrl": "",
+   "howToClaim": [],
+   "ownSuit": null,
+   "classActions": [],
+   "secFilings": [
+    {
+     "date": "2026-11-24",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/719955/000071995526000248/wsm-20261101.htm",
+     "note": "Reports $201.5 million cash refunds collected including interest; $47.4 million reimbursed to vendors; $9.6 million employee recognition cost."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-04",
+     "text": "Fortune reported that Williams-Sonoma recorded $9.6 million for a one-time discretionary 401(k) contribution and reimbursed suppliers $47.4 million.",
+     "url": "https://fortune.com/2026/12/04/tariff-refunds-companies-price-cuts-bonuses",
+     "sourceName": "fortune.com"
+    },
+    {
+     "date": "2026-11-24",
+     "text": "Williams-Sonoma's 10-Q reported cash refunds collected of $201.5 million, including interest, in the first 39 weeks of its fiscal year.",
+     "url": "https://www.sec.gov/Archives/edgar/data/719955/000071995526000248/wsm-20261101.htm",
+     "sourceName": "sec.gov"
+    }
+   ],
+   "cik": "719955"
+  }
+ ],
+ "directoryOnly": [
+  {
+   "name": "Adidas America",
+   "record": "Consumer class action: Chaidez v. Adidas America (D. Or.)",
+   "docketNumber": "3:26-cv-01511",
+   "date": "2026-07-21",
+   "sourceName": "openclassactions.com",
+   "url": "https://openclassactions.com/tariff-class-actions.php"
+  },
+  {
+   "name": "Bumble Bee Foods",
+   "record": "CIT refund suit: Bumble Bee Foods LLC v. U.S. Customs and Border Protection",
+   "docketNumber": "1:25-cv-00276",
+   "date": "2025-11-18",
+   "sourceName": "clearinghouse.net",
+   "url": "https://clearinghouse.net/case/47335/"
+  },
+  {
+   "name": "e.l.f. Beauty",
+   "record": "10-Q filed with the SEC mentions IEEPA refunds",
+   "docketNumber": "",
+   "date": "2026-11-05",
+   "sourceName": "sec.gov",
+   "url": "https://www.sec.gov/Archives/edgar/data/1600033/000160003326000050/elf-20260930.htm"
+  },
+  {
+   "name": "IKEA",
+   "record": "Consumer class action: Matthews v. IKEA North America Services LLC (E.D. Pa.)",
+   "docketNumber": "2:26-cv-03712",
+   "date": "2026-05-29",
+   "sourceName": "openclassactions.com",
+   "url": "https://openclassactions.com/tariff-class-actions.php"
+  },
+  {
+   "name": "Kohl's",
+   "record": "10-Q filed with the SEC mentions IEEPA refunds",
+   "docketNumber": "",
+   "date": "2026-12-03",
+   "sourceName": "sec.gov",
+   "url": "https://www.sec.gov/Archives/edgar/data/885639/000119312526486968/kss-20261031.htm"
+  },
+  {
+   "name": "Puma",
+   "record": "Consumer class action: Lemense v. Puma United North America (D. Mass.)",
+   "docketNumber": "1:26-cv-12654",
+   "date": "2026-06-11",
+   "sourceName": "openclassactions.com",
+   "url": "https://openclassactions.com/tariff-class-actions.php"
+  },
+  {
+   "name": "Revlon",
+   "record": "CIT refund suit: Revlon Consumer Products LLC v. U.S. Customs and Border Protection",
+   "docketNumber": "1:25-cv-00268",
+   "date": "2025-11-14",
+   "sourceName": "clearinghouse.net",
+   "url": "https://clearinghouse.net/case/47306/"
+  }
+ ]
+}

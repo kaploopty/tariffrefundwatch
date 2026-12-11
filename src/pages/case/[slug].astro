@@ -1,0 +1,57 @@
+---
+// One page per tracked court case: facts, next deadline and the docket entries on record.
+import Layout from '../../layouts/Layout.astro';
+import Updated from '../../components/Updated.astro';
+import Schedule from '../../components/Schedule.astro';
+import Src from '../../components/Src.astro';
+import { T, abs, NAME } from '../../lib/site.js';
+import { cases, trackById } from '../../lib/data.js';
+import { dShort, dLong } from '../../lib/format.js';
+import { caseUpdated, caseDescription, caseLabel, upcoming } from '../../lib/families/core.js';
+
+export function getStaticPaths() {
+  return cases.map((c) => ({ params: { slug: c.slug }, props: { c } }));
+}
+const { c } = Astro.props;
+const path = `/case/${c.slug}/`;
+const updated = caseUpdated(c);
+const next = upcoming(c.next);
+const track = c.trackId ? trackById[c.trackId] : null;
+const others = cases.filter((x) => x.slug !== c.slug);
+const dates = c.entries.map((e) => e.date).sort();
+const jsonld = [{
+  '@context': 'https://schema.org', '@type': 'Article', headline: c.h1, url: abs(path), description: caseDescription(c),
+  dateModified: updated, datePublished: c.filed || dates[0] || updated,
+  about: { '@type': 'Thing', name: `${c.crumb}, ${c.court}, No. ${c.docketNumber}` },
+  author: { '@type': 'Organization', name: NAME, url: abs('/about/') },
+  image: abs(`/og/case-${c.slug}.png`),
+}];
+---
+<Layout title={T(c.title)} description={caseDescription(c)} path={path} updated={updated} ogImage={`/og/case-${c.slug}.png`} ogType="article"
+  crumbs={[{ href: '/cases/', label: 'Cases' }, { label: c.crumb }]} jsonld={jsonld}>
+<h1>{c.h1}</h1>
+<Updated date={updated} />
+<table><tbody>
+<tr><td>Court</td><td>{c.court}</td></tr>
+<tr><td>Docket number</td><td>{c.docketNumber}</td></tr>
+<tr><td>Filed</td><td>{c.filed ? dShort(c.filed) : 'date not found'}</td></tr>
+{c.judge && <tr><td>Judge</td><td>{c.judge}</td></tr>}
+<tr><td>Last activity</td><td>{dShort(c.lastActivity)}</td></tr>
+<tr><td>Docket</td><td><Src href={c.url}>{c.urlLabel}</Src></td></tr>
+</tbody></table>
+{c.chip && <p><span class:list={['chip', c.chip.cls]}>{c.chip.label}</span></p>}
+<p>{c.summary}</p>
+{next && <div class="card"><h3>Next deadline: {dLong(next.date)}</h3><p>{next.text}{next.url && <> (<Src href={next.url}>source</Src>)</>}</p></div>}
+<h2>Docket entries</h2>
+{c.entries.length > 0
+  ? <ul class="plain">{c.entries.map((e) => <li><span class="when">{dShort(e.date)}</span>{e.number != null && <> · entry {e.number}</>}<br>{e.text}{e.url && <> <span class="sub">(<Src href={e.url}>document</Src>)</span></>}</li>)}</ul>
+  : <p>No docket entries are on record here yet.</p>}
+<p class="sub">Entries are the court's own docket text where available, otherwise a neutral description. This is a selection of entries, not the full docket{c.fullDocketOnCl && '; the full docket is on CourtListener'}. Docket data courtesy of CourtListener and RECAP, projects of Free Law Project.</p>
+<p class="sub"><a href={`${path}feed.xml`}>Feed for this case</a></p>
+{track && <><h2>What this case decides</h2><p>{track.summary} <a href={`/status/#${track.id}`}>Track details</a>.</p></>}
+{others.length > 0 && <>
+<h2>Other tracked cases</h2>
+<ul>{others.map((o) => <li><a href={`/case/${o.slug}/`}>{caseLabel(o)}</a> <span class="sub">· {o.docketNumber}</span></li>)}</ul>
+</>}
+<Schedule keys={['dockets', ...(c.courtlistenerId ? [] : ['statements'])]} />
+</Layout>

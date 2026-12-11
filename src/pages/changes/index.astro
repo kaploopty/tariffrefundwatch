@@ -1,0 +1,28 @@
+---
+// Change log: every detected change, newest first, grouped by month. Each record links to its permalink.
+import Layout from '../../layouts/Layout.astro';
+import Updated from '../../components/Updated.astro';
+import Schedule from '../../components/Schedule.astro';
+import ChangeList from '../../components/ChangeList.astro';
+import { T, abs, NAME } from '../../lib/site.js';
+import { dShort, monthName } from '../../lib/format.js';
+import { log, byMonth, changeUrl, stamp } from '../../lib/changes.js';
+import { changesUpdated } from '../../lib/families/site.js';
+
+const updated = changesUpdated();
+const months = byMonth();
+const jsonld = [{
+  '@context': 'https://schema.org', '@type': 'Blog', name: `${NAME}: tariff refund change log`, url: abs('/changes/'),
+  ...(updated ? { dateModified: updated } : {}),
+  blogPost: log.slice(0, 30).map((c) => ({ '@type': 'BlogPosting', headline: c.title, url: changeUrl(c), datePublished: stamp(c.date) })),
+}];
+---
+<Layout title={T('Tariff refund update: dated change log of the refund process')} description={`Dated log of every detected change in the tariff refund process: ${log.length} court docket entries, CBP messages, Federal Register notices and company filings.${updated ? ` Latest: ${dShort(updated)}.` : ''}`} path="/changes/" updated={updated} crumbs={[{ label: 'Change log' }]} jsonld={jsonld}>
+<h1>Tariff refund updates: the change log</h1>
+{updated && <Updated date={updated} />}
+<p class="lede">Every change detected in the court dockets, CBP messages, Federal Register and company filings, newest first.</p>
+<p class="sub"><a href="/feed.xml">Atom feed</a> · <a href="/feed.json">JSON feed</a> · <a href="/data/changes.csv">CSV</a> · <a href="/data/changes.json">JSON</a></p>
+{months.length === 0 && <p class="sub">No changes recorded yet.</p>}
+{months.map((m) => <section><h2 id={m.ym}>{monthName(m.ym)}</h2><ChangeList items={m.items} /></section>)}
+<Schedule keys={['csms', 'dockets', 'fr', 'sec']} />
+</Layout>

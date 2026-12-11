@@ -1,0 +1,46 @@
+---
+// Permalink for one change-log record, with what it relates to and the neighbouring records.
+import Layout from '../../layouts/Layout.astro';
+import Src from '../../components/Src.astro';
+import ChangeList from '../../components/ChangeList.astro';
+import { abs, NAME } from '../../lib/site.js';
+import { caseBySlug, companyBySlug, csmsByNumber } from '../../lib/data.js';
+import { dShort, dLong, host } from '../../lib/format.js';
+import { log, typeLabel, changePath, changeUrl, changeTitle, changeDescription, relatedTo, stamp } from '../../lib/changes.js';
+
+export function getStaticPaths() {
+  // log is newest first: the record after this one in the list is the earlier one
+  return log.map((c, i) => ({ params: { id: c.id }, props: { c, earlier: log[i + 1] || null, later: log[i - 1] || null } }));
+}
+const { c, earlier, later } = Astro.props;
+const kase = c.case ? caseBySlug[c.case] : null;
+const company = c.company ? companyBySlug[c.company] : null;
+const message = c.csms ? csmsByNumber[c.csms] : null;
+const isRate = c.topic === 'interest';
+const related = relatedTo(c);
+const jsonld = [{
+  '@context': 'https://schema.org', '@type': 'NewsArticle', headline: c.title.slice(0, 110), url: changeUrl(c),
+  datePublished: stamp(c.date), dateModified: stamp(c.date), description: changeDescription(c),
+  articleSection: typeLabel(c), mainEntityOfPage: changeUrl(c),
+  ...(c.sourceUrl ? { isBasedOn: c.sourceUrl } : {}),
+  author: { '@type': 'Organization', name: NAME, url: abs('/about/') },
+  publisher: { '@type': 'Organization', name: NAME, url: abs('/') },
+  image: abs('/og/default.png'),
+}];
+---
+<Layout title={changeTitle(c)} description={changeDescription(c)} path={changePath(c)} updated={c.date} ogType="article"
+  crumbs={[{ href: '/changes/', label: 'Change log' }, { label: dShort(c.date) }]} jsonld={jsonld}>
+<h1>{c.title}</h1>
+<p class="updated"><time datetime={c.date}>{dLong(c.date)}</time> · {typeLabel(c)}</p>
+<p class:list={[{ pre: c.type === 'csms' }]}>{c.text}</p>{c.sourceUrl && <p>Source: <Src href={c.sourceUrl}>{host(c.sourceUrl)}</Src></p>}
+{(kase || company || message || isRate) && <ul>
+{kase && <li>Case: <a href={`/case/${kase.slug}/`}>{kase.listName || kase.crumb}</a> ({kase.docketNumber})</li>}
+{company && <li>Company: <a href={`/company/${company.slug}/`}>Is {company.name} giving tariff refunds?</a></li>}
+{message && <li>CBP message: <a href={`/csms/${message.number}/`}>CSMS #{message.number}</a></li>}
+{isRate && <li><a href="/interest/">Interest on tariff refunds: rates by quarter</a></li>}
+</ul>}
+{c.seed && <p class="sub">Entered from the source when the site launched.</p>}
+<h2>Related changes</h2>
+<ChangeList items={related} />
+<p>{earlier && <a href={changePath(earlier)}>← Earlier</a>} · <a href="/changes/">Change log</a> · {later && <a href={changePath(later)}>Later →</a>}</p>
+</Layout>

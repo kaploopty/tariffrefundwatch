@@ -1,0 +1,42 @@
+{
+ "description": "Documents matching 'IEEPA' and published on or after 12/04/2026",
+ "count": 3,
+ "total_pages": 1,
+ "results": [
+  {
+   "title": "Fixture Notice: Consolidated Administration and Processing of Entries (CAPE) Refund Procedures for IEEPA Duties",
+   "type": "Notice",
+   "abstract": "Fixture abstract: this document describes procedures for refunds of duties collected under the International Emergency Economic Powers Act (IEEPA).",
+   "document_number": "2026-25111",
+   "html_url": "https://www.federalregister.gov/documents/2026/12/10/2026-25111/fixture-notice-cape-refund-procedures-for-ieepa-duties",
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-10/pdf/2026-25111.pdf",
+   "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-25111.pdf?1",
+   "publication_date": "2026-12-10",
+   "agencies": [
+    { "raw_name": "DEPARTMENT OF HOMELAND SECURITY", "name": "Homeland Security Department", "id": 227, "url": "https://www.federalregister.gov/agencies/homeland-security-department", "json_url": "https://www.federalregister.gov/api/v1/agencies/227", "parent_id": null, "slug": "homeland-security-department" },
+    { "raw_name": "U.S. Customs and Border Protection", "name": "U.S. Customs and Border Protection", "id": 501, "url": "https://www.federalregister.gov/agencies/u-s-customs-and-border-protection", "json_url": "https://www.federalregister.gov/api/v1/agencies/501", "parent_id": 227, "slug": "u-s-customs-and-border-protection" }
+   ],
+   "excerpts": "procedures for <span class=\"match\">IEEPA</span> refunds"
+  },
+  {
+   "title": "Fixture: Continuation of a National Emergency",
+   "type": "Presidential Document",
+   "abstract": null,
+   "document_number": "2026-25050",
+   "html_url": "https://www.federalregister.gov/documents/2026/12/09/2026-25050/fixture-continuation-of-a-national-emergency",
+   "publication_date": "2026-12-09",
+   "agencies": [ { "raw_name": "EXECUTIVE OFFICE OF THE PRESIDENT", "name": "Executive Office of the President", "id": 538, "slug": "executive-office-of-the-president" } ],
+   "excerpts": "under <span class=\"match\">IEEPA</span> the national emergency is continued"
+  },
+  {
+   "title": "Fixture: Antidumping Duty Order Unrelated to the Site, Mentioning IEEPA Refund Offsets",
+   "type": "Notice",
+   "abstract": "Fixture abstract mentioning IEEPA and a refund, from an agency the site does not follow.",
+   "document_number": "2026-25001",
+   "html_url": "https://www.federalregister.gov/documents/2026/12/08/2026-25001/fixture-antidumping",
+   "publication_date": "2026-12-08",
+   "agencies": [ { "raw_name": "DEPARTMENT OF COMMERCE", "name": "Commerce Department", "id": 54, "slug": "commerce-department" } ],
+   "excerpts": ""
+  }
+ ]
+}

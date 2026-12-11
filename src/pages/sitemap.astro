@@ -1,0 +1,11 @@
+---
+// HTML site map: every page family, built from the same page list as the XML sitemaps.
+import Layout from '../layouts/Layout.astro';
+import { T, NAME } from '../lib/site.js';
+import { siteMapSections } from '../lib/sitemap.js';
+const sections = siteMapSections();
+---
+<Layout title={T('Site map')} description={`Every page on ${NAME}: status, companies, cases, CBP messages, tariff types, entry months and reference pages.`} path="/sitemap/" wide crumbs={[{ label: 'Site map' }]}>
+<h1>Site map</h1>
+{sections.map((s) => <><h2>{s.title}</h2><ul class={s.plain ? undefined : 'cols'}>{s.items.map((i) => <li><a href={i.path}>{i.label}</a></li>)}</ul></>)}
+</Layout>

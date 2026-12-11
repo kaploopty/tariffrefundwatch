@@ -1,0 +1,8 @@
+---
+// "Updated <date> · data last checked <date>" line under the H1.
+// `date` is when this page's data last changed; "last checked" is the daily heartbeat of the refresh jobs.
+import { dLong, dShort } from '../lib/format.js';
+import { meta } from '../lib/data.js';
+const { date } = Astro.props;
+---
+<p class="updated">Updated <time datetime={`${date}T12:00:00Z`} data-rel>{dLong(date)}</time> · data last checked <time datetime={meta.lastChecked} data-rel data-short>{dShort(meta.lastChecked.slice(0, 10))}</time></p>

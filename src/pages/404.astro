@@ -1,0 +1,18 @@
+---
+// Not-found page: short, with the main directories.
+import Layout from '../layouts/Layout.astro';
+import { T } from '../lib/site.js';
+---
+<Layout title={T('Page not found')} description="That page does not exist. Links to the refund status, the company directory, the cases and the change log." path="/404.html" noindex>
+<h1>Page not found</h1>
+<p class="lede">There is no page at this address. It may have moved, or the link may be mistyped.</p>
+<ul>
+<li><a href="/">Home</a></li>
+<li><a href="/status/">IEEPA refund status</a></li>
+<li><a href="/companies/">Companies: who is giving tariff refunds</a></li>
+<li><a href="/cases/">Court cases</a></li>
+<li><a href="/changes/">Change log</a></li>
+<li><a href="/route-finder/">Route finder</a></li>
+<li><a href="/sitemap/">Site map</a></li>
+</ul>
+</Layout>

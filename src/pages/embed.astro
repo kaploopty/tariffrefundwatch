@@ -1,0 +1,32 @@
+---
+// Copy-and-paste embeds: the status badge, the status widget and the per-company badges.
+import Layout from '../layouts/Layout.astro';
+import { T, abs, NAME, SITE } from '../lib/site.js';
+import { companyBySlug } from '../lib/data.js';
+import { dataUri } from '../lib/badge.js';
+import { statusBadge } from '../lib/statusbadge.js';
+import { companyBadge, sorted } from '../lib/families/companies.js';
+
+// Example company: Costco if present, otherwise the first in the directory.
+const ex = companyBySlug.costco || sorted[0];
+const badgeCode = `<a href="${SITE}/"><img src="${abs('/badge/status.svg')}" alt="Tariff refund status from ${NAME}" width="340" height="28"></a>`;
+const widgetCode = `<iframe src="${abs('/widget/')}" title="Tariff refund status" width="100%" height="330" style="border:0;max-width:420px" loading="lazy"></iframe>\n<p><a href="${SITE}/">Tariff refund status by ${NAME}</a></p>`;
+const companyCode = ex ? `<a href="${abs(`/company/${ex.slug}/`)}"><img src="${abs(`/badge/${ex.slug}.svg`)}" alt="${ex.name} tariff refund status" width="340" height="28"></a>` : '';
+---
+<Layout title={T('Embed the tariff refund status badge or widget')} description="Free embeddable tariff refund status badge and widget for newsletters, broker sites and trade associations. Updates automatically; includes per-company badges." path="/embed/" crumbs={[{ label: 'Embed' }]}>
+<h1>Embed the tariff refund status</h1>
+<p class="lede">Free to use on any site or newsletter. The images and widget update on their own as the data changes.</p>
+<h2>Status badge</h2>
+<p><img src={dataUri(statusBadge())} alt="Tariff refund status badge" width="340" height="28" style="max-width:100%;height:auto"></p>
+<pre class="code">{badgeCode}</pre>
+<h2>Status widget</h2>
+<p>A small panel with the headline figures, the next court date and the latest change.</p>
+<pre class="code">{widgetCode}</pre>
+{ex && <>
+<h2>Company badge</h2>
+<p><img src={dataUri(companyBadge(ex))} alt={`${ex.name} tariff refund status badge`} width="340" height="28" style="max-width:100%;height:auto"></p>
+<pre class="code">{companyCode}</pre>
+<p>Swap <code>{ex.slug}</code> for any company's page name: {sorted.map((c) => <><a href={`/company/${c.slug}/`}><code>{c.slug}</code></a>{' '}</>)}</p>
+</>}
+<p class="sub">Please keep the link back so readers can check the source. Data is CC BY 4.0: <a href="/data/">how to cite</a>.</p>
+</Layout>

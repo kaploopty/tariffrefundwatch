@@ -1,0 +1,34 @@
+---
+// What the site is, how each source is checked and the rules it follows.
+import Layout from '../layouts/Layout.astro';
+import { NAME, CONTACT_LINE } from '../lib/site.js';
+import { SCHEDULE, SCHEDULE_ORDER } from '../lib/schedule.js';
+---
+<Layout title={`About ${NAME} and how the data is collected`} description={`How ${NAME} works: what it tracks, where each record comes from, how often each source is checked, and what it deliberately does not do.`} path="/about/" crumbs={[{ label: 'About and method' }]}>
+<h1>About and method</h1>
+<p class="lede">{NAME} is an independent status site for US tariff refunds, built from public records and refreshed automatically.</p>
+<h2>What it tracks</h2>
+<ul>
+<li>CBP's CAPE refund process and its phases, from CBP's own messages and its reports to the Court of International Trade.</li>
+<li>The court cases that decide who gets refunds, from their dockets.</li>
+<li>Company by company: what each has said about passing refunds on, its own refund suit, class actions naming it and its SEC disclosures.</li>
+<li>Every detected change, in a dated <a href="/changes/">change log</a>.</li>
+</ul>
+<h2>How often each source is checked</h2>
+<ul>{SCHEDULE_ORDER.map((k) => <li>{SCHEDULE[k]}</li>)}</ul>
+<p>"Updated" on a page is the date that page's data last changed. "Data last checked" is the most recent daily confirmation that the checks are running.</p>
+<h2>Rules the site follows</h2>
+<ul>
+<li>Court text is the court's own docket wording. Company statements are short quotes with a link and a date. There are no characterizations of our own.</li>
+<li>"No statement found" means none turned up in the sources checked on the date shown. It does not mean a company declined.</li>
+<li>Figures always carry their as-of date and source filing.</li>
+<li>A company gets its own page only when at least two independent records exist for it.</li>
+<li>Businesses only. No pages about individuals, no accounts, no lead forms, no ads, no personal data. Visits are counted with cookieless analytics.</li>
+<li>Company statements and portal links are entered by hand from the cited sources and can age; each shows its date.</li>
+</ul>
+<h2>Not legal advice</h2>
+<p>This site is information only. Deadlines and eligibility turn on the facts of each entry; confirm with CBP or a customs attorney before acting.</p>
+<h2>Corrections and contact</h2>
+<p>Corrections, partnerships and sponsorship: {CONTACT_LINE}</p>
+<p><a href="/sources/">Sources</a> · <a href="/data/">Data and API</a> · <a href="/embed/">Embed</a></p>
+</Layout>

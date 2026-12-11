@@ -1,0 +1,6 @@
+---
+// "How often this is checked" block. keys: source ids from lib/schedule.js
+import { SCHEDULE } from '../lib/schedule.js';
+const { keys } = Astro.props;
+---
+<h2>How often this is checked</h2><ul class="schedule">{keys.map((k) => <li>{SCHEDULE[k]}</li>)}</ul>

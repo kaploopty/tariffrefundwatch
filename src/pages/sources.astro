@@ -1,0 +1,17 @@
+---
+// Where the data comes from: the sources checked automatically and every site cited in the data files.
+import Layout from '../layouts/Layout.astro';
+import Src from '../components/Src.astro';
+import { NAME } from '../lib/site.js';
+import { PRIMARY, citedHosts } from '../lib/sources.js';
+const hosts = citedHosts();
+---
+<Layout title={`Sources: where ${NAME}'s tariff refund data comes from`} description={`Every source ${NAME} draws on: CBP messages, court dockets via CourtListener, the Federal Register, SEC EDGAR, Congress.gov and the cited news and law-firm pages.`} path="/sources/" crumbs={[{ label: 'Sources' }]}>
+<h1>Sources</h1>
+<h2>Primary sources, checked automatically</h2>
+<ul class="plain">{PRIMARY.map((s) => <li><Src href={s.url}>{s.name}</Src><br><span class="sub">{s.note}</span></li>)}</ul>
+<h2>Cited pages</h2>
+<p>Company statements, class action details and background dates are linked to the page they came from, on each record. Sites cited:</p>
+<ul class="cols">{hosts.map((h) => <li>{h}</li>)}</ul>
+<p><a href="/about/">How the data is collected</a></p>
+</Layout>

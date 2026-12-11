@@ -1,0 +1,23 @@
+---
+// Refund route, usual liquidation position and accrued interest for each month IEEPA duties applied.
+import Layout from '../../layouts/Layout.astro';
+import Updated from '../../components/Updated.astro';
+import Schedule from '../../components/Schedule.astro';
+import { T } from '../../lib/site.js';
+import { TODAY } from '../../lib/data.js';
+import { dShort, dLong, monthName, usd2 } from '../../lib/format.js';
+import { entryMonths, monthFacts, entryMonthIndexUpdated, POSITION_SHORT, LIQUIDATION_DAYS, IEEPA_FROM, IEEPA_TO } from '../../lib/families/core.js';
+
+const updated = entryMonthIndexUpdated();
+const months = entryMonths.map(monthFacts);
+---
+<Layout title={T('IEEPA refund date range: refund route by entry month')} description={`IEEPA refund date range: entries from ${monthName(entryMonths[0])} to ${monthName(entryMonths[entryMonths.length - 1])} carried IEEPA duties. Refund route, typical liquidation timing and interest accrued for each entry month.`} path="/entry-month/" updated={updated} wide crumbs={[{ label: 'By entry month' }]}>
+<h1>IEEPA refund date range: route by entry month</h1>
+<Updated date={updated} />
+<p class="lede">IEEPA duties applied to goods entered from {dLong(IEEPA_FROM)} through {dLong(IEEPA_TO)}. The refund route depends mostly on when each entry liquidated.</p>
+<div class="scroll"><table><thead><tr><th>Entry month</th><th>IEEPA orders in force</th><th>Typical position on {dShort(TODAY)}</th><th class="num">Interest per $1,000 (corporate)</th></tr></thead><tbody>
+{months.map((m) => <tr><td><a href={`/entry-month/${m.ym}/`}>{m.name}</a></td><td>{m.orders.length}</td><td>{POSITION_SHORT[m.position]}</td><td class="num">{usd2(m.corp)}</td></tr>)}
+</tbody></table></div>
+<p class="sub">"Typical position" assumes CBP's usual liquidation about {LIQUIDATION_DAYS} days after entry; actual liquidation dates vary by entry and many were extended or suspended. Interest is an estimate from the entry month's 15th to {dShort(TODAY)}. <a href="/interest/">How interest is estimated</a>.</p>
+<Schedule keys={['fr', 'csms']} />
+</Layout>

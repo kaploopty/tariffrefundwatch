@@ -1,0 +1,15 @@
+---
+// Plain definitions of the terms the site uses. Each term has an id so other pages can link straight to it.
+import Layout from '../layouts/Layout.astro';
+import { T, abs } from '../lib/site.js';
+import { TERMS } from '../lib/glossary.js';
+
+const jsonld = [{
+  '@context': 'https://schema.org', '@type': 'DefinedTermSet', '@id': abs('/glossary/'), name: 'Tariff refund glossary', url: abs('/glossary/'),
+  hasDefinedTerm: TERMS.map((t) => ({ '@type': 'DefinedTerm', '@id': abs(`/glossary/#${t.id}`), name: t.term, description: t.text, url: abs(`/glossary/#${t.id}`), inDefinedTermSet: abs('/glossary/') })),
+}];
+---
+<Layout title={T('Tariff refund glossary: CAPE, liquidation, importer of record and more')} description="Plain definitions of the terms used in the tariff refund process: IEEPA, CAPE, ACE, liquidation, reliquidation, importer of record, protest, reconciliation, ACH, CSMS and more." path="/glossary/" crumbs={[{ label: 'Glossary' }]} jsonld={jsonld}>
+<h1>Tariff refund glossary</h1>
+<dl>{TERMS.map((t) => <><dt id={t.id}><strong>{t.term}</strong></dt><dd style="margin:0 0 14px">{t.text} <a href={t.more}>More</a></dd></>)}</dl>
+</Layout>

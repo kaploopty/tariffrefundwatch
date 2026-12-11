@@ -1,0 +1,16 @@
+---
+// Directory table of companies: name, status chip, own refund suit, class actions, last change.
+import { STATUS_LABEL, STATUS_CHIP, categoryBySlug } from '../lib/data.js';
+import { dShort } from '../lib/format.js';
+const { items } = Astro.props;
+---
+<div class="scroll"><table>
+<thead><tr><th>Company</th><th>Refund status</th><th>Own refund suit</th><th>Class actions</th><th>Last change</th></tr></thead>
+<tbody>{items.map((c) => (
+<tr>
+<td><a href={`/company/${c.slug}/`}>{c.name}</a><br><span class="sub">{categoryBySlug[c.category].name}</span></td>
+<td><span class:list={['chip', STATUS_CHIP[c.status]]}>{STATUS_LABEL[c.status]}</span></td>
+<td>{c.ownSuit ? c.ownSuit.docketNumber : 'None found'}</td>
+<td>{c.classActions.length || 'None found'}</td>
+<td class="when">{dShort(c.updated)}</td>
+</tr>))}</tbody></table></div>

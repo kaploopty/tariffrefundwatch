@@ -1,0 +1,24 @@
+---
+// Key dates from the first tariff orders to today, newest first, grouped by year.
+import Layout from '../../layouts/Layout.astro';
+import Updated from '../../components/Updated.astro';
+import Schedule from '../../components/Schedule.astro';
+import Src from '../../components/Src.astro';
+import { T } from '../../lib/site.js';
+import { timeline } from '../../lib/data.js';
+import { dShort, monthName } from '../../lib/format.js';
+import { timelineUpdated } from '../../lib/families/core.js';
+
+const updated = timelineUpdated();
+const events = [...timeline].sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
+const years = [...new Set(events.map((e) => e.date.slice(0, 4)))];
+const first = events[events.length - 1];
+---
+<Layout title={T('IEEPA refund timeline: from the tariff orders to refunds, with dates')} description={`IEEPA refund timeline: ${events.length} dated events from the first tariff orders in ${monthName(first.date.slice(0, 7))} to ${dShort(updated)}, each linked to its source.`} path="/timeline/" updated={updated} crumbs={[{ label: 'Timeline' }]}>
+<h1>IEEPA refund timeline</h1>
+<Updated date={updated} />
+<p class="lede">The key dates, newest first. For every detected change, see the <a href="/changes/">change log</a>.</p>
+{years.map((y) => (
+<section><h2>{y}</h2><ul class="plain">{events.filter((e) => e.date.startsWith(y)).map((e) => <li><span class="when">{dShort(e.date)}</span> · <strong>{e.title}</strong><br>{e.text}{e.url && <> <span class="sub">(<Src href={e.url}>source</Src>)</span></>}</li>)}</ul></section>))}
+<Schedule keys={['dockets', 'csms']} />
+</Layout>

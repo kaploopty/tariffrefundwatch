@@ -1,0 +1,10 @@
+---
+// "More lists" + A–Z links shown under every company hub.
+import { categories } from '../lib/data.js';
+import { LISTS, letters } from '../lib/families/companies.js';
+const { current = '' } = Astro.props;
+const links = [...categories.map((c) => [c.slug, c.name]), ...LISTS.map((l) => [l.key, l.h1])].filter(([k]) => k !== current);
+---
+<h2>More lists</h2>
+<p>{links.map(([k, l]) => <><a href={`/companies/${k}/`}>{l}</a> · </>)}<a href="/companies/">All companies</a></p>
+<p>A–Z: {letters.map((l) => <><a href={`/companies/${l}/`}>{l.toUpperCase()}</a>{' '}</>)}</p>

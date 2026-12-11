@@ -1,0 +1,43 @@
+---
+// "Tariff refund portal": CBP's CAPE tab in ACE for importers, and the carriers' own refund pages.
+import Layout from '../layouts/Layout.astro';
+import Updated from '../components/Updated.astro';
+import Schedule from '../components/Schedule.astro';
+import Src from '../components/Src.astro';
+import { T } from '../lib/site.js';
+import { trackById, csmsByNumber } from '../lib/data.js';
+import { dShort, dLong } from '../lib/format.js';
+import { portalUpdated, withPortal, achMessages } from '../lib/families/site.js';
+
+const updated = portalUpdated();
+const carriers = withPortal();
+const cape = trackById['cape-phase-1'];
+const messages = achMessages().slice(0, 5);
+const names = carriers.map((c) => c.name);
+const nameList = names.join(', ');
+const shortUrl = (u) => u.replace(/^https?:\/\/(www\.)?/, '').slice(0, 48);
+const WARNING = '68569567'; // CBP's message on protecting information around IEEPA refunds
+---
+<Layout title={T('Tariff refund portal: CAPE in ACE and the UPS, FedEx and DHL portals')} description={`Tariff refund portal links: CBP's CAPE tab in the ACE Portal for importers, and the ${nameList} refund pages for shipments those carriers imported.`} path="/portal/" updated={updated} crumbs={[{ label: 'Portals' }]}>
+<h1>Tariff refund portal: CAPE and carrier portals</h1>
+{updated && <Updated date={updated} />}
+<p class="lede">There is no single public "tariff refund portal". Importers file with CBP; people who paid a carrier go through the carrier.</p>
+<h2>IEEPA refund portal for importers: CAPE in the ACE Portal</h2>
+<p>Importers of record and their customs brokers file a CAPE declaration in the CAPE tab of CBP's ACE Secure Data Portal.{cape?.started && <> CAPE has been open since {dLong(cape.started)}.</>}</p>
+<ul>
+<li>ACE Portal login: <Src href="https://ace.cbp.gov/">ace.cbp.gov</Src></li>
+<li>CBP's IEEPA duty refunds page: <Src href="https://www.cbp.gov/trade/programs-administration/trade-remedies/ieepa-duty-refunds">cbp.gov</Src></li>
+<li>Who can file in each phase: <a href="/cape/">CAPE phases</a> · <a href="/route-finder/">route finder</a></li>
+</ul>
+<p>Refunds are paid by ACH only. Missing bank details are holding up thousands of refunds: see <a href="/ach-holds/">ACH holds</a>.</p>
+<h2>Carrier refund portals</h2>
+<div class="scroll"><table><thead><tr><th>Carrier</th><th>Official refund page</th><th>Details</th></tr></thead><tbody>
+{carriers.map((c) => <tr><td>{c.name}</td><td><Src href={c.portalUrl}>{shortUrl(c.portalUrl)}</Src></td><td><a href={`/company/${c.slug}/`}>{c.name} tariff refund: how to claim</a></td></tr>)}
+</tbody></table></div>
+<p class="note">Check the address before entering account or bank details. {csmsByNumber[WARNING] && <>CBP has warned importers about protecting their information around IEEPA refunds (<a href={`/csms/${WARNING}/`}>CSMS #{WARNING}</a>). </>}This site never asks for entry, account or bank data.</p>
+{messages.length > 0 && <>
+<h2>CBP messages on electronic refunds</h2>
+<ul class="plain">{messages.map((m) => <li><span class="when">{dShort(m.date)}</span><br><a href={`/csms/${m.number}/`}>CSMS #{m.number}: {m.subject}</a></li>)}</ul>
+</>}
+<Schedule keys={['statements', 'csms']} />
+</Layout>

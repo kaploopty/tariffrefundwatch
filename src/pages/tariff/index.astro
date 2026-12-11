@@ -1,0 +1,20 @@
+---
+// Which tariffs are refundable, by legal authority.
+import Layout from '../../layouts/Layout.astro';
+import Updated from '../../components/Updated.astro';
+import Schedule from '../../components/Schedule.astro';
+import { T } from '../../lib/site.js';
+import { tariffs } from '../../lib/data.js';
+import { tariffsUpdated, tariffShortStatus, legalBasisShort, inForceShort } from '../../lib/families/core.js';
+
+const updated = tariffsUpdated();
+---
+<Layout title={T('Which tariffs are refundable? IEEPA, Section 122, 232 and 301')} description="Which US tariffs are refundable: IEEPA reciprocal, fentanyl (China, Canada, Mexico), Brazil and India orders, Section 122, Section 232 and Section 301, with legal basis, dates in force and status." path="/tariff/" updated={updated} wide crumbs={[{ label: 'Tariff types' }]}>
+<h1>Which tariffs are refundable?</h1>
+<Updated date={updated} />
+<p class="lede">Refunds depend on the legal authority the duty was charged under. Only IEEPA duties are in the CAPE refund process.</p>
+<div class="scroll"><table><thead><tr><th>Tariff</th><th>Legal basis</th><th>In force</th><th>Refund status</th></tr></thead><tbody>
+{tariffs.map((t) => <tr><td><a href={`/tariff/${t.slug}/`}>{t.name}</a></td><td>{legalBasisShort(t)}</td><td>{inForceShort(t)}</td><td><span class:list={['chip', t.chip.cls]}>{tariffShortStatus(t)}</span></td></tr>)}
+</tbody></table></div>
+<Schedule keys={['fr', 'dockets']} />
+</Layout>

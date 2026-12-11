@@ -1,0 +1,9 @@
+{
+ "bills": [
+  { "congress": 119, "latestAction": { "actionDate": "2026-12-09", "text": "Referred to the House Committee on Ways and Means." }, "number": "11999", "originChamber": "House", "originChamberCode": "H", "title": "Fixture Tariff Rebate Check Act", "type": "HR", "updateDate": "2026-12-10", "updateDateIncludingText": "2026-12-10T09:00:00Z", "url": "https://api.congress.gov/v3/bill/119/hr/11999?format=json" },
+  { "congress": 119, "latestAction": { "actionDate": "2026-12-09", "text": "Referred to the Committee on Agriculture." }, "number": "11998", "originChamber": "House", "originChamberCode": "H", "title": "Fixture Farm Bill Unrelated", "type": "HR", "updateDate": "2026-12-10", "url": "https://api.congress.gov/v3/bill/119/hr/11998?format=json" },
+  { "congress": 119, "latestAction": { "actionDate": "2026-02-24", "text": "Read twice and referred to the Committee on Finance." }, "number": "3905", "originChamber": "Senate", "originChamberCode": "S", "title": "Tariff Refund Act of 2026", "type": "S", "updateDate": "2026-12-10", "url": "https://api.congress.gov/v3/bill/119/s/3905?format=json" }
+ ],
+ "pagination": { "count": 3 },
+ "request": { "congress": "119", "contentType": "application/json", "format": "json" }
+}

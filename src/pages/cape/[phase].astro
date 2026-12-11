@@ -1,0 +1,53 @@
+---
+// One page per CAPE phase: who qualifies, key dates and CBP's messages about it.
+import Layout from '../../layouts/Layout.astro';
+import Updated from '../../components/Updated.astro';
+import Schedule from '../../components/Schedule.astro';
+import Src from '../../components/Src.astro';
+import { T, abs } from '../../lib/site.js';
+import { latestFigures as f, trackById } from '../../lib/data.js';
+import { dShort, dLong, num } from '../../lib/format.js';
+import { phases, phaseUpdated, messagesFor } from '../../lib/families/core.js';
+
+export function getStaticPaths() {
+  return phases.map((p) => ({ params: { phase: `phase-${p.n}` }, props: { p } }));
+}
+const { p } = Astro.props;
+const path = `/cape/phase-${p.n}/`;
+const updated = phaseUpdated(p);
+const messages = messagesFor(p.page);
+const opened = `${p.startLabel.toLowerCase()} ${dLong(p.started)}`;
+// the phase open only to court-order plaintiffs has its own counts in CBP's reports
+const ownCounts = p.n === 3 && f.phase3Declarations != null;
+const faq = [
+  [`When did ${p.name} open?`, `${p.name} opened on ${dLong(p.started)}.`],
+  [`Who qualifies for ${p.name}?`, p.covers.slice(0, 3).join(' ')],
+  [`What is the current status of ${p.name}?`, `${p.status}. ${p.summary}`],
+];
+const classAction = trackById['class-action-freestyle-world'];
+const jsonld = [{
+  '@context': 'https://schema.org', '@type': 'FAQPage',
+  mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+}];
+---
+<Layout title={T(`${p.name}: who qualifies, dates and current status`)} description={`IEEPA refund Phase ${p.n} opened ${dShort(p.started)}. Status: ${p.status}. Who qualifies, what is excluded, key dates and CBP's own messages.`}
+  path={path} updated={updated} ogImage={`/og/phase-${p.n}.png`} crumbs={[{ href: '/cape/', label: 'CAPE phases' }, { label: `Phase ${p.n}` }]} jsonld={jsonld}>
+<h1>{p.name}: who qualifies, dates and current status</h1>
+<Updated date={updated} />
+<div class="card"><p><span class:list={['chip', p.chip]}>{p.status}</span> <span class="sub">{opened}</span></p><p>{p.summary}</p></div>
+<h2>Who qualifies for Phase {p.n}</h2>
+<ul>{p.covers.map((c) => <li>{c}</li>)}</ul>
+{ownCounts && <p>As of {dShort(f.asOf)}, CBP had accepted {num(f.phase3Declarations)} Phase 3 declarations{f.phase3Entries != null && <> covering {num(f.phase3Entries)} entries</>}.</p>}
+<h2>Questions</h2>
+{faq.map(([q, a]) => <><h3>{q}</h3><p>{a}</p></>)}
+<h2>Key dates</h2>
+<ul class="plain">{p.keyDates.map((k) => <li><span class="when">{dShort(k.date)}</span> · {k.text}{k.url && <> (<Src href={k.url}>source</Src>)</>}</li>)}</ul>
+<h2>CBP messages about Phase {p.n}</h2>
+{messages.length > 0
+  ? <ul class="plain">{messages.map((m) => <li><span class="when">{dShort(m.date)}</span><br><a href={`/csms/${m.number}/`}>CSMS #{m.number}: {m.subject}</a></li>)}</ul>
+  : <p>No CSMS message announcing Phase {p.n} was found.{p.n === 3 && <> CBP notified eligible plaintiffs through their counsel; the details here come from CBP's declarations filed in <a href={classAction.page}>Freestyle World v. United States</a>.</>}</p>}
+<p class="sub">Source: <Src href={p.source.url}>{p.source.label}</Src></p>
+<h2>Other phases</h2>
+<p>{phases.filter((o) => o.id !== p.id).map((o) => <><a href={o.page}>{o.name}</a> ({o.status.toLowerCase()}) · </>)}<a href="/cape/">All phases</a> · <a href="/route-finder/">Route finder</a> · <a href="/ach-holds/">ACH holds</a></p>
+<Schedule keys={['csms', 'figures']} />
+</Layout>

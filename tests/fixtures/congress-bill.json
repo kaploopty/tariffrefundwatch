@@ -1,0 +1,13 @@
+{
+ "bill": {
+  "congress": 119,
+  "number": "NUMBER",
+  "type": "TYPE",
+  "originChamber": "Senate",
+  "introducedDate": "2026-02-24",
+  "title": "Tariff Refund Act of 2026",
+  "latestAction": { "actionDate": "ACTIONDATE", "text": "ACTIONTEXT" },
+  "updateDate": "2026-12-10T08:12:44Z"
+ },
+ "request": { "billNumber": "NUMBER", "billType": "TYPE", "congress": "119", "contentType": "application/json", "format": "json" }
+}

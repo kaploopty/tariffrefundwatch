@@ -1,0 +1,28 @@
+{
+  "name": "tariffrefundwatch",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "scripts": {
+    "og": "node scripts/og.mjs",
+    "build": "node scripts/og.mjs && astro build && node scripts/check-site.mjs",
+    "build:fast": "astro build",
+    "check": "node scripts/check-site.mjs",
+    "test": "node --test \"tests/*.test.mjs\"",
+    "dev": "astro dev"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.3.1",
+    "@resvg/resvg-js": "^2.6.2",
+    "astro": "^7.5.1",
+    "satori": "^0.64.3"
+  },
+  "devDependencies": {
+    "pdfjs-dist": "^6.5.438",
+    "wrangler": "^4.173.1"
+  }
+}

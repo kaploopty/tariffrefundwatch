@@ -1,0 +1,26 @@
+---
+// Embeddable status panel (about 420 x 330): headline figures, the next court date, the latest change, a link back.
+// Not indexed; other sites show it in an iframe (see /embed/).
+import Layout from '../layouts/Layout.astro';
+import { T, SITE, NAME } from '../lib/site.js';
+import { latestFigures as f, cases, TODAY } from '../lib/data.js';
+import { usd, num, dShort, clip } from '../lib/format.js';
+import { log, changeUrl } from '../lib/changes.js';
+import { abs } from '../lib/site.js';
+
+const upcoming = cases.filter((c) => c.next && c.next.date >= TODAY).sort((a, b) => (a.next.date < b.next.date ? -1 : 1))[0];
+const latest = log[0];
+---
+<Layout title={T('Tariff refund status widget')} description="Embeddable panel with the headline tariff refund figures, the next court date and the latest change." path="/widget/" noindex bare>
+<div style="padding:12px 0;font-size:14px;line-height:1.4">
+<h1 style="font-size:1rem;margin:0 0 8px">US tariff refund status</h1>
+{f && <>
+<p class="big" style="margin:0">{usd(f.refundedUsd)}</p>
+<p class="sub" style="margin:0 0 8px">refunded by CBP, duties plus interest, as of {dShort(f.asOf)}</p>
+<p style="margin:0 0 8px"><strong>{num(f.capeDeclarations)}</strong> CAPE declarations filed{f.achHoldCount != null && <> · <strong>{num(f.achHoldCount)}</strong> refunds on hold for missing bank details</>}</p>
+</>}
+<p style="margin:0 0 8px"><span class="sub">Next court date</span><br>{upcoming ? <><strong>{dShort(upcoming.next.date)}</strong> · {upcoming.short || upcoming.crumb}: {clip(upcoming.next.text, 80)}</> : 'None scheduled in the tracked cases.'}</p>
+{latest && <p style="margin:0 0 10px"><span class="sub">Latest change · {dShort(latest.date)}</span><br><a href={changeUrl(latest)} target="_blank" rel="noopener">{clip(latest.title, 90)}</a></p>}
+<p class="sub" style="margin:0"><a href={SITE + '/'} target="_blank" rel="noopener">Full status at {NAME}</a> · <a href={abs('/data/')} target="_blank" rel="noopener">CC BY 4.0</a></p>
+</div>
+</Layout>

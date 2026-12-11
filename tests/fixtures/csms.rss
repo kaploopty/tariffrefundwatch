@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>U.S. Customs and Border Protection updates (100 bulletins)</title>
+    <link>https://content.govdelivery.com/accounts/USDHSCBP/widgets/USDHSCBP_WIDGET_2</link>
+    <language>en-us</language>
+    <item>
+      <pubDate>Thu, 10 Dec 2026 16:05:22 -0500</pubDate>
+      <title>CSMS # 70711234 - UPDATE – Consolidated Administration and Processing of Entries (CAPE) for IEEPA Refunds – Test Fixture Message</title>
+      <guid isPermaLink="false">70711234</guid>
+      <link>https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4370001</link>
+      <description><![CDATA[
+<style type="text/css"> .abe-section-table { width: 100%; } </style>
+<table class="gd_tbl_wrap" width="100%"><tbody><tr><td bgcolor="#EEEEEE">
+<table id="flexible-abe-main-table"><tbody><tr><td>&nbsp;</td><td>
+<div class="abe-section-block" data-block-type="FancyBlockSection"><table class="abe-section-table"><tbody><tr class="abe-section-row"><td valign="top">
+<div class="abe-column-block"><div class="abe-column-block-padding"><table><tbody><tr><td>
+<img class="govd_template_image" src="https://content.govdelivery.com/attachments/fancy_images/USDHSCBP/logo.png" alt="CBP" width="600" height="260" />
+</td></tr></tbody></table></div></div></td></tr></tbody></table></div>
+<div class="abe-section-block" data-block-type="FancyBlockSection"><table class="abe-section-table"><tbody><tr class="abe-section-row"><td>
+<div class="abe-column-block"><div class="abe-column-block-padding"><table><tbody><tr><td>
+<h1><font size="5">Cargo Systems Messaging Service</font></h1>
+<div class="govd_hr"><div class="govd_hr_inner"><hr /></div></div>
+<h2>CSMS # 70711234 - UPDATE – Consolidated Administration and Processing of Entries (CAPE) for IEEPA Refunds – Test Fixture Message</h2>
+<div class="govd_hr"><div class="govd_hr_inner"><hr /></div></div>
+<p>This is a test fixture standing in for a CBP message about CAPE declarations for IEEPA refunds &amp; interest.</p>
+<p>Filers should review the <a href="https://www.cbp.gov/trade/programs-administration/trade-remedies/ieepa-duty-refunds" target="_blank" rel="noopener">IEEPA Duty Refunds page</a>.</p>
+<ul><li>First fixture bullet about entries flagged for reconciliation</li><li>Second fixture bullet about ACH refunds</li></ul>
+<p>Questions: <a href="mailto:example@cbp.dhs.gov" target="_blank" rel="noopener">example@cbp.dhs.gov</a>.</p>
+</td></tr></tbody></table></div></div></td></tr></tbody></table></div>
+</td><td>&nbsp;</td></tr></tbody></table></td></tr></tbody></table>
+]]></description>
+    </item>
+    <item>
+      <pubDate>Wed, 09 Dec 2026 09:14:02 -0500</pubDate>
+      <title>CSMS # 70700001 - Harmonized System Update (HSU) 2699</title>
+      <guid isPermaLink="false">70700001</guid>
+      <link>https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4360001</link>
+      <description><![CDATA[<table><tbody><tr><td><h1>Cargo Systems Messaging Service</h1><h2>CSMS # 70700001 - Harmonized System Update (HSU) 2699</h2><p>Test fixture: a tariff schedule maintenance message that has nothing to do with the site.</p></td></tr></tbody></table>]]></description>
+    </item>
+    <item>
+      <pubDate>Fri, 09 Oct 2026 12:18:40 -0400</pubDate>
+      <title>CSMS # 70162211 - ACE Portal: Addition of Verification Step for ACH Refund Changes – Coming October 10</title>
+      <guid isPermaLink="false">70162211</guid>
+      <link>https://content.govdelivery.com/accounts/USDHSCBP/bulletins/42e9723</link>
+      <description><![CDATA[<table><tbody><tr><td><h1>Cargo Systems Messaging Service</h1><div class="govd_hr"><hr /></div><h2>CSMS # 70162211 - ACE Portal: Addition of Verification Step for ACH Refund Changes – Coming October 10</h2><div class="govd_hr"><hr /></div><p>Test fixture: full text of the message as CBP sent it, first paragraph, long enough to replace the hand-written summary.</p><p>Test fixture: second paragraph.</p></td></tr></tbody></table>]]></description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,47 @@
+---
+// Interest on refunds: CBP's quarterly rates and the estimate per $1,000 for each entry month.
+import Layout from '../../layouts/Layout.astro';
+import Updated from '../../components/Updated.astro';
+import Schedule from '../../components/Schedule.astro';
+import Src from '../../components/Src.astro';
+import { T, abs } from '../../lib/site.js';
+import { TODAY, csmsByNumber } from '../../lib/data.js';
+import { dShort, usd2 } from '../../lib/format.js';
+import { ratesNewestFirst, interestUpdated, pendingRate, entryMonths, monthFacts } from '../../lib/families/core.js';
+
+const updated = interestUpdated();
+const pending = pendingRate();
+const months = entryMonths.map(monthFacts);
+const years = ratesNewestFirst.map((r) => r.from.slice(0, 4)).sort();
+const reportsMsg = csmsByNumber['68536553']; // the CBP message that describes ACE report ES-022
+const description = `Interest on IEEPA tariff refunds: CBP's quarterly overpayment rates from ${years[0]} to ${years[years.length - 1]}, how interest runs from deposit to reliquidation, and accrued interest per $1,000 by entry month.`;
+const jsonld = [{
+  '@context': 'https://schema.org', '@type': 'Dataset', name: 'CBP quarterly interest rates for refunds of customs duties', url: abs('/interest/'), description,
+  license: 'https://creativecommons.org/licenses/by/4.0/', dateModified: updated, isAccessibleForFree: true,
+  temporalCoverage: `${ratesNewestFirst[ratesNewestFirst.length - 1].from}/${ratesNewestFirst[0].to}`,
+  variableMeasured: ['Overpayment rate, corporations', 'Overpayment rate, non-corporate', 'Underpayment rate'],
+}];
+---
+<Layout title={T('Interest on tariff refunds: CBP rates by quarter and how it is calculated')} description={description} path="/interest/" updated={updated} crumbs={[{ label: 'Interest' }]} jsonld={jsonld}>
+<h1>Interest on tariff refunds</h1>
+<Updated date={updated} />
+<p class="lede">IEEPA refunds are paid with interest under 19 U.S.C. 1505(c). CBP uses the IRS overpayment rates, which it publishes each quarter in the Federal Register.</p>
+<h2>Rates by quarter</h2>
+<div class="scroll"><table><thead><tr><th>Quarter</th><th class="num">Overpayments, corporations</th><th class="num">Overpayments, non-corporate</th><th class="num">Underpayments</th><th>Federal Register</th></tr></thead><tbody>
+{ratesNewestFirst.map((r) => <tr><td class="when">{dShort(r.from)} to {dShort(r.to)}</td><td class="num">{r.overpaymentCorpPct}%</td><td class="num">{r.overpaymentNonCorpPct}%</td><td class="num">{r.underpaymentPct != null && `${r.underpaymentPct}%`}</td><td>{r.url ? <Src href={r.url}>{r.citation}</Src> : r.citation}</td></tr>)}
+</tbody></table></div>
+{pending && <p class="note">Quarter starting {dShort(pending.quarterFrom)}: the IRS has announced {pending.corpPct}% (corporations) and {pending.nonCorpPct}% (non-corporate) for overpayments (<Src href={pending.url}>IRS</Src>). CBP's Federal Register notice for that quarter had not been published when this was last checked, so it is not used in the estimates here.</p>}
+<h2>How interest on a refund works</h2>
+<ul>
+<li>Interest runs from the date the duty was deposited to the date the entry is liquidated or reliquidated, not to the date the payment arrives.</li>
+<li>It is paid together with the refund, not separately. ACE report ES-022 shows the split between principal and interest{reportsMsg && <> (<a href={`/csms/${reportsMsg.number}/`}>CSMS #{reportsMsg.number}</a>)</>}.</li>
+<li>The rate is the overpayment rate for each quarter the money was held: the corporate rate for corporations, the non-corporate rate otherwise.</li>
+</ul>
+<p class="sub">Estimates on this site assume daily compounding, as the tax code provides for these rates; CBP's own calculation controls.</p>
+<h2>Interest accrued per $1,000, by entry month</h2>
+<div class="scroll"><table><thead><tr><th>Duty deposited mid-month</th><th class="num">Days to {dShort(TODAY)}</th><th class="num">Corporation</th><th class="num">Non-corporate</th></tr></thead><tbody>
+{months.map((m) => <tr><td><a href={`/entry-month/${m.ym}/`}>{m.name}</a></td><td class="num">{m.days}</td><td class="num">{usd2(m.corp)}</td><td class="num">{usd2(m.nonCorp)}</td></tr>)}
+</tbody></table></div>
+<p>For your own dates and amount, use the <a href="/route-finder/">route finder</a>.</p>
+<Schedule keys={['fr']} />
+</Layout>

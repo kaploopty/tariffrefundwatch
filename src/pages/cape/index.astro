@@ -1,0 +1,31 @@
+---
+// The CAPE phases side by side.
+import Layout from '../../layouts/Layout.astro';
+import Updated from '../../components/Updated.astro';
+import Schedule from '../../components/Schedule.astro';
+import { T, abs } from '../../lib/site.js';
+import { latestFigures as f, trackById } from '../../lib/data.js';
+import { dShort, num, usd } from '../../lib/format.js';
+import { phases, capeUpdated } from '../../lib/families/core.js';
+
+const updated = capeUpdated();
+const join = (a) => (a.length > 1 ? `${a.slice(0, -1).join(', ')} and ${a[a.length - 1]}` : a.join(''));
+const numbers = join(phases.map((p) => p.n));
+const description = `IEEPA refund phases explained: ${join(phases.map((p, i) => (i === 0 ? `${p.name} (${p.startLabel.toLowerCase()} ${dShort(p.started)})` : `Phase ${p.n} (${dShort(p.started)})`)))}, who each covers and current counts.`;
+const classAction = trackById['class-action-freestyle-world'];
+const jsonld = [{
+  '@context': 'https://schema.org', '@type': 'ItemList', name: `CAPE Phase ${numbers}`, numberOfItems: phases.length,
+  itemListElement: phases.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: p.name, url: abs(p.page) })),
+}];
+---
+<Layout title={T(`IEEPA refund phases: CAPE Phase ${numbers} dates and who qualifies`)} description={description} path="/cape/" updated={updated} crumbs={[{ label: 'CAPE phases' }]} jsonld={jsonld}>
+<h1>IEEPA refund phases: CAPE Phase {numbers}</h1>
+<Updated date={updated} />
+<p class="lede">CAPE (Consolidated Administration and Processing of Entries) is the tool in CBP's ACE system that processes IEEPA duty refunds. It has opened in phases.</p>
+<div class="scroll"><table><thead><tr><th>Phase</th><th>Opened</th><th>Status</th><th>Covers</th></tr></thead><tbody>
+{phases.map((p) => <tr><td><a href={p.page}>{p.name}</a></td><td class="when">{dShort(p.started)}</td><td>{p.status}</td><td>{p.covers[1] ?? p.covers[0]}</td></tr>)}
+</tbody></table></div>
+<p>As of {dShort(f.asOf)}, CBP reported {num(f.capeDeclarations)} declarations submitted and {usd(f.refundedUsd)} refunded across all phases. <a href="/status/">All figures</a>.</p>
+<p>Not sure which phase applies? Use the <a href="/route-finder/">route finder</a> or look up your <a href="/entry-month/">entry month</a>. Entries liquidated more than 80 days ago with no court order are outside CAPE for now; see the <a href={classAction.page}>class action</a>.</p>
+<Schedule keys={['csms', 'figures']} />
+</Layout>

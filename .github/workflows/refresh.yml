@@ -1,0 +1,192 @@
+# Keeps the site fresh without anyone touching it: fetches the public sources on a schedule, commits
+# data/ only when something changed, then builds and deploys to Cloudflare Pages.
+# The schedule times below are what visitors are told in src/lib/schedule.js: keep the two in step.
+name: Refresh data and deploy
+
+on:
+  schedule:
+    # All times are US Eastern (GitHub follows daylight saving time for the named zone).
+    # CBP messages (CSMS): hourly 8 AM to 11 PM on weekdays, noon on weekends
+    - cron: '7 8-23 * * 1-5'
+      timezone: 'America/New_York'
+    - cron: '7 12 * * 6,0'
+      timezone: 'America/New_York'
+    # Court dockets and CBP figures: 9:22 AM, 1:22 PM, 5:22 PM, 9:22 PM on weekdays, 12:22 PM on weekends
+    - cron: '22 9,13,17,21 * * 1-5'
+      timezone: 'America/New_York'
+    - cron: '22 12 * * 6,0'
+      timezone: 'America/New_York'
+    # New suits, company-docket rotation and the daily heartbeat: 2:37 AM every day
+    - cron: '37 2 * * *'
+      timezone: 'America/New_York'
+    # Federal Register: 9:35 AM, 11:35 AM, 4:35 PM on weekdays
+    - cron: '35 9,11,16 * * 1-5'
+      timezone: 'America/New_York'
+    # SEC EDGAR full-text search: 6:10 AM, Tuesday to Saturday
+    - cron: '10 6 * * 2-6'
+      timezone: 'America/New_York'
+    # Congress.gov: 10:45 AM every day
+    - cron: '45 10 * * *'
+      timezone: 'America/New_York'
+    # Email digest: 6:30 PM on weekdays
+    - cron: '30 18 * * 1-5'
+      timezone: 'America/New_York'
+  workflow_dispatch:
+    inputs:
+      job:
+        description: 'What to run ("all" runs every fetcher; "build-only" just builds and deploys)'
+        type: choice
+        default: all
+        options: [all, csms, dockets, suits, fr, sec, congress, digest, build-only]
+  push:
+    # a change to the site itself (pages, settings, scripts) is built and deployed; data commits are not pushes by a person
+    branches: [main]
+    paths-ignore: ['data/**', '**.md', 'LICENSE', 'tests/**']
+
+permissions:
+  contents: write
+
+# One run at a time. A run in progress is never cancelled; the next one waits for it.
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      COURTLISTENER_TOKEN: ${{ secrets.COURTLISTENER_TOKEN }}
+      CONGRESS_API_KEY: ${{ secrets.CONGRESS_API_KEY }}
+      BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Pick the job for this run
+        id: pick
+        env:
+          EVENT: ${{ github.event_name }}
+          SCHEDULE: ${{ github.event.schedule }}
+          INPUT_JOB: ${{ inputs.job }}
+        run: |
+          case "$EVENT" in
+            workflow_dispatch) job="${INPUT_JOB:-all}" ;;
+            push) job=build-only ;;
+            *)
+              case "$SCHEDULE" in
+                '7 8-23 * * 1-5'|'7 12 * * 6,0') job=csms ;;
+                '22 9,13,17,21 * * 1-5'|'22 12 * * 6,0') job=dockets ;;
+                '37 2 * * *') job=suits ;;
+                '35 9,11,16 * * 1-5') job=fr ;;
+                '10 6 * * 2-6') job=sec ;;
+                '45 10 * * *') job=congress ;;
+                '30 18 * * 1-5') job=digest ;;
+                *) echo "::error::no job is mapped to the schedule '$SCHEDULE'"; exit 1 ;;
+              esac ;;
+          esac
+          echo "job=$job" >> "$GITHUB_OUTPUT"
+          echo "Running: $job"
+
+      - name: Fetch
+        id: fetch
+        if: steps.pick.outputs.job != 'build-only'
+        env:
+          JOB: ${{ steps.pick.outputs.job }}
+        run: |
+          script_for() {
+            case "$1" in
+              csms) echo fetch-csms ;; dockets) echo fetch-dockets ;; suits) echo fetch-suits ;; fr) echo fetch-fr ;;
+              sec) echo fetch-edgar ;; congress) echo fetch-congress ;; digest) echo digest ;;
+            esac
+          }
+          if [ "$JOB" = all ]; then jobs="csms dockets suits fr sec congress"; else jobs="$JOB"; fi
+          status=0
+          for j in $jobs; do
+            echo "::group::$j"
+            node "scripts/$(script_for "$j").mjs" || status=1
+            echo "::endgroup::"
+          done
+          exit $status
+
+      - name: Test (manual runs only)
+        id: test
+        if: github.event_name == 'workflow_dispatch'
+        run: npm test
+
+      # A fetcher writes its data only after everything it fetched was read and checked, so whatever changed
+      # in data/ is good even when another fetcher (or a later step of the same one) failed.
+      - name: Commit data if it changed
+        id: commit
+        if: ${{ !cancelled() && steps.pick.outcome == 'success' }}
+        env:
+          JOB: ${{ steps.pick.outputs.job }}
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "Nothing changed in data/."
+            exit 0
+          fi
+          new=$(git diff --cached -U0 -- data/changes.json | grep -c '^+  "id":' || true)
+          files=$(git diff --cached --name-only | sed 's#^data/##' | tr '\n' ' ')
+          git commit -q -m "data($JOB): $new new record(s)" -m "Files: $files"
+          git pull -q --rebase origin "$BRANCH"
+          git push -q origin "HEAD:$BRANCH"
+          echo "Committed: $new new record(s); files: $files"
+
+      - name: Should this run deploy?
+        id: guard
+        if: ${{ !cancelled() && steps.pick.outcome == 'success' && steps.test.outcome != 'failure' }}
+        env:
+          JOB: ${{ steps.pick.outputs.job }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
+            echo "::warning::CLOUDFLARE_API_TOKEN is not set: nothing is deployed. Add the repository secrets (see README)."
+            echo "deploy=false" >> "$GITHUB_OUTPUT"
+          elif [ "$JOB" = build-only ]; then
+            node scripts/deploy-guard.mjs --force
+          else
+            node scripts/deploy-guard.mjs
+          fi
+
+      - name: Build (Open Graph images, pages, site check)
+        if: ${{ !cancelled() && steps.guard.outputs.deploy == 'true' }}
+        run: |
+          npm run build
+          node scripts/indexnow.mjs --write-key
+
+      - name: Deploy to Cloudflare Pages
+        id: deploy
+        if: ${{ !cancelled() && steps.guard.outputs.deploy == 'true' }}
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          npx wrangler pages deploy dist --project-name=tariffrefundwatch --branch=main
+          node scripts/deploy-guard.mjs --done
+
+      - name: Tell search engines which pages changed (IndexNow)
+        if: ${{ !cancelled() && steps.deploy.outcome == 'success' }}
+        run: node scripts/indexnow.mjs
+
+      - name: Commit state
+        if: ${{ !cancelled() && steps.pick.outcome == 'success' }}
+        env:
+          JOB: ${{ steps.pick.outputs.job }}
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          git add data/state.json 2>/dev/null || true
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -q -m "state($JOB): after deploy"
+          git pull -q --rebase origin "$BRANCH"
+          git push -q origin "HEAD:$BRANCH"

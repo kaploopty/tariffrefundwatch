@@ -1,0 +1,60 @@
+{
+ "next": "https://www.courtlistener.com/api/rest/v4/docket-entries/?cursor=cD0yMDI2LTEyLTAx&docket=72304044&order_by=-date_filed",
+ "previous": null,
+ "results": [
+  {
+   "resource_uri": "https://www.courtlistener.com/api/rest/v4/docket-entries/451000081/",
+   "id": 451000081,
+   "docket": "https://www.courtlistener.com/api/rest/v4/dockets/72304044/",
+   "date_created": "2026-12-11T15:02:11.120000-08:00",
+   "date_modified": "2026-12-11T15:02:11.120000-08:00",
+   "date_filed": "2026-12-11",
+   "time_filed": null,
+   "entry_number": 81,
+   "recap_sequence_number": "2026-12-11.002",
+   "pacer_sequence_number": 310,
+   "description": "ORDER (fixture): the parties shall file a joint status report on or before January 8, 2027. (test fixture text, not a real entry)",
+   "recap_documents": [
+    { "id": 990000081, "document_number": "81", "attachment_number": null, "document_type": 1, "description": "", "is_available": false, "filepath_local": null, "filepath_ia": "", "absolute_url": "/docket/72304044/81/freestyle-world-inc-v-united-states-of-america/", "page_count": null, "pacer_doc_id": "0310000081" }
+   ],
+   "tags": []
+  },
+  {
+   "resource_uri": "https://www.courtlistener.com/api/rest/v4/docket-entries/451000080/",
+   "id": 451000080,
+   "docket": "https://www.courtlistener.com/api/rest/v4/dockets/72304044/",
+   "date_filed": "2026-12-11",
+   "entry_number": 80,
+   "recap_sequence_number": "2026-12-11.001",
+   "description": "Declaration of Brandon Lord Responding to December 4, 2026 Court Order (fixture; CAPE progress report).",
+   "recap_documents": [
+    { "id": 990000080, "document_number": "80", "attachment_number": null, "document_type": 1, "description": "Declaration", "is_available": true, "filepath_local": "recap/gov.uscourts.cit.19175/gov.uscourts.cit.19175.80.0.pdf", "filepath_ia": "", "absolute_url": "/docket/72304044/80/freestyle-world-inc-v-united-states-of-america/", "page_count": 4, "pacer_doc_id": "0310000080" },
+    { "id": 990000180, "document_number": "80", "attachment_number": 1, "document_type": 4, "description": "Exhibit A", "is_available": true, "filepath_local": "recap/gov.uscourts.cit.19175/gov.uscourts.cit.19175.80.1.pdf" }
+   ],
+   "tags": []
+  },
+  {
+   "id": 451000079,
+   "date_filed": "2026-12-10",
+   "entry_number": 79,
+   "description": "ORDER: closed conference set (already stored).",
+   "recap_documents": [
+    { "id": 990000079, "document_number": "79", "attachment_number": null, "document_type": 1, "is_available": true, "filepath_local": "recap/gov.uscourts.cit.19175/gov.uscourts.cit.19175.79.0.pdf" }
+   ]
+  },
+  {
+   "id": 451000078,
+   "date_filed": "2026-12-09",
+   "entry_number": 78,
+   "description": "Older entry that is not in the seeded list and must not be added on the first run.",
+   "recap_documents": []
+  },
+  {
+   "id": 451000070,
+   "date_filed": null,
+   "entry_number": null,
+   "description": "",
+   "recap_documents": []
+  }
+ ]
+}
