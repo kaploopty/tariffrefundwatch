@@ -160,6 +160,7 @@ jobs:
           fi
 
       - name: Build (Open Graph images, pages, site check)
+        id: build
         if: ${{ !cancelled() && steps.guard.outputs.deploy == 'true' }}
         run: |
           npm run build
@@ -167,11 +168,18 @@ jobs:
 
       - name: Deploy to Cloudflare Pages
         id: deploy
-        if: ${{ !cancelled() && steps.guard.outputs.deploy == 'true' }}
+        if: ${{ !cancelled() && steps.guard.outputs.deploy == 'true' && steps.build.outcome == 'success' }}
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
+          # a pasted secret can carry spaces or a line break; the account ID is 32 hexadecimal characters
+          CLOUDFLARE_ACCOUNT_ID="$(printf '%s' "$CLOUDFLARE_ACCOUNT_ID" | tr -d '[:space:]')"
+          export CLOUDFLARE_ACCOUNT_ID
+          if ! printf '%s' "$CLOUDFLARE_ACCOUNT_ID" | grep -Eq '^[0-9a-fA-F]{32}$'; then
+            echo "::error::The CLOUDFLARE_ACCOUNT_ID secret is not an account ID (it has ${#CLOUDFLARE_ACCOUNT_ID} characters; expected 32 letters a-f and digits). Copy the Account ID from Cloudflare > Workers & Pages and save the secret again."
+            exit 1
+          fi
           # create the Direct Upload project on the first deploy, so it need not be made by hand in the dashboard
           if ! npx wrangler pages project list 2>/dev/null | grep -qw tariffrefundwatch; then
             npx wrangler pages project create tariffrefundwatch --production-branch=main

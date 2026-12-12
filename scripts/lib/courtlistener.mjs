@@ -95,10 +95,17 @@ export function pickNew(fetched, stored, seenIds) {
   const texts = new Set(stored.map((e) => `${e.date}|${e.text}`));
   const newest = stored.map((e) => e.date).filter(Boolean).sort().pop() || '';
   const maxNo = Math.max(0, ...stored.filter((e) => e.date === newest && e.number != null).map((e) => e.number));
+  // first visit: a hand-entered entry without an ECF number on the newest date stands for one fetched entry on
+  // that date (its text is worded differently), so that many of the lowest-numbered ones there are not added again
+  const handOnNewest = stored.filter((e) => e.date === newest && e.number == null).length;
+  const covered = new Set(seenIds ? [] : fetched
+    .filter((e) => e.date === newest && e.number != null && e.number > maxNo)
+    .sort((a, b) => a.number - b.number).slice(0, handOnNewest).map((e) => e.id));
   return fetched.filter((e) => {
     if (e.number != null && numbers.has(e.number)) return false;
     if (texts.has(`${e.date}|${e.text}`)) return false;
     if (seenIds) return !seenIds.includes(String(e.id));
+    if (covered.has(e.id)) return false;
     return e.date > newest || (e.date === newest && e.number != null && e.number > maxNo);
   });
 }

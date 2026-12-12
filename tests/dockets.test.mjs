@@ -189,6 +189,15 @@ test('pickNew: first visit takes only entries after the newest stored one; later
   assert.deepEqual(pickNew(fetched, stored, ['5', '4', '3', '2']).map((e) => e.id), []);
 });
 
+test('pickNew: on the first visit a hand-entered entry without a number is not added again from the docket', () => {
+  const stored = [{ date: '2026-08-11', number: null, text: 'Order entered on 8/11/2026 (hand-written summary)' }, { date: '2026-06-04', number: 99, text: 'm' }];
+  const fetched = [{ id: 9, date: '2026-08-12', number: 111, text: 'Transcript' }, { id: 8, date: '2026-08-11', number: 110, text: 'Order entered on 8/11/2026: ORDERED that ...' }];
+  assert.deepEqual(pickNew(fetched, stored, null).map((e) => e.id), [9]);
+  const two = [...fetched, { id: 7, date: '2026-08-11', number: 112, text: 'a second filing that day' }];
+  assert.deepEqual(pickNew(two, stored, null).map((e) => e.id), [9, 7], 'only as many as there are hand-entered entries that day');
+  assert.deepEqual(pickNew(fetched, stored, ['9']).map((e) => e.id), [8], 'later visits go by seen ids as before');
+});
+
 test('slip opinions: table parsing and matching to tracked cases', () => {
   const ops = parseSlipOpinions(fixture('slip-opinions.html'), 'https://www.cit.uscourts.gov/content/slip-opinions-2026');
   assert.equal(ops.length, 4);
