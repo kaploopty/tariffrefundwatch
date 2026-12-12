@@ -1,0 +1,43 @@
+# Run by hand once the domain is registered: attaches it to the Cloudflare Pages project and prints
+# its status. Uses the same CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID secrets as the deploy.
+name: Attach custom domain
+
+on:
+  workflow_dispatch:
+    inputs:
+      domain:
+        description: 'Domain to attach (for example tariffrefundwatch.com)'
+        required: true
+        default: 'tariffrefundwatch.com'
+
+permissions:
+  contents: read
+
+jobs:
+  attach:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Attach and show status
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          DOMAIN: ${{ inputs.domain }}
+        run: |
+          set -euo pipefail
+          ACCOUNT="$(printf '%s' "$CLOUDFLARE_ACCOUNT_ID" | tr -d '[:space:]')"
+          if ! printf '%s' "$DOMAIN" | grep -Eq '^[a-z0-9-]+(\.[a-z0-9-]+)+$'; then
+            echo "::error::'$DOMAIN' is not a plain domain name"; exit 1
+          fi
+          API="https://api.cloudflare.com/client/v4/accounts/$ACCOUNT/pages/projects/tariffrefundwatch/domains"
+          AUTH="Authorization: Bearer $CLOUDFLARE_API_TOKEN"
+          existing="$(curl -sS -H "$AUTH" "$API/$DOMAIN")"
+          if [ "$(printf '%s' "$existing" | jq -r '.success')" != "true" ]; then
+            echo "Adding $DOMAIN to the Pages project"
+            added="$(curl -sS -X POST -H "$AUTH" -H 'Content-Type: application/json' \
+              --data "$(jq -nc --arg n "$DOMAIN" '{name: $n}')" "$API")"
+            printf '%s' "$added" | jq '{success, errors, result: (.result | {name, status, verification_data, validation_data})}'
+            [ "$(printf '%s' "$added" | jq -r '.success')" = "true" ] || exit 1
+            sleep 20
+          fi
+          # status: active means it serves the site; pending means Cloudflare is still checking DNS
+          curl -sS -H "$AUTH" "$API/$DOMAIN" | jq '{success, errors, result: (.result | {name, status, verification_data, validation_data})}'
