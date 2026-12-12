@@ -376,7 +376,22 @@
     "label": "ACH refunds"
    }
   ],
-  "body": "From October 10, 2026 adding or editing ACH refund information in an importer sub-account of the ACE Portal requires a security token sent by email (SMS copy optional). Other authorized users on the sub-account can opt in to email or text alerts after any ACH refund change.\n\nFollows the September addition of SMS login authentication. Guide 'ACE Portal: ACH Bank Information for Electronic Refunds' will be updated. Contact: ACE.Support@cbp.dhs.gov.",
-  "bodyIsSummary": true
+  "body": "Beginning October 10, 2026, U.S. Customs and Border Protection (CBP) will require email or short message service (SMS) verification for Automated Clearinghouse (ACH) refund information changes made in the Automated Commercial Environment Secure Data Portal (ACE Portal). Following this update, authorized ACE Portal users will receive a security token via email, with the option to also receive it via SMS message, when attempting to add or modify ACH refund information within an ACE Portal importer sub-account. Security token verification will be required to successfully complete the ACH information change. In addition, other authorized users under the applicable importer sub-account will have the option to enable notifications and receive email or SMS message alerts following any ACH refund information changes.\n\nFollowing last month’s addition of SMS as an ACE Portal login authentication method, this additional verification step enhances ACE Portal security while maximizing flexibility for users. Detailed instructions on how to manage ACH refund information and associated email and SMS information for verification in the ACE Portal will be included in an upcoming update to the ACE Portal: ACH Bank Information for Electronic Refunds training guide.\n\nFor other ACE Portal assistance, contact ACE.Support@cbp.dhs.gov.",
+  "bodyIsSummary": false
+ },
+ {
+  "number": "70297853",
+  "subject": "ACE Portal Update: New Financial Transactions Tab Coming Soon",
+  "date": "2026-10-27",
+  "sent": "10/27/2026 01:24 PM EDT",
+  "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/430a8fd",
+  "topics": [
+   {
+    "href": "/ach-holds/",
+    "label": "ACH refunds"
+   }
+  ],
+  "body": "On October 29, 2026, U.S. Customs and Border Protection (CBP) will make the following updates to the Automated Commercial Environment Secure Data Portal’s (ACE Portal) Importer sub-account:\n\n- CBP will convert the existing “ACH Refund Authorization” tab to become a sub-tab under a new “Financial Transactions” header tab, consolidating the ACE Portal’s current and future financial transaction sub-tabs under a single header tab. The new ACH refund authorization sub-tab will function the same as the existing ACH refund authorization tab, enabling trade users to manage ACH refund information directly from their ACE Portal account.\n- CBP will remove the “Get Info/Refresh” button, which users must currently select to retrieve current ACH refund data stored by CBP. Beginning on October 29, the ACE Portal will automatically retrieve the current ACH refund data that is available in the system.\n\nFor more information, review CBP’s electronic refund enrollment overview guide.",
+  "bodyIsSummary": false
  }
 ]
