@@ -8,10 +8,10 @@
   "docketNumber": "1:26-cv-01088",
   "filed": "2026-02-19",
   "judge": "Richard K. Eaton",
-  "lastActivity": "2026-12-10",
+  "lastActivity": "2026-12-14",
   "url": "https://www.courtlistener.com/docket/72304044/freestyle-world-inc-v-united-states-of-america/",
   "urlLabel": "CourtListener / RECAP",
-  "updated": "2026-12-10",
+  "updated": "2026-12-14",
   "courtlistenerId": 72304044,
   "chip": {
    "label": "Awaiting decision",
@@ -25,6 +25,12 @@
   },
   "fullDocketOnCl": true,
   "entries": [
+   {
+    "date": "2026-12-14",
+    "number": 80,
+    "text": "Response to Court's Request/Order Proposal for Communicating Case Status to the Court (Responding to November 9, 2026 Court Order). Filed by Daniel Morris Hutchinson of Lieff, Cabraser, Heimann & Bernstein, LLP on behalf of Freestyle World, Inc. (Hutchinson, Daniel) (Entered: 12/14/2026)",
+    "url": "https://storage.courtlistener.com/recap/gov.uscourts.cit.19175/gov.uscourts.cit.19175.80.0.pdf"
+   },
    {
     "date": "2026-12-10",
     "number": 79,
