@@ -8,10 +8,10 @@
   "docketNumber": "1:26-cv-01088",
   "filed": "2026-02-19",
   "judge": "Richard K. Eaton",
-  "lastActivity": "2026-12-14",
+  "lastActivity": "2026-12-16",
   "url": "https://www.courtlistener.com/docket/72304044/freestyle-world-inc-v-united-states-of-america/",
   "urlLabel": "CourtListener / RECAP",
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "courtlistenerId": 72304044,
   "chip": {
    "label": "Awaiting decision",
@@ -25,6 +25,12 @@
   },
   "fullDocketOnCl": true,
   "entries": [
+   {
+    "date": "2026-12-16",
+    "number": 81,
+    "text": "Oral Argument held on 12/16/2026 at 2:00 PM in Courtroom 1. . (LHU) (Entered: 12/16/2026)",
+    "url": "https://www.courtlistener.com/docket/72304044/freestyle-world-inc-v-united-states-of-america/#entry-81"
+   },
    {
     "date": "2026-12-14",
     "number": 80,
