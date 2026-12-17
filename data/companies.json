@@ -345,7 +345,7 @@
    "status": "price-cuts",
    "statusAsOf": "2026-12-04",
    "statusNote": "Fortune reported on 4 Dec 2026 that Costco used some refunds to lower prices on certain products and plans to invest most of the refunds in member value.",
-   "updated": "2026-12-04",
+   "updated": "2026-12-16",
    "page": true,
    "statements": [
     {
@@ -480,6 +480,12 @@
     }
    ],
    "secFilings": [
+    {
+     "date": "2026-12-16",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000185/cost-20261122.htm",
+     "note": "Mentions IEEPA refunds (found by full-text search; not summarised)."
+    },
     {
      "date": "2026-06-03",
      "form": "10-Q",

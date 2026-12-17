@@ -12,6 +12,18 @@
   "seed": false
  },
  {
+  "id": "2026-12-16-costco-10-q-sec",
+  "date": "2026-12-16",
+  "type": "sec",
+  "title": "Costco: 10-Q filed with the SEC mentions IEEPA refunds",
+  "text": "Mentions IEEPA refunds (found by full-text search; not summarised).",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000185/cost-20261122.htm",
+  "company": "costco",
+  "case": null,
+  "csms": null,
+  "seed": false
+ },
+ {
   "id": "2026-12-14-freestyle-world-v-united-states-80",
   "date": "2026-12-14",
   "type": "docket",
