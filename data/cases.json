@@ -8,10 +8,10 @@
   "docketNumber": "1:26-cv-01088",
   "filed": "2026-02-19",
   "judge": "Richard K. Eaton",
-  "lastActivity": "2026-12-16",
+  "lastActivity": "2026-12-18",
   "url": "https://www.courtlistener.com/docket/72304044/freestyle-world-inc-v-united-states-of-america/",
   "urlLabel": "CourtListener / RECAP",
-  "updated": "2026-12-16",
+  "updated": "2026-12-18",
   "courtlistenerId": 72304044,
   "chip": {
    "label": "Awaiting decision",
@@ -25,6 +25,18 @@
   },
   "fullDocketOnCl": true,
   "entries": [
+   {
+    "date": "2026-12-18",
+    "number": 83,
+    "text": "Order entered on 12/18/2026 Slip Opinion 26-156: Directing entry of class relief in the form of the order stipulated to by the parties. 1. U.S. Customs and Border Protection (CBP) shall reliquidate, without regard to IEEPA duties, \"CAPE Phase 3 entries\" that is, those that have been liquidated for more than 80 dayson which Class Members paid duties pursuant to IEEPA where: (1) CBP has not yet refunded those duties, (2) the Class Member or their broker has filed a request for refund via a CAPE declaration, (3) that request falls within one of the categories of entries eligible for refund through CAPE, and (4) CBP has accepted the CAPE declaration. The importer or the broker that filed the original entry may submit a CAPE declaration. Importers and brokers may submit more than one CAPE declaration. This Order does not include any entry that is already covered by a CAPE declaration that has been accepted for processing by CBP. 2. Within 60 days from the date of this Order, CBP shall program and test the CAPE functionality as needed to implement this order, and, within 30 days thereafter (or such additional time as the Court may order for good cause), provide notice to the Court, which will be posted on the Courts webpage for this case (https://www.cit.uscourts.gov/ieeparefund-class-action-litigation), that CAPE is ready to accept Class Members CAPE Phase3 declarations. 3. The Class definition is clarified to encompass all importers of record who paid additional duties assessed under IEEPA, excluding any entity with a separately filed action seeking to recover IEEPA duty payments.\" Accordingly, in this regard, and for the avoidance of doubt, nothing in this Order addresses issues concerning duty free de minimis treatment under 19 U.S.C. § 1321 that are otherwise before this Court. See Axle of Dearborn, Inc. v. Department of Commerce et al., No. 25-00091. SO ORDERED. (related document(s) 70, 82 ) (LHU) (Entered: 12/18/2026)",
+    "url": "https://storage.courtlistener.com/recap/gov.uscourts.cit.19175/gov.uscourts.cit.19175.83.0.pdf"
+   },
+   {
+    "date": "2026-12-18",
+    "number": 82,
+    "text": "Joint Stipulation Regarding Relief to Class Members.. (LHU). (Entered: 12/18/2026)",
+    "url": "https://storage.courtlistener.com/recap/gov.uscourts.cit.19175/gov.uscourts.cit.19175.82.0.pdf"
+   },
    {
     "date": "2026-12-16",
     "number": 81,
