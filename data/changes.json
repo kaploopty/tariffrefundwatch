@@ -1,5 +1,18 @@
 [
  {
+  "id": "2026-12-18-interest-rates-2027-01-01",
+  "date": "2026-12-18",
+  "type": "fr",
+  "title": "Customs interest rates published for the quarter starting 2027-01-01",
+  "text": "Overpayments: 7% for corporations, 8% for non-corporations. Underpayments: 8%. 91 FR 83881.",
+  "sourceUrl": "https://www.federalregister.gov/documents/2026/12/18/2026-25815/quarterly-irs-interest-rates-used-in-calculating-interest-on-overdue-accounts-and-refunds-of-customs",
+  "company": null,
+  "case": null,
+  "csms": null,
+  "seed": false,
+  "topic": "interest"
+ },
+ {
   "id": "2026-12-16-freestyle-world-v-united-states-81",
   "date": "2026-12-16",
   "type": "docket",

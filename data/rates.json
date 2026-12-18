@@ -78,5 +78,15 @@
   "url": "https://www.federalregister.gov/documents/2026/09/22/2026-19292/quarterly-irs-interest-rates-used-in-calculating-interest-on-overdue-accounts-and-refunds-of-customs",
   "citation": "91 FR 60141",
   "underpaymentPct": 7
+ },
+ {
+  "from": "2027-01-01",
+  "to": "2027-03-31",
+  "overpaymentCorpPct": 7,
+  "overpaymentNonCorpPct": 8,
+  "published": "2026-12-18",
+  "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25815/quarterly-irs-interest-rates-used-in-calculating-interest-on-overdue-accounts-and-refunds-of-customs",
+  "citation": "91 FR 83881",
+  "underpaymentPct": 8
  }
 ]
