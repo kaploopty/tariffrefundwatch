@@ -1,5 +1,17 @@
 [
  {
+  "id": "2026-12-21-csms-70729566",
+  "date": "2026-12-21",
+  "type": "csms",
+  "title": "CSMS #70729566: Additional Update to Entry-Level Validations for CAPE Declarations",
+  "text": "U.S. Customs and Border Protection (CBP) has updated the validations performed on entries included on Consolidated Administration and Processing of Entries (CAPE) declarations filed in the Automated Commercial Environment (ACE). Below is an overview of the validation changes:\n\n- New validation and associated error message:\n\n- PSC PAYMENT PROCESSING NOT COMPLETE – This error message will occur when a post-summary correction (PSC) has been submitted for an entry summary and the payment for that PSC has not yet been applied to the entry summary. Once the payment has been applied, a new CAPE declaration can be resubmitted successfully.\n\n- Removed validation and associated error message:\n\n- UNABLE TO CALCULATE DUTY-'X' DUTY COMP CODE – The validation resulting in this error message has been removed. Entries that previously triggered this error will now be accepted. IMPORTANT: Entries that previously triggered this error message should be resubmitted on a new CAPE declaration.\n\nFor technical questions about filing CAPE declarations in ACE, contact ACE.Support@cbp.dhs.gov. For all other IEEPA refund-related questions, contact IEEPARefunds@cbp.dhs.gov.\n\nRelated Message Number(s): 68396594, 68315804, 68340863, 69056483, 69127837",
+  "sourceUrl": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4373f5e",
+  "company": null,
+  "case": null,
+  "csms": "70729566",
+  "seed": false
+ },
+ {
   "id": "2026-12-18-interest-rates-2027-01-01",
   "date": "2026-12-18",
   "type": "fr",

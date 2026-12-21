@@ -393,5 +393,20 @@
   ],
   "body": "On October 29, 2026, U.S. Customs and Border Protection (CBP) will make the following updates to the Automated Commercial Environment Secure Data Portal’s (ACE Portal) Importer sub-account:\n\n- CBP will convert the existing “ACH Refund Authorization” tab to become a sub-tab under a new “Financial Transactions” header tab, consolidating the ACE Portal’s current and future financial transaction sub-tabs under a single header tab. The new ACH refund authorization sub-tab will function the same as the existing ACH refund authorization tab, enabling trade users to manage ACH refund information directly from their ACE Portal account.\n- CBP will remove the “Get Info/Refresh” button, which users must currently select to retrieve current ACH refund data stored by CBP. Beginning on October 29, the ACE Portal will automatically retrieve the current ACH refund data that is available in the system.\n\nFor more information, review CBP’s electronic refund enrollment overview guide.",
   "bodyIsSummary": false
+ },
+ {
+  "number": "70729566",
+  "subject": "Additional Update to Entry-Level Validations for CAPE Declarations",
+  "date": "2026-12-21",
+  "sent": "12/21/2026 04:06 PM EST",
+  "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4373f5e",
+  "topics": [
+   {
+    "href": "/cape/",
+    "label": "CAPE"
+   }
+  ],
+  "body": "U.S. Customs and Border Protection (CBP) has updated the validations performed on entries included on Consolidated Administration and Processing of Entries (CAPE) declarations filed in the Automated Commercial Environment (ACE). Below is an overview of the validation changes:\n\n- New validation and associated error message:\n\n- PSC PAYMENT PROCESSING NOT COMPLETE – This error message will occur when a post-summary correction (PSC) has been submitted for an entry summary and the payment for that PSC has not yet been applied to the entry summary. Once the payment has been applied, a new CAPE declaration can be resubmitted successfully.\n\n- Removed validation and associated error message:\n\n- UNABLE TO CALCULATE DUTY-'X' DUTY COMP CODE – The validation resulting in this error message has been removed. Entries that previously triggered this error will now be accepted. IMPORTANT: Entries that previously triggered this error message should be resubmitted on a new CAPE declaration.\n\nFor technical questions about filing CAPE declarations in ACE, contact ACE.Support@cbp.dhs.gov. For all other IEEPA refund-related questions, contact IEEPARefunds@cbp.dhs.gov.\n\nRelated Message Number(s): 68396594, 68315804, 68340863, 69056483, 69127837",
+  "bodyIsSummary": false
  }
 ]
