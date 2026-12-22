@@ -153,16 +153,28 @@
   "docketNumber": "1:25-cv-00066",
   "filed": "2025-04-14",
   "judge": "Richard K. Eaton",
-  "lastActivity": "2026-08-12",
+  "lastActivity": "2026-12-21",
   "url": "https://www.courtlistener.com/docket/69888953/vos-selections-inc-v-trump/",
   "urlLabel": "CourtListener / RECAP",
-  "updated": "2026-08-12",
+  "updated": "2026-12-21",
   "courtlistenerId": 69888953,
   "chip": null,
   "summary": "Challenge to the IEEPA tariffs filed 14 April 2025; the court ruled for the plaintiffs on 28 May 2025 and the ruling was affirmed by the Federal Circuit and the Supreme Court. On 17 April 2026 the court ordered CBP to liquidate or reliquidate entries without IEEPA duties, including finally liquidated entries; the government appealed that order. A Rule 23(b)(2) class certification motion filed 4 June 2026 was reported as argued and pending as of 14 October 2026.",
   "next": null,
   "fullDocketOnCl": true,
   "entries": [
+   {
+    "date": "2026-12-21",
+    "number": 113,
+    "text": "Form 12 Substitution of Attorney filed by Justin Miller to appear in place of Claudia Burke. Filed by Justin Reinhart Miller of U.S. Department of Justice on behalf of All Defendants.(Miller, Justin) (Entered: 12/21/2026)",
+    "url": "https://www.courtlistener.com/docket/69888953/vos-selections-inc-v-trump/#entry-113"
+   },
+   {
+    "date": "2026-12-18",
+    "number": 112,
+    "text": "Form 12 Substitution of Attorney filed by Mathias Rabinovitch to appear in place of Eric J. Hamilton. Filed by Mathias Rabinovitch of U.S. Department of Justice on behalf of All Defendants.(Rabinovitch, Mathias) (Entered: 12/18/2026)",
+    "url": "https://www.courtlistener.com/docket/69888953/vos-selections-inc-v-trump/#entry-112"
+   },
    {
     "date": "2026-08-12",
     "number": 111,

@@ -12,6 +12,18 @@
   "seed": false
  },
  {
+  "id": "2026-12-21-vos-selections-v-trump-113",
+  "date": "2026-12-21",
+  "type": "docket",
+  "title": "V.O.S. Selections v. Trump: Form 12 Substitution of Attorney filed by Justin Miller to appear in place of Claudia Burke. Filed by Justin…",
+  "text": "Form 12 Substitution of Attorney filed by Justin Miller to appear in place of Claudia Burke. Filed by Justin Reinhart Miller of U.S. Department of Justice on behalf of All Defendants.(Miller, Justin) (Entered: 12/21/2026)",
+  "sourceUrl": "https://www.courtlistener.com/docket/69888953/vos-selections-inc-v-trump/#entry-113",
+  "company": null,
+  "case": "vos-selections-v-trump",
+  "csms": null,
+  "seed": false
+ },
+ {
   "id": "2026-12-18-interest-rates-2027-01-01",
   "date": "2026-12-18",
   "type": "fr",
@@ -57,6 +69,18 @@
   "sourceUrl": "https://www.cit.uscourts.gov/sites/cit/files/26-156.pdf",
   "company": null,
   "case": "freestyle-world-v-united-states",
+  "csms": null,
+  "seed": false
+ },
+ {
+  "id": "2026-12-18-vos-selections-v-trump-112",
+  "date": "2026-12-18",
+  "type": "docket",
+  "title": "V.O.S. Selections v. Trump: Form 12 Substitution of Attorney filed by Mathias Rabinovitch to appear in place of Eric J. Hamilton. Filed…",
+  "text": "Form 12 Substitution of Attorney filed by Mathias Rabinovitch to appear in place of Eric J. Hamilton. Filed by Mathias Rabinovitch of U.S. Department of Justice on behalf of All Defendants.(Rabinovitch, Mathias) (Entered: 12/18/2026)",
+  "sourceUrl": "https://www.courtlistener.com/docket/69888953/vos-selections-inc-v-trump/#entry-112",
+  "company": null,
+  "case": "vos-selections-v-trump",
   "csms": null,
   "seed": false
  },
