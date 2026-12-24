@@ -133,12 +133,21 @@
    "status": "other",
    "statusAsOf": "2026-12-04",
    "statusNote": "Fortune reported that Apple planned to reinvest its refund in the United States, and that Apple responded to a senators' inquiry without committing to directly reimburse consumers.",
-   "updated": "2026-12-04",
+   "updated": "2026-12-23",
    "page": true,
    "statements": [],
    "portalUrl": "",
    "howToClaim": [],
-   "ownSuit": null,
+   "ownSuit": {
+    "caseName": "Apple Inc. v. United States",
+    "court": "U.S. Court of International Trade",
+    "docketNumber": "1:26-cv-06132",
+    "filed": "2026-12-23",
+    "judge": "Unassigned",
+    "url": "https://www.courtlistener.com/docket/75570747/apple-inc-v-united-states/",
+    "urlLabel": "CourtListener / RECAP",
+    "entries": []
+   },
    "classActions": [
     {
      "caseName": "Mirabelli v. Apple Inc.",

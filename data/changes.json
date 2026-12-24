@@ -1,5 +1,17 @@
 [
  {
+  "id": "2026-12-23-apple-suit-filed",
+  "date": "2026-12-23",
+  "type": "suit",
+  "title": "Apple: Apple Inc. v. United States filed in the Court of International Trade",
+  "text": "Apple Inc. v. United States, No. 1:26-cv-06132, U.S. Court of International Trade, filed 2026-12-23.",
+  "sourceUrl": "https://www.courtlistener.com/docket/75570747/apple-inc-v-united-states/",
+  "company": "apple",
+  "case": null,
+  "csms": null,
+  "seed": false
+ },
+ {
   "id": "2026-12-21-csms-70729566",
   "date": "2026-12-21",
   "type": "csms",
