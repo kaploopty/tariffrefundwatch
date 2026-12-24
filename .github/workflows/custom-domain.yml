@@ -38,6 +38,14 @@ jobs:
             printf '%s' "$added" | jq '{success, errors, result: (.result | {name, status, verification_data, validation_data})}'
             [ "$(printf '%s' "$added" | jq -r '.success')" = "true" ] || exit 1
             sleep 20
+          else
+            # Cloudflare deactivates a domain left pending for days; ask it to check DNS again
+            status="$(printf '%s' "$existing" | jq -r '.result.status')"
+            if [ "$status" != "active" ]; then
+              echo "Status is $status, asking Cloudflare to retry validation"
+              curl -sS -X PATCH -H "$AUTH" "$API/$DOMAIN" | jq '{success, errors}'
+              sleep 20
+            fi
           fi
           # status: active means it serves the site; pending means Cloudflare is still checking DNS
           curl -sS -H "$AUTH" "$API/$DOMAIN" | jq '{success, errors, result: (.result | {name, status, verification_data, validation_data})}'
